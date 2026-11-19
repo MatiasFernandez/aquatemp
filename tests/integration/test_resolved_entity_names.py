@@ -1,7 +1,7 @@
 """Every product's entities and their English names, against the committed reference.
 
 A difference renames or adds entities for users. Review it, then regenerate the
-reference (see CONTRIBUTING, Tests); never regenerate it just to make this pass.
+reference (see the profiles README); never regenerate it just to make this pass.
 """
 
 import json
