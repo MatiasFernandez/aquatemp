@@ -2,7 +2,7 @@
 
 Home Assistant custom integration (domain `aqua_temp`, installed via HACS) for PHNIX Aqua Temp / HiTemp heat pumps, polling the vendor's cloud API.
 
-Development setup, quality checks, developer scripts and release conventions are in [CONTRIBUTING.md](CONTRIBUTING.md); follow it.
+Development setup, quality checks and release conventions are in [CONTRIBUTING.md](CONTRIBUTING.md); follow it. [ARCHITECTURE.md](ARCHITECTURE.md) explains how the code is organised and why.
 
 ## Commands
 
@@ -18,14 +18,20 @@ uv run --project tests/floor --locked pytest       # oldest supported Home Assis
 
 ## Layout
 
-- `custom_components/aqua_temp/cloud/` is the cloud API client: a library independent of Home Assistant and of the integration. Use relative imports inside it. [cloud/ruff.toml](custom_components/aqua_temp/cloud/ruff.toml) enforces the boundary by listing the integration's modules one by one, so add any new top-level integration module there and to [tests/cloud/ruff.toml](tests/cloud/ruff.toml).
-- Everything Home Assistant-specific lives outside `cloud/`: entities, translations, config entries and storage. The coordinator translates between the library and Home Assistant.
-- Device profiles in `cloud/profiles/` are JSON: field names per API type (`api.<type>.json`), and per product the protocol mapping (`mapping.<level>.json`) and parameter catalog (`entity_description.<level>.json`). Each resolves on its own through product, class (`classes.json`) and `default`; a file is complete or a delta naming the level it applies on in `inherits`. See the [profiles README](custom_components/aqua_temp/cloud/profiles/README.md), and check a change against the resolved-profile references with `utils/show-profile.py`.
-- Each client has its own aiohttp session, so config entries don't share a token.
-- `docs/entities/` explains each entity to users, one page per device class; read its [AGENTS.md](docs/entities/AGENTS.md) before editing it, and update an entity's entry in the same change that adds, renames or changes it.
-- `docs/api/` documents the cloud API as a Bruno collection, one request per endpoint with notes; start from its [README](docs/api/README.md). When a change alters what the client sends or how it reads a response, update the matching request and its **From the integration** notes in the same change.
-- Recorded fixtures in [tests/cloud/fixtures/](tests/cloud/fixtures/README.md) are real API responses and the evidence the tests check the client against. Never edit one to make a change pass: a test failing on a recorded fixture means the code or the test is wrong, or the API changed and needs recording again, which only the maintainer can do. For a response shape nobody has recorded, add a synthetic fixture.
-- Tests: `tests/cloud/` for the library, `tests/integration/` for the rest. Read [tests/AGENTS.md](tests/AGENTS.md) before writing tests if your tool hasn't loaded it.
+Read the Principles in [ARCHITECTURE.md](ARCHITECTURE.md) before changing how a device is read or controlled.
+
+- Add any new top-level integration module to [cloud/ruff.toml](custom_components/aqua_temp/cloud/ruff.toml) and to [tests/cloud/ruff.toml](tests/cloud/ruff.toml); they list the integration's modules one by one (see [The cloud library](ARCHITECTURE.md#the-cloud-library)). Use relative imports inside `cloud/`.
+- Check a change to a device profile against the resolved-profile references with `utils/show-profile.py`; both are described in the [profiles README](custom_components/aqua_temp/cloud/profiles/README.md).
+- Update `docs/entities/` in the same change that adds, renames or changes an entity, and read its [AGENTS.md](docs/entities/AGENTS.md) before editing it.
+- Update `docs/api/` in the same change when what the client sends or how it reads a response changes: the matching request and its **From the integration** notes. Start from its [README](docs/api/README.md).
+- Never edit a recorded fixture in [tests/cloud/fixtures/](tests/cloud/fixtures/README.md) to make a change pass: a test failing on one means the code or the test is wrong, or the API changed and needs recording again, which only the maintainer can do. For a response shape nobody has recorded, add a synthetic fixture.
+- Read [tests/AGENTS.md](tests/AGENTS.md) before writing tests if your tool hasn't loaded it.
+
+## Documentation
+
+- One home per topic: link to a fact instead of repeating it.
+- A doc changes in the same diff as the code it describes.
+- A new top-level doc gets a link from the "Where to look" list in CONTRIBUTING.md; a new page under `docs/` gets a line in docs/README.md.
 
 ## Pull requests
 
