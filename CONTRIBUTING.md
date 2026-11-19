@@ -9,6 +9,7 @@ Pull requests are welcome, also from heat pump owners who don't usually write co
 - Add or update tests for the change wherever possible. The suite runs offline against a mocked cloud (see [Tests](#tests)), so a new profile or a fix for a model usually needs only a fixture and a test. If something can't be tested, say why in the PR.
 - Run the [quality checks](#quality-checks) and both test runs; CI runs the same.
 - Add user-facing changes to [CHANGELOG.md](CHANGELOG.md) (see [Changelog and releases](#changelog-and-releases)).
+- If the change alters how a heat pump is read or controlled, follow the [Principles](ARCHITECTURE.md#principles).
 - Keep each PR to one change.
 
 Fill in the [pull request template](.github/pull_request_template.md): why the change is needed, what you tested by hand and on which setup, and anything a reviewer can't get from the diff, such as decisions you took and why.
@@ -75,12 +76,20 @@ uv run pytest --cov                                       # with a coverage repo
 uv run --project tests/floor --locked pytest
 ```
 
-## Developer scripts
-
-The scripts in [utils/](utils/) are described in [utils/README.md](utils/README.md).
-
 ## Changelog and releases
 
 - [CHANGELOG.md](CHANGELOG.md) follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Add user-facing changes under `## [Unreleased]`.
 - A release commit (`Release X.Y.Z`) moves the Unreleased entries to a dated version section and bumps `version` in [manifest.json](custom_components/aqua_temp/manifest.json).
 - When a change is also proposed upstream, link the upstream PR from its changelog entry. When an upstream merge brings in a change this fork already had, note it in the changelog.
+
+## Where to look
+
+- [ARCHITECTURE.md](ARCHITECTURE.md): the principles behind the code, and how it is organised.
+- [Device profiles](custom_components/aqua_temp/cloud/profiles/README.md): the JSON files that say what is polled and controlled on each heat pump, and how to check a change to them.
+- [Tests](tests/README.md): how the suite is organised, mutation testing and the style rules. [Fixtures](tests/cloud/fixtures/README.md) catalogues the recorded and synthetic API responses.
+- [Developer scripts](utils/README.md): calling the cloud API, showing a profile, installing a change.
+- [docs/](docs/README.md): an index of the rest.
+  - [Entities](docs/entities/README.md): what each entity is, for users.
+  - [Cloud API](docs/api/README.md): the Bruno collection documenting the API.
+  - [Testing a change in Home Assistant](docs/testing-in-home-assistant.md)
+  - [Home Assistant versions](docs/home-assistant-versions.md): which versions the tests run on, and how to raise the floor.
