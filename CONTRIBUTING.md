@@ -61,12 +61,7 @@ If a commit only reformats code, add its full SHA to [.git-blame-ignore-revs](.g
 
 ## Tests
 
-[pytest](https://docs.pytest.org/) runs offline against a mocked cloud ([aioresponses](https://github.com/pnuckowski/aioresponses)), driving the cloud library's real API client and profiles through a full update cycle. Any request without a registered response fails the test, so nothing reaches the real cloud.
-
-The tests follow the cloud library boundary:
-
-- [tests/cloud/](tests/cloud/) tests the cloud library alone. Like the library, it must not import Home Assistant or the integration; its [ruff.toml](tests/cloud/ruff.toml) bans Home Assistant and the integration's modules one by one, but not the integration package itself. Home Assistant still has to be installed: importing `custom_components.aqua_temp.cloud` runs the integration's `__init__.py` first. The mocked cloud lives there too, in [mock_cloud.py](tests/cloud/mock_cloud.py), which the root [conftest.py](tests/conftest.py) registers as a pytest plugin, so the integration tests get the same fixtures.
-- [tests/integration/](tests/integration/) tests the integration side. [test_integration.py](tests/integration/test_integration.py) sets up a config entry on a real Home Assistant from [pytest-homeassistant](https://github.com/home-assistant/core/tree/dev/packages/pytest-home-assistant) (its `hass` fixture; the floor uses its predecessor, see [tests/harness.py](tests/harness.py)), against the mocked cloud: entities, the device registry, climate services and diagnostics.
+The suite runs offline against a mocked cloud. [tests/README.md](tests/README.md) covers how it is organised, the fixtures, mutation testing and the style rules.
 
 ```bash
 uv run pytest                                             # everything
@@ -79,30 +74,6 @@ uv run pytest --cov                                       # with a coverage repo
 ```bash
 uv run --project tests/floor --locked pytest
 ```
-
-An integration test fails if Home Assistant reports deprecated usage by `aqua_temp` while it runs, and the failure lists what to fix. Home Assistant only logs this for custom integrations, so the check turns it into a failure before a release removes the deprecated API. It typically shows up on a Dependabot bump of `pytest-homeassistant`. Fix it in that PR, or, if the fix needs more work, accept it in `ACCEPTED_DEPRECATIONS` in [tests/integration/deprecation_reports.py](tests/integration/deprecation_reports.py) with the reason, and track the fix: its reports then show as warnings. A full run of the integration tests fails on entries that no longer match any report.
-
-CI runs both, and both must pass. Both upload coverage and test results to [Codecov](https://codecov.io/gh/MatiasFernandez/aquatemp), flagged `latest` and `floor`. It merges the two, so code only one of them runs (a fallback for older Home Assistant releases) still counts as covered, and comments on pull requests with the coverage of the changed lines and any failing tests.
-
-Fixtures live in [tests/cloud/fixtures/](tests/cloud/fixtures/), one folder per API type, and are catalogued in its [README](tests/cloud/fixtures/README.md). List new fixtures there; a test fails otherwise.
-
-- Top-level files are real responses recorded from a device, merged and sanitised (device code replaced, metadata dropped). The maintainer regenerates them from private probe recordings; don't edit them by hand.
-- Files under `synthetic/` are written by hand for endpoints that were never recorded.
-
-### Mutation testing
-
-[mutmut](https://mutmut.readthedocs.io/) checks that the tests catch changes to the code: it applies small edits (mutants) to the modules in `source_paths` under `[tool.mutmut]` in [pyproject.toml](pyproject.toml), and runs the tests covering each one. Run it on demand, not in CI, when adding or reviewing tests.
-
-```bash
-uv run mutmut run                  # every mutant, results kept in mutants/ for the next commands
-uv run mutmut results              # mutants that no test caught
-uv run mutmut show <mutant>        # the diff of one
-uv run mutmut browse               # the same, interactively
-```
-
-A surviving mutant is a change the tests don't notice. Some are harmless edits that don't change behaviour; the rest point at a missing assertion or test. Delete `mutants/` to start over after changing the configuration.
-
-`_LOGGER` calls are not mutated, including calls split over several lines: `do_not_mutate_patterns` under `[tool.mutmut]` skips them. Their mutants only change the log output, which few tests read, so most survive and bury the useful ones. To skip other code, prefer adding a pattern there over a `# pragma: no mutate` on each line.
 
 ## Developer scripts
 
