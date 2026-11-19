@@ -31,7 +31,7 @@ Read the Principles in [ARCHITECTURE.md](ARCHITECTURE.md) before changing how a 
 
 - One home per topic: link to a fact instead of repeating it.
 - A doc changes in the same diff as the code it describes.
-- A new top-level doc gets a link from the "Where to look" list in CONTRIBUTING.md; a new page under `docs/` gets a line in docs/README.md.
+- A new top-level doc gets a link from the "Where to look" list in CONTRIBUTING.md; a new page under `docs/` gets a line in [docs/README.md](docs/README.md).
 
 ## Pull requests
 
