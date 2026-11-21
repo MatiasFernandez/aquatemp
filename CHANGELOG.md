@@ -10,10 +10,13 @@ predate this fork and keep their original format.
 ### Added
 
 - When the cloud rejects the stored login, Home Assistant asks for the password again, checks it, and reloads the integration with it. Polling stops until then, instead of logging in again every interval
+- A **Reconfigure** step for the username, password and API type. Its password field starts empty, instead of the stored password being sent to the browser as the Configure dialog's default
+- Each entry is identified by its cloud account, so the same account can't be added twice, where the two entries would log each other out. Existing entries take their account on the next start, unless another entry already has it, which is logged as a warning
 
 ### Changed
 
 - Require Home Assistant 2026.1 or newer (was 2025.11)
+- The **Configure** dialog keeps the title, polling interval, request timeout and session token logging; the credentials and API type moved to **Reconfigure**. Saving it no longer logs in to check them
 
 ### Fixed
 

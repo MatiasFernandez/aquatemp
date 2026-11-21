@@ -1,14 +1,6 @@
 {
   "version": 0,
   "files": {
-    "custom_components/aqua_temp/__init__.py": [
-      {
-        "rule": "missing-union-attribute",
-        "startColumn": 22,
-        "endColumn": 34,
-        "lineCount": 1
-      }
-    ],
     "custom_components/aqua_temp/binary_sensor.py": [
       {
         "rule": "missing-union-attribute",
@@ -414,20 +406,6 @@
         "rule": "invalid-argument-type",
         "startColumn": 12,
         "endColumn": 57,
-        "lineCount": 1
-      }
-    ],
-    "custom_components/aqua_temp/managers/flow_manager.py": [
-      {
-        "rule": "missing-union-attribute",
-        "startColumn": 21,
-        "endColumn": 31,
-        "lineCount": 1
-      },
-      {
-        "rule": "invalid-argument-type",
-        "startColumn": 12,
-        "endColumn": 17,
         "lineCount": 1
       }
     ],

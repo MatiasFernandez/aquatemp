@@ -1,6 +1,6 @@
 """Config flow on a real Home Assistant: the form, the entry it creates, the
-credential check's session, which is released, and the reauth form with the
-password it stores."""
+credential check's session, which is released, and the reauth and reconfigure
+forms with the credentials they store."""
 
 from unittest.mock import AsyncMock, MagicMock, patch
 
@@ -14,10 +14,12 @@ from homeassistant.const import CONF_PASSWORD, CONF_USERNAME
 from homeassistant.data_entry_flow import FlowResultType
 from homeassistant.helpers.aiohttp_client import async_create_clientsession
 from tests.cloud.mock_cloud import DATA, DATA_IDLE, cloud_with
+from tests.harness import MockConfigEntry
 
 from .conftest import add_entry
 
 LOGIN = "app/user/login"
+USER_INFO = "app/user/getUserInfo"
 
 FLOW_MANAGER = "custom_components.aqua_temp.managers.flow_manager"
 
@@ -75,6 +77,14 @@ def assert_released(calls: list[dict], sessions: list) -> None:
     assert calls[0].get("auto_cleanup", True) is False
     sessions[0].detach.assert_called_once_with()
     assert sessions[0].closed
+
+
+def defaults(result) -> dict:
+    """Each field's default, None for a field without one."""
+    return {
+        str(key): key.default() if callable(key.default) else None
+        for key in result["data_schema"].schema
+    }
 
 
 async def test_valid_credentials_release_the_session(
@@ -257,3 +267,222 @@ async def test_reauth_asks_again_when_the_cloud_fails(hass, api_type, cloud):
         {"base": "cannot_connect"},
     )
     assert entry.data[CONF_PASSWORD] == stored_password
+
+
+# The account's id in the user info the mocked cloud serves
+ACCOUNT_ID = "test-user"
+
+
+async def test_new_entry_is_identified_by_the_cloud_account(hass, api_type, cloud):
+    result = await submit(hass, api_type)
+    await hass.async_block_till_done()
+
+    assert result["result"].unique_id == ACCOUNT_ID
+
+
+@cloud_with({DATA: DATA_IDLE, USER_INFO: {"objectResult": {}}})
+async def test_new_entry_is_created_without_an_account_id(hass, api_type, cloud):
+    result = await submit(hass, api_type)
+    await hass.async_block_till_done()
+
+    assert (result["type"], result["result"].unique_id) == (
+        FlowResultType.CREATE_ENTRY,
+        None,
+    )
+
+
+async def test_account_already_set_up_is_not_added_again(hass, api_type, cloud):
+    MockConfigEntry(domain=DOMAIN, unique_id=ACCOUNT_ID).add_to_hass(hass)
+
+    result = await submit(hass, api_type)
+
+    assert (result["type"], result["reason"]) == (
+        FlowResultType.ABORT,
+        "already_configured",
+    )
+
+
+async def reconfigure(hass, entry, user_input: dict | None = None) -> dict:
+    """Open the reconfigure step, then submit user_input if given."""
+    result = await entry.start_reconfigure_flow(hass)
+
+    if user_input is None:
+        return result
+
+    result = await hass.config_entries.flow.async_configure(
+        result["flow_id"], user_input
+    )
+    await hass.async_block_till_done()
+
+    return result
+
+
+def new_credentials(api_type: str) -> dict:
+    return {
+        CONF_USERNAME: "new@example.com",
+        CONF_PASSWORD: "new-password",
+        CONF_API_TYPE: api_type,
+    }
+
+
+async def test_reconfigure_shows_the_credentials_without_the_password(
+    hass, api_type, cloud
+):
+    entry = await add_entry(hass, api_type)
+
+    result = await reconfigure(hass, entry)
+
+    assert (result["step_id"], defaults(result)) == (
+        "reconfigure",
+        {
+            CONF_USERNAME: "test@example.com",
+            CONF_PASSWORD: None,
+            CONF_API_TYPE: api_type,
+        },
+    )
+
+
+async def test_reconfigure_stores_the_new_credentials_encrypted(hass, api_type, cloud):
+    entry = await add_entry(hass, api_type)
+
+    result = await reconfigure(hass, entry, new_credentials(api_type))
+
+    data = dict(entry.data)
+    await PasswordManager.decrypt(hass, data)
+
+    assert (result["type"], result["reason"]) == (
+        FlowResultType.ABORT,
+        "reconfigure_successful",
+    )
+    assert entry.data[CONF_PASSWORD] != "new-password"
+    assert (data, entry.unique_id) == (new_credentials(api_type), ACCOUNT_ID)
+
+
+@cloud_with({LOGIN: "synthetic/login_rejected"})
+async def test_reconfigure_with_rejected_credentials_keeps_the_entry(
+    hass, api_type, cloud
+):
+    entry = await add_entry(hass, api_type)
+    before = dict(entry.data)
+
+    result = await reconfigure(hass, entry, new_credentials(api_type))
+
+    assert (result["type"], result["errors"]) == (
+        FlowResultType.FORM,
+        {"base": "invalid_credentials"},
+    )
+    assert dict(entry.data) == before
+
+
+async def test_reconfigure_to_an_account_another_entry_uses_is_refused(
+    hass, api_type, cloud
+):
+    MockConfigEntry(domain=DOMAIN, unique_id=ACCOUNT_ID).add_to_hass(hass)
+    entry = await add_entry(hass, api_type)
+    before = dict(entry.data)
+
+    result = await reconfigure(hass, entry, new_credentials(api_type))
+
+    assert (result["type"], result["reason"]) == (
+        FlowResultType.ABORT,
+        "already_configured",
+    )
+    assert dict(entry.data) == before
+
+
+async def test_account_already_set_up_is_refused_without_a_login(
+    hass, api_type, cloud, wire
+):
+    """Logging in would log the existing entry out."""
+    await add_entry(hass, api_type)
+
+    result = await submit(hass, api_type)
+
+    assert (result["type"], result["reason"], wire) == (
+        FlowResultType.ABORT,
+        "already_configured",
+        [],
+    )
+
+
+async def test_reconfigure_to_another_entry_s_login_is_refused_without_a_login(
+    hass, api_type, cloud, wire
+):
+    MockConfigEntry(domain=DOMAIN, data=new_credentials(api_type)).add_to_hass(hass)
+    entry = await add_entry(hass, api_type)
+
+    result = await reconfigure(hass, entry, new_credentials(api_type))
+
+    assert (result["type"], result["reason"], wire) == (
+        FlowResultType.ABORT,
+        "already_configured",
+        [],
+    )
+
+
+async def test_reconfigure_keeps_the_username_with_a_new_password(
+    hass, api_type, cloud
+):
+    entry = await add_entry(hass, api_type)
+
+    result = await reconfigure(
+        hass, entry, new_credentials(api_type) | {CONF_USERNAME: "test@example.com"}
+    )
+
+    assert result["reason"] == "reconfigure_successful"
+
+
+async def test_reauth_leaves_an_account_id_another_entry_has(hass, api_type, cloud):
+    MockConfigEntry(domain=DOMAIN, unique_id=ACCOUNT_ID).add_to_hass(hass)
+    entry = await add_entry(hass, api_type)
+
+    result = await reauth(hass, entry, "new-password")
+    await hass.async_block_till_done()
+
+    assert (result["reason"], entry.state, entry.unique_id) == (
+        "reauth_successful",
+        ConfigEntryState.LOADED,
+        None,
+    )
+
+
+@cloud_with({DATA: DATA_IDLE, LOGIN: [*REJECTED_AT_SETUP, *["synthetic/login"] * 2]})
+async def test_reconfigure_loads_an_entry_whose_setup_was_rejected(
+    hass, api_type, cloud
+):
+    entry = await add_entry(hass, api_type)
+    await set_up_failing(hass, entry)
+    before = entry.state
+
+    await reconfigure(hass, entry, new_credentials(api_type))
+
+    assert (before, entry.state) == (
+        ConfigEntryState.SETUP_ERROR,
+        ConfigEntryState.LOADED,
+    )
+
+
+@cloud_with({LOGIN: TimeoutError()})
+async def test_reconfigure_asks_again_when_the_cloud_fails(hass, api_type, cloud):
+    entry = await add_entry(hass, api_type)
+    before = dict(entry.data)
+
+    result = await reconfigure(hass, entry, new_credentials(api_type))
+
+    assert (result["type"], result["errors"]) == (
+        FlowResultType.FORM,
+        {"base": "cannot_connect"},
+    )
+    assert dict(entry.data) == before
+
+
+@cloud_with({DATA: DATA_IDLE, USER_INFO: {"objectResult": {}}})
+async def test_reconfigure_drops_the_previous_account_id_without_a_new_one(
+    hass, api_type, cloud
+):
+    entry = await add_entry(hass, api_type)
+    hass.config_entries.async_update_entry(entry, unique_id="previous-user")
+
+    await reconfigure(hass, entry, new_credentials(api_type))
+
+    assert entry.unique_id is None
