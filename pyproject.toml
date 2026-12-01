@@ -25,7 +25,7 @@ dev = [
     # Pins homeassistant, pytest and pytest-asyncio exactly: the latest stable Home
     # Assistant, which Dependabot moves. The oldest supported one is tested from its
     # own project, tests/floor/, on the older pytest-homeassistant-custom-component
-    "pytest-homeassistant==2026.11.2",
+    "pytest-homeassistant==2026.11.3",
     # Exact: ty is in beta and its releases change what it reports, so a new
     # version arrives as a Dependabot PR that shows any new errors
     "ty==0.0.96",
