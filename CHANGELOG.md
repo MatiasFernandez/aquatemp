@@ -11,6 +11,10 @@ predate this fork and keep their original format.
 
 - Home Assistant 2026.11 no longer logs deprecation warnings about the climate entity's temperatures. Without this change, they would stop working in Home Assistant 2027.11
 
+### Security
+
+- Verify the cloud's TLS certificate. Requests went out without checking it, so anyone able to intercept the connection could read the login and the session token. If the vendor lets its certificate expire, the integration can't connect until they renew it
+
 ## [3.6.0] - 2026-11-16
 
 ### Added
