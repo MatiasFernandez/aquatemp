@@ -65,17 +65,17 @@ class AquaTempClimateEntity(BaseEntity, ClimateEntity, ABC):
         self._target_temperature: float | None = None
 
     @property
-    def native_temperature_unit(self) -> str:  # ty: ignore[invalid-property-type-override]
+    def native_temperature_unit(self) -> str:  # ty: ignore[incompatible-property-override]
         """Return the unit the device reports temperatures in."""
         return self._temperature_unit
 
     @property
-    def native_current_temperature(self) -> float | None:  # ty: ignore[invalid-property-type-override]
+    def native_current_temperature(self) -> float | None:  # ty: ignore[incompatible-property-override]
         """Return the current temperature, in the device's unit."""
         return self._current_temperature
 
     @property
-    def native_target_temperature(self) -> float | None:  # ty: ignore[invalid-property-type-override]
+    def native_target_temperature(self) -> float | None:  # ty: ignore[incompatible-property-override]
         """Return the target temperature, in the device's unit."""
         return self._target_temperature
 
