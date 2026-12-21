@@ -3,7 +3,7 @@
   "files": {
     "custom_components/aqua_temp/__init__.py": [
       {
-        "rule": "unresolved-attribute",
+        "rule": "missing-union-attribute",
         "startColumn": 22,
         "endColumn": 34,
         "lineCount": 1
@@ -11,13 +11,13 @@
     ],
     "custom_components/aqua_temp/binary_sensor.py": [
       {
-        "rule": "unresolved-attribute",
+        "rule": "missing-union-attribute",
         "startColumn": 20,
         "endColumn": 35,
         "lineCount": 1
       },
       {
-        "rule": "unresolved-attribute",
+        "rule": "missing-union-attribute",
         "startColumn": 24,
         "endColumn": 39,
         "lineCount": 1
@@ -57,7 +57,7 @@
         "lineCount": 1
       },
       {
-        "rule": "unresolved-attribute",
+        "rule": "missing-union-attribute",
         "startColumn": 41,
         "endColumn": 59,
         "lineCount": 1
@@ -81,61 +81,61 @@
         "lineCount": 1
       },
       {
-        "rule": "unresolved-attribute",
+        "rule": "missing-union-attribute",
         "startColumn": 29,
         "endColumn": 44,
         "lineCount": 1
       },
       {
-        "rule": "unresolved-attribute",
+        "rule": "missing-union-attribute",
         "startColumn": 30,
         "endColumn": 45,
         "lineCount": 1
       },
       {
-        "rule": "unresolved-attribute",
+        "rule": "missing-union-attribute",
         "startColumn": 22,
         "endColumn": 37,
         "lineCount": 1
       },
       {
-        "rule": "unresolved-attribute",
+        "rule": "missing-union-attribute",
         "startColumn": 22,
         "endColumn": 37,
         "lineCount": 1
       },
       {
-        "rule": "unresolved-attribute",
+        "rule": "missing-union-attribute",
         "startColumn": 22,
         "endColumn": 37,
         "lineCount": 1
       },
       {
-        "rule": "unresolved-attribute",
+        "rule": "missing-union-attribute",
         "startColumn": 22,
         "endColumn": 37,
         "lineCount": 1
       },
       {
-        "rule": "unresolved-attribute",
+        "rule": "missing-union-attribute",
         "startColumn": 16,
         "endColumn": 31,
         "lineCount": 1
       },
       {
-        "rule": "unresolved-attribute",
+        "rule": "missing-union-attribute",
         "startColumn": 19,
         "endColumn": 34,
         "lineCount": 1
       },
       {
-        "rule": "unresolved-attribute",
+        "rule": "missing-union-attribute",
         "startColumn": 22,
         "endColumn": 37,
         "lineCount": 1
       },
       {
-        "rule": "unresolved-attribute",
+        "rule": "missing-union-attribute",
         "startColumn": 18,
         "endColumn": 33,
         "lineCount": 1
@@ -173,49 +173,49 @@
         "lineCount": 1
       },
       {
-        "rule": "unresolved-attribute",
+        "rule": "missing-union-attribute",
         "startColumn": 27,
         "endColumn": 41,
         "lineCount": 1
       },
       {
-        "rule": "unresolved-attribute",
+        "rule": "missing-union-attribute",
         "startColumn": 11,
         "endColumn": 26,
         "lineCount": 1
       },
       {
-        "rule": "unresolved-attribute",
+        "rule": "missing-union-attribute",
         "startColumn": 32,
         "endColumn": 47,
         "lineCount": 1
       },
       {
-        "rule": "unresolved-attribute",
+        "rule": "missing-union-attribute",
         "startColumn": 28,
         "endColumn": 41,
         "lineCount": 1
       },
       {
-        "rule": "unresolved-attribute",
+        "rule": "missing-union-attribute",
         "startColumn": 30,
         "endColumn": 41,
         "lineCount": 1
       },
       {
-        "rule": "unresolved-attribute",
+        "rule": "missing-union-attribute",
         "startColumn": 47,
         "endColumn": 60,
         "lineCount": 1
       },
       {
-        "rule": "unresolved-attribute",
+        "rule": "missing-union-attribute",
         "startColumn": 28,
         "endColumn": 41,
         "lineCount": 1
       },
       {
-        "rule": "unresolved-attribute",
+        "rule": "missing-union-attribute",
         "startColumn": 30,
         "endColumn": 41,
         "lineCount": 1
@@ -223,7 +223,7 @@
     ],
     "custom_components/aqua_temp/common/base_entity.py": [
       {
-        "rule": "unresolved-attribute",
+        "rule": "missing-union-attribute",
         "startColumn": 26,
         "endColumn": 38,
         "lineCount": 1
@@ -319,37 +319,37 @@
     ],
     "custom_components/aqua_temp/managers/aqua_temp_config_manager.py": [
       {
-        "rule": "invalid-return-type",
+        "rule": "invalid-explicit-return",
         "startColumn": 15,
         "endColumn": 20,
         "lineCount": 1
       },
       {
-        "rule": "invalid-return-type",
+        "rule": "invalid-explicit-return",
         "startColumn": 15,
         "endColumn": 32,
         "lineCount": 1
       },
       {
-        "rule": "invalid-return-type",
+        "rule": "invalid-explicit-return",
         "startColumn": 15,
         "endColumn": 36,
         "lineCount": 1
       },
       {
-        "rule": "unresolved-attribute",
+        "rule": "missing-union-attribute",
         "startColumn": 28,
         "endColumn": 47,
         "lineCount": 1
       },
       {
-        "rule": "unresolved-attribute",
+        "rule": "missing-union-attribute",
         "startColumn": 26,
         "endColumn": 45,
         "lineCount": 1
       },
       {
-        "rule": "unresolved-attribute",
+        "rule": "missing-union-attribute",
         "startColumn": 18,
         "endColumn": 37,
         "lineCount": 1
@@ -361,7 +361,7 @@
         "lineCount": 1
       },
       {
-        "rule": "unresolved-attribute",
+        "rule": "missing-union-attribute",
         "startColumn": 28,
         "endColumn": 42,
         "lineCount": 1
@@ -385,7 +385,7 @@
         "lineCount": 1
       },
       {
-        "rule": "unresolved-attribute",
+        "rule": "missing-union-attribute",
         "startColumn": 32,
         "endColumn": 46,
         "lineCount": 1
@@ -397,13 +397,13 @@
         "lineCount": 1
       },
       {
-        "rule": "unresolved-attribute",
+        "rule": "missing-union-attribute",
         "startColumn": 25,
         "endColumn": 58,
         "lineCount": 1
       },
       {
-        "rule": "unresolved-attribute",
+        "rule": "missing-union-attribute",
         "startColumn": 30,
         "endColumn": 63,
         "lineCount": 1
@@ -419,7 +419,7 @@
     ],
     "custom_components/aqua_temp/managers/flow_manager.py": [
       {
-        "rule": "unresolved-attribute",
+        "rule": "missing-union-attribute",
         "startColumn": 21,
         "endColumn": 31,
         "lineCount": 1
@@ -433,7 +433,7 @@
     ],
     "custom_components/aqua_temp/managers/password_manager.py": [
       {
-        "rule": "unresolved-attribute",
+        "rule": "missing-union-attribute",
         "startColumn": 26,
         "endColumn": 38,
         "lineCount": 1
@@ -445,13 +445,13 @@
         "lineCount": 1
       },
       {
-        "rule": "unresolved-attribute",
+        "rule": "missing-union-attribute",
         "startColumn": 19,
         "endColumn": 39,
         "lineCount": 1
       },
       {
-        "rule": "unresolved-attribute",
+        "rule": "missing-union-attribute",
         "startColumn": 19,
         "endColumn": 39,
         "lineCount": 1
@@ -459,19 +459,19 @@
     ],
     "custom_components/aqua_temp/models/config_data.py": [
       {
-        "rule": "invalid-return-type",
+        "rule": "invalid-explicit-return",
         "startColumn": 15,
         "endColumn": 23,
         "lineCount": 1
       },
       {
-        "rule": "invalid-return-type",
+        "rule": "invalid-explicit-return",
         "startColumn": 15,
         "endColumn": 23,
         "lineCount": 1
       },
       {
-        "rule": "invalid-return-type",
+        "rule": "invalid-explicit-return",
         "startColumn": 15,
         "endColumn": 23,
         "lineCount": 1
@@ -485,7 +485,7 @@
         "lineCount": 1
       },
       {
-        "rule": "unresolved-attribute",
+        "rule": "missing-union-attribute",
         "startColumn": 20,
         "endColumn": 35,
         "lineCount": 1

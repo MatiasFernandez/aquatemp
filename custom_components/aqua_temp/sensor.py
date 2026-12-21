@@ -28,7 +28,7 @@ class AquaTempSensorEntity(BaseEntity, SensorEntity):
     """Representation of a sensor."""
 
     # Narrowing the type is Home Assistant's documented pattern.
-    entity_description: AquaTempSensorEntityDescription  # ty: ignore[invalid-mutable-override]
+    entity_description: AquaTempSensorEntityDescription  # ty: ignore[incompatible-mutable-override]
 
     def __init__(
         self,
