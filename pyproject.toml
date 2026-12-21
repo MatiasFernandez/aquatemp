@@ -106,7 +106,7 @@ skip_covered = true
 source_paths = ["custom_components/aqua_temp"]
 also_copy = ["custom_components"]
 # Log calls, whole even when split over lines: their mutants only change the log
-# output, so most survive as noise. See CONTRIBUTING.md
+# output, so most survive as noise. See tests/README.md
 do_not_mutate_patterns = ['_LOGGER\.(debug|info|warning|error|exception)\(']
 # Runs the tests only in child processes: a Home Assistant instance the
 # integration tests leave behind crashes mutmut's own process on exit otherwise

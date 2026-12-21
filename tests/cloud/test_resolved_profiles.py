@@ -1,7 +1,7 @@
 """Every product's resolved mapping and catalog, against the committed reference.
 
 A difference changes what a product polls or how it is controlled. Review it,
-then regenerate the reference (see CONTRIBUTING, Tests); never regenerate it
+then regenerate the reference (see the profiles README); never regenerate it
 just to make this pass.
 """
 
