@@ -15,6 +15,8 @@ predate this fork and keep their original format.
 
 - Home Assistant 2026.11 no longer logs deprecation warnings about the climate entity's temperatures. Without this change, they would stop working in Home Assistant 2027.11
 - Read the bundled device profiles without the `aiofiles` package, which the integration used without declaring it and so relied on Home Assistant happening to include it
+- The temperature unit picked for a device is kept when the integration reloads, including after changing its options. It went back to Celsius each time. Deleting the integration still removes it
+- The climate entity and the temperature sensors follow the temperature unit picked in the select, instead of keeping Celsius. The select only tells which unit the device reports in: the values are read in that unit, and Home Assistant converts the climate's to its unit system
 
 ## [3.6.0] - 2026-11-16
 
