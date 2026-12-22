@@ -14,7 +14,6 @@ dependencies = [
     # The release whose homeassistant pin is hacs.json's minimum
     "pytest-homeassistant-custom-component==0.13.305",
     "aioresponses",
-    "aiofiles",
     "xmltodict",
 ]
 
