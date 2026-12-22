@@ -147,7 +147,7 @@ class IntegrationFlowManager:
         return self._flow_handler.async_show_form(
             step_id=self._flow_id,
             # Home Assistant 2026.11 types this as probatio.Schema. A voluptuous
-            # schema works at runtime, and 2025.11 doesn't ship probatio.
+            # schema works at runtime, and 2026.1 doesn't ship probatio.
             data_schema=schema,  # ty: ignore[invalid-argument-type]
             errors=form_errors,
             description_placeholders={"invalid_token_url": INVALID_TOKEN_SECTION},

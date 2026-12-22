@@ -10,7 +10,7 @@ dependencies = [
     "aiofiles",
     "aiohttp",
     "cryptography",
-    "homeassistant>=2025.11.0",  # hacs.json minimum
+    "homeassistant>=2026.1.0",  # hacs.json minimum
     "voluptuous",
     "xmltodict",
 ]

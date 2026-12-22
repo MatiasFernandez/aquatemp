@@ -308,7 +308,7 @@ requires-dist = [
     { name = "aiofiles" },
     { name = "aiohttp" },
     { name = "cryptography" },
-    { name = "homeassistant", specifier = ">=2025.11.0" },
+    { name = "homeassistant", specifier = ">=2026.1.0" },
     { name = "voluptuous" },
     { name = "xmltodict" },
 ]
