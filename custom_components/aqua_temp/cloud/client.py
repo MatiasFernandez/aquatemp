@@ -940,7 +940,6 @@ class AquaTempAPI:
                 url,
                 headers=self._headers,
                 json=data,
-                ssl=False,
                 timeout=ClientTimeout(total=self._request_timeout),
             ) as response:
                 response.raise_for_status()
