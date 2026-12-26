@@ -263,16 +263,30 @@ class AquaTempAPI:
         """Update every device at the same time.
 
         Waits for all of them even when one fails, so that none is still being
-        read when the retry logs in again, then raises the first error.
+        read when the retry logs in again, then raises the first error. The
+        debug log has every device's.
         """
+        device_codes = list(self._devices)
         results = await gather(
-            *(self._update_device(device_code) for device_code in self._devices),
+            *(self._update_device(device_code) for device_code in device_codes),
             return_exceptions=True,
         )
 
-        for result in results:
-            if isinstance(result, BaseException):
-                raise result
+        errors = [
+            (device_code, result)
+            for device_code, result in zip(device_codes, results, strict=True)
+            if isinstance(result, BaseException)
+        ]
+
+        for device_code, error in errors:
+            # Not its repr: a response error's has the request's token
+            _LOGGER.debug(
+                f"Failed to update device {device_code}, "
+                f"Error: {type(error).__name__}: {error}"
+            )
+
+        if errors:
+            raise errors[0][1]
 
     async def _update_device(self, device_code: str):
         _LOGGER.debug(f"Starting to update device: {device_code}")

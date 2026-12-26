@@ -1,7 +1,9 @@
 """Several devices on one account are read at the same time."""
 
 import asyncio
+import logging
 
+from aiohttp import ClientResponseError
 import pytest
 
 from custom_components.aqua_temp.cloud.exceptions import InvalidTokenError
@@ -48,19 +50,17 @@ async def test_devices_are_read_at_the_same_time(api, cloud, api_type):
 
 
 async def test_a_retry_waits_for_the_other_device(api, cloud, api_type, wire):
-    """One device's token is rejected while the other's read is slow."""
-    events = []
-    is_first_poll = True
+    """One device's token is rejected while the other is still being read."""
+    rejected_read = asyncio.get_running_loop().create_future()
 
     async def answer(url, **kwargs):
-        nonlocal is_first_poll
-
-        if kwargs["json"]["deviceCode"] == DEVICE_CODE and is_first_poll:
-            is_first_poll = False
+        if kwargs["json"]["deviceCode"] == DEVICE_CODE and not rejected_read.done():
+            rejected_read.set_result(asyncio.current_task())
             raise InvalidTokenError("rejected")
 
-        await asyncio.sleep(0.05)
-        events.append((kwargs["json"]["deviceCode"], [e for e, _ in wire].count(LOGIN)))
+        # Go on only once the rejected read is over. A retry that didn't wait
+        # for this one would log in first
+        await asyncio.wait({await rejected_read})
 
     cloud.post(
         DATA_URL,
@@ -68,12 +68,20 @@ async def test_a_retry_waits_for_the_other_device(api, cloud, api_type, wire):
         callback=answer,
         repeat=True,
     )
+    wire.clear()
 
-    await api.update()
+    # Read one after another, the rejected read would wait for itself forever
+    async with asyncio.timeout(5):
+        await api.update()
 
-    # The slow read ends before the second login; then both are read again
-    assert events[0] == (SHARED_DEVICE_CODE, 1)
-    assert sorted(events[1:]) == [(DEVICE_CODE, 2), (SHARED_DEVICE_CODE, 2)]
+    # The status is the last request of a read
+    steps = [
+        LOGIN if endpoint == LOGIN else body["deviceCode"]
+        for endpoint, body in wire
+        if endpoint in (LOGIN, STATUS)
+    ]
+    assert steps[:2] == [SHARED_DEVICE_CODE, LOGIN]
+    assert sorted(steps[2:]) == [DEVICE_CODE, SHARED_DEVICE_CODE]
 
 
 @cloud_with(RESPONSES | {DATA: DATA_IDLE, STATUS: 500})
@@ -83,3 +91,20 @@ async def test_devices_failing_every_attempt_raise(api, wire):
 
     asked = [body["deviceCode"] for endpoint, body in wire if endpoint == STATUS]
     assert sorted(asked) == [DEVICE_CODE] * 3 + [SHARED_DEVICE_CODE] * 3
+
+
+@cloud_with(RESPONSES | {DATA: DATA_IDLE, STATUS: 500})
+async def test_debug_log_has_every_failing_device_without_the_token(api, caplog):
+    with (
+        caplog.at_level(logging.DEBUG),
+        pytest.raises(ClientResponseError, match="500"),
+    ):
+        await api.update()
+
+    for code in (DEVICE_CODE, SHARED_DEVICE_CODE):
+        assert f"Failed to update device {code}, Error: ClientResponseError: 500" in (
+            caplog.text
+        )
+
+    # The one synthetic/login.json hands out
+    assert "test-token" not in caplog.text
