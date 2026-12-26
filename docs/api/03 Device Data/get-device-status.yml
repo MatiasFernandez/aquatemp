@@ -24,8 +24,9 @@ docs: |-
   Whether the device is online and whether it has a fault.
 
   **From the integration.** Polled after Get Data By Code. When
-  `objectResult.isFault` is set, the integration follows with Get Fault
-  Data. The cloud takes 4 to 5 minutes to report `OFFLINE` after the device
+  `objectResult.isFault` is `true`, the Fault sensor turns on and the
+  integration follows with Get Fault Data; a missing flag counts as no fault.
+  The cloud takes 4 to 5 minutes to report `OFFLINE` after the device
   drops.
 
   **Probed (2026-10).**

@@ -33,7 +33,6 @@ from ..cloud.consts import (
     CONFIG_INLET_WATER_TEMPERATURE,
     CONFIG_OUTLET_WATER_TEMPERATURE,
     CONFIG_SET_MODE,
-    POWER_MODE_ON,
 )
 from ..cloud.device_profiles import DeviceProfile
 from ..cloud.modes import Mode
@@ -119,7 +118,7 @@ DEFAULT_ENTITY_DESCRIPTIONS: list[AquaTempEntityDescription] = [
     AquaTempBinarySensorEntityDescription(
         key="is_fault",
         name="Fault",
-        on_value=POWER_MODE_ON,
+        on_value=True,
         device_class=BinarySensorDeviceClass.PROBLEM,
         attributes=["fault"],
         translation_key="is_fault",
