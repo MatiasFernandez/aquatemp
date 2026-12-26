@@ -60,17 +60,9 @@ class AquaTempConfigManager:
 
         self._config_data = ConfigData()
 
-        self._is_initialized = False
-
         self._store = Store(
             hass, STORAGE_VERSION, CONFIGURATION_FILE, encoder=JSONEncoder
         )
-
-    @property
-    def is_initialized(self) -> bool:
-        is_initialized = self._is_initialized
-
-        return is_initialized
 
     @property
     def entry_id(self) -> str:
@@ -139,8 +131,6 @@ class AquaTempConfigManager:
         self._config_data.update(entry_config)
 
         self._api_profile = await ApiProfile.load(self._config_data.api_type)
-
-        self._is_initialized = True
 
     async def remove(self, entry_id: str):
         store_data = await self._store.async_load()
