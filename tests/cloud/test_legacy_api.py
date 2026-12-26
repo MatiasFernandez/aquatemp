@@ -21,6 +21,7 @@ SHARED_TOBE = "app/device/getMyTobeAppectDeviceShareDataList"
 SHARED_APPECT = "app/device/getMyAppectDeviceShareDataList"
 DATA = "app/device/getDataByCode"
 STATUS = "app/device/getDeviceStatus"
+FAULT = "app/device/getFaultDataByDeviceCode"
 KEEP_ALIVE = "device/sendDevicePassthroughInstruction"
 LOGIN_URL = URL(f"https://cloud.linked-go.com/cloudservice/api/{LOGIN}.json")
 
@@ -129,3 +130,20 @@ async def test_reported_values_become_device_state(api):
         "current": api.get_device_current_temperature(DEVICE_CODE),
         "target": api.get_device_target_temperature(DEVICE_CODE),
     } == {"power": True, "hvac_mode": "heat", "current": 13.0, "target": 28.0}
+
+
+@cloud_with(
+    RESPONSES
+    | {
+        STATUS: {"object_result": {"is_fault": True, "status": "ONLINE"}},
+        FAULT: {"object_result": [{"description": "Water flow failure"}]},
+    }
+)
+async def test_fault_is_read_from_snake_case_fields(api):
+    await api.update()
+
+    device_data = api.get_device_data(DEVICE_CODE)
+    assert (device_data["is_fault"], device_data["fault"]) == (
+        True,
+        "Water flow failure",
+    )

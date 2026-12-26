@@ -742,10 +742,10 @@ class AquaTempAPI:
         object_result = device_status_response.get(param_object_result, {})
 
         device_status = object_result.get(param_status)
-        is_fault = object_result.get(param_is_fault, str(False))
+        is_fault = bool(object_result.get(param_is_fault, False))
         fault_description = None
 
-        if bool(is_fault):
+        if is_fault:
             device_fault_response = await self._post_request(
                 Endpoints.DeviceFault, data
             )
@@ -758,6 +758,7 @@ class AquaTempAPI:
         device_data = self._devices[device_code]
 
         device_data["device_status"] = device_status
+        device_data["is_fault"] = is_fault
 
         if fault_description is None:
             if "fault" in device_data:

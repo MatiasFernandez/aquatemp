@@ -15,6 +15,7 @@ predate this fork and keep their original format.
 
 - Home Assistant 2026.11 no longer logs deprecation warnings about the climate entity's temperatures. Without this change, they would stop working in Home Assistant 2027.11
 - Read the bundled device profiles without the `aiofiles` package, which the integration used without declaring it and so relied on Home Assistant happening to include it
+- The Fault sensor turns on when the cloud reports a fault. It always showed off, even with the fault's description in its attribute
 
 ## [3.6.0] - 2026-11-16
 

@@ -23,7 +23,11 @@ async def test_fault_description_becomes_device_data(api, wire):
         (STATUS, {"deviceCode": DEVICE_CODE}),
         (FAULT, {"deviceCode": DEVICE_CODE}),
     ]
-    assert api.get_device_data(DEVICE_CODE)["fault"] == "Water flow failure"
+    device_data = api.get_device_data(DEVICE_CODE)
+    assert (device_data["is_fault"], device_data["fault"]) == (
+        True,
+        "Water flow failure",
+    )
 
 
 @cloud_with(
@@ -36,12 +40,14 @@ async def test_fault_description_becomes_device_data(api, wire):
 async def test_cleared_fault_is_removed(api, wire):
     await api.update()
 
+    assert api.get_device_data(DEVICE_CODE)["is_fault"] is True
     assert "fault" in api.get_device_data(DEVICE_CODE)
 
     wire.clear()
     await api.update()
 
     assert FAULT not in [endpoint for endpoint, _ in wire]
+    assert api.get_device_data(DEVICE_CODE)["is_fault"] is False
     assert "fault" not in api.get_device_data(DEVICE_CODE)
 
 
@@ -52,23 +58,16 @@ async def test_cleared_fault_is_removed(api, wire):
         FAULT: "synthetic/device_fault_empty",
     }
 )
-async def test_fault_without_records_sets_no_fault(api):
+async def test_fault_without_records_has_no_description(api):
     await api.update()
 
+    assert api.get_device_data(DEVICE_CODE)["is_fault"] is True
     assert "fault" not in api.get_device_data(DEVICE_CODE)
 
 
-@cloud_with(
-    RESPONSES
-    | {
-        STATUS: "synthetic/device_status_no_flag",
-        FAULT: "synthetic/device_fault_empty",
-    }
-)
-async def test_missing_fault_flag_still_reads_the_fault(api, wire):
+@cloud_with(RESPONSES | {STATUS: "synthetic/device_status_no_flag"})
+async def test_missing_fault_flag_counts_as_no_fault(api, wire):
     await api.update()
 
-    # Possible bug: the flag defaults to the string "False", which is
-    # truthy, so a status without isFault still reads the fault
-    assert wire[-1] == (FAULT, {"deviceCode": DEVICE_CODE})
-    assert "fault" not in api.get_device_data(DEVICE_CODE)
+    assert FAULT not in [endpoint for endpoint, _ in wire]
+    assert api.get_device_data(DEVICE_CODE)["is_fault"] is False

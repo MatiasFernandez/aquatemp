@@ -302,9 +302,13 @@ async def test_diagnostic_bits_start_disabled(hass, entry):
     RESPONSES
     | {STATUS: "synthetic/device_status_fault", FAULT: "synthetic/device_fault"}
 )
-async def test_fault_sensor_carries_the_fault_description(hass, entry):
+async def test_fault_sensor_is_on_with_the_fault_description(hass, entry):
     state = state_of(hass, "binary_sensor", "is_fault")
 
-    # Possible bug: the fault is read and stored, but the sensor's state reads
-    # is_fault from the device data, which nothing sets, so it stays off
-    assert (state.state, state.attributes["fault"]) == ("off", "Water flow failure")
+    assert (state.state, state.attributes["fault"]) == ("on", "Water flow failure")
+
+
+async def test_fault_sensor_is_off_without_a_fault(hass, entry):
+    state = state_of(hass, "binary_sensor", "is_fault")
+
+    assert (state.state, state.attributes["fault"]) == ("off", None)
