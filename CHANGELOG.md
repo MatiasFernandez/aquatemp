@@ -10,6 +10,7 @@ predate this fork and keep their original format.
 ### Changed
 
 - Require Home Assistant 2026.1 or newer (was 2025.11)
+- Read all the heat pumps on an account at the same time instead of one after another, so an update takes about as long as the slowest one
 
 ### Fixed
 
