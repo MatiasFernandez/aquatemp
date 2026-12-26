@@ -7,6 +7,10 @@ predate this fork and keep their original format.
 
 ## [Unreleased]
 
+### Added
+
+- When the cloud rejects the stored login, Home Assistant asks for the password again, checks it, and reloads the integration with it. Polling stops until then, instead of logging in again every interval
+
 ### Changed
 
 - Require Home Assistant 2026.1 or newer (was 2025.11)
@@ -15,6 +19,8 @@ predate this fork and keep their original format.
 
 - Home Assistant 2026.11 no longer logs deprecation warnings about the climate entity's temperatures. Without this change, they would stop working in Home Assistant 2027.11
 - Read the bundled device profiles without the `aiofiles` package, which the integration used without declaring it and so relied on Home Assistant happening to include it
+- Setup logs in and reads the devices before it finishes. A cloud or network failure then retries the setup later instead of loading with nothing behind the entities, and the integration no longer waits for Home Assistant to finish starting before its first poll
+- The entities show the first poll's values as soon as they are created, and a change made from Home Assistant, or a new temperature unit, shows straight away instead of after a 10-second wait
 
 ## [3.6.0] - 2026-11-16
 

@@ -1,6 +1,8 @@
 """Options flow on a real Home Assistant: editing an entry's credentials, title,
 polling interval, request timeout and session token logging."""
 
+from unittest.mock import AsyncMock, patch
+
 import pytest
 import voluptuous as vol
 
@@ -142,3 +144,22 @@ async def test_out_of_range_settings_are_refused(hass, api_type, entry, field, v
         await hass.config_entries.options.async_configure(
             result["flow_id"], new_settings(api_type) | {field: value}
         )
+
+
+@cloud_with(
+    RESPONSES | {LOGIN: [*["synthetic/login_rejected"] * 3, *["synthetic/login"] * 2]}
+)
+async def test_new_settings_load_an_entry_whose_setup_was_rejected(
+    hass, api_type, config_entry
+):
+    with patch("custom_components.aqua_temp.cloud.client.sleep", new=AsyncMock()):
+        await hass.config_entries.async_setup(config_entry.entry_id)
+        await hass.async_block_till_done()
+    before = config_entry.state
+
+    await submit(hass, config_entry, new_settings(api_type))
+
+    assert (before, config_entry.state) == (
+        ConfigEntryState.SETUP_ERROR,
+        ConfigEntryState.LOADED,
+    )

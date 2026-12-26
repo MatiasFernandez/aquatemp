@@ -9,7 +9,7 @@ from typing import Any
 from cryptography.fernet import InvalidToken
 
 from homeassistant.config_entries import ConfigEntry, ConfigFlow, OptionsFlow
-from homeassistant.core import HomeAssistant
+from homeassistant.core import HomeAssistant, callback
 from homeassistant.helpers.aiohttp_client import async_create_clientsession
 
 from ..cloud.client import AquaTempAPI
@@ -30,6 +30,52 @@ from .aqua_temp_config_manager import AquaTempConfigManager
 from .password_manager import PasswordManager
 
 _LOGGER = logging.getLogger(__name__)
+
+
+async def async_check_login(
+    hass: HomeAssistant,
+    config_manager: AquaTempConfigManager,
+    request_timeout: int,
+) -> None:
+    """Log in with the initialized config manager's credentials and read the
+    devices; raises LoginError when the cloud rejects them."""
+    # A flow runs outside config entry setup, so HA would only detach an
+    # auto-cleaned session at shutdown, keeping one per submission until then.
+    # Detach it here instead; close() would act on HA's shared connector.
+    session = async_create_clientsession(hass, auto_cleanup=False)
+
+    try:
+        api = AquaTempAPI(
+            session,
+            config_manager.credentials,
+            config_manager.api_profile,
+            config_manager.device_profiles,
+            request_timeout=request_timeout,
+        )
+
+        await api.initialize(True)
+
+    finally:
+        session.detach()
+
+
+@callback
+def async_update_and_reload(
+    hass: HomeAssistant, entry: ConfigEntry, **changes: Any
+) -> None:
+    """Update the entry and have it load again with the changes.
+
+    A loaded entry's update listener reloads it. An entry whose setup failed,
+    as when the cloud rejects the login at startup, has none.
+    """
+    # Read before the update: the listener's reload may start at once, which
+    # removes the listener
+    reloads_itself = bool(entry.update_listeners)
+
+    hass.config_entries.async_update_entry(entry, **changes)
+
+    if not reloads_itself:
+        hass.config_entries.async_schedule_reload(entry.entry_id)
 
 
 class IntegrationFlowManager:
@@ -92,27 +138,11 @@ class IntegrationFlowManager:
             try:
                 await self._config_manager.initialize(user_input)
 
-                # A flow runs outside config entry setup, so HA would only
-                # detach an auto-cleaned session at shutdown, keeping one per
-                # submission until then. Detach it here instead; close() would
-                # act on HA's shared connector.
-                session = async_create_clientsession(self._hass, auto_cleanup=False)
-
-                try:
-                    api = AquaTempAPI(
-                        session,
-                        self._config_manager.credentials,
-                        self._config_manager.api_profile,
-                        self._config_manager.device_profiles,
-                        request_timeout=user_input.get(
-                            CONF_REQUEST_TIMEOUT, API_REQUEST_TIMEOUT
-                        ),
-                    )
-
-                    await api.initialize(True)
-
-                finally:
-                    session.detach()
+                await async_check_login(
+                    self._hass,
+                    self._config_manager,
+                    user_input.get(CONF_REQUEST_TIMEOUT, API_REQUEST_TIMEOUT),
+                )
 
                 _LOGGER.debug("User inputs are valid")
 
@@ -175,10 +205,14 @@ class IntegrationFlowManager:
         await PasswordManager.encrypt(self._hass, config_data)
 
         # Options are written here too, in the same update as data and title, so
-        # the update listener reloads the entry once. The options flow's own write
-        # of the same options afterwards is then a no-op.
-        self._hass.config_entries.async_update_entry(
-            entry, data=config_data, title=title, options=config_options
+        # the entry reloads once. The options flow's own write of the same options
+        # afterwards is then a no-op.
+        async_update_and_reload(
+            self._hass,
+            entry,  # ty: ignore[invalid-argument-type]
+            data=config_data,
+            title=title,
+            options=config_options,
         )
 
         return config_options
