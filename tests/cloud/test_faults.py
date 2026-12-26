@@ -1,5 +1,8 @@
 """Faults: getDeviceStatus decides whether to read the fault, which lands in device data."""
 
+from aiohttp import ClientResponseError
+import pytest
+
 from .mock_cloud import DATA, DATA_IDLE, DEVICE_CODE, cloud_with
 
 # Literal on purpose: the expected values must not come from the config under test
@@ -71,3 +74,12 @@ async def test_missing_fault_flag_counts_as_no_fault(api, wire):
 
     assert FAULT not in [endpoint for endpoint, _ in wire]
     assert api.get_device_data(DEVICE_CODE)["is_fault"] is False
+
+
+@cloud_with(RESPONSES | {STATUS: "synthetic/device_status_fault", FAULT: 500})
+async def test_failed_read_of_the_details_keeps_the_fault(api):
+    with pytest.raises(ClientResponseError):
+        await api.update()
+
+    device_data = api.get_device_data(DEVICE_CODE)
+    assert (device_data["is_fault"], device_data["device_status"]) == (True, "ONLINE")

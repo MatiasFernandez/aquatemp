@@ -135,11 +135,11 @@ async def test_reported_values_become_device_state(api):
 @cloud_with(
     RESPONSES
     | {
-        STATUS: {"object_result": {"is_fault": True, "status": "ONLINE"}},
-        FAULT: {"object_result": [{"description": "Water flow failure"}]},
+        STATUS: "synthetic/device_status_fault",
+        FAULT: "synthetic/device_fault",
     }
 )
-async def test_fault_is_read_from_snake_case_fields(api):
+async def test_legacy_fault_is_reported(api):
     await api.update()
 
     device_data = api.get_device_data(DEVICE_CODE)
