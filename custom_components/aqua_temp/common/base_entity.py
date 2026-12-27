@@ -102,9 +102,9 @@ class BaseEntity(CoordinatorEntity[AquaTempCoordinator]):
 
     @property
     def available(self) -> bool:
-        """Unavailable while the device is offline, unless the entity doesn't
-        show its values: the cloud keeps answering with the last ones it got,
-        as if they were current."""
+        """Unavailable while the client's is_device_offline says so, unless the
+        entity doesn't show the device's values: the cloud keeps answering with
+        the last ones it got, as if they were current."""
         is_offline = self.local_coordinator.is_device_offline(self._device_code)
 
         return super().available and (

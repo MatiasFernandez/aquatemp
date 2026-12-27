@@ -1077,3 +1077,49 @@ async def test_control_to_a_device_that_went_offline_fails_with_a_clear_error(
         )
 
     assert failure.value.translation_key == "device_offline"
+
+
+# An old Aqua Temp account, whose cloud reports the device offline. Nobody has
+# checked that status on its host, so it isn't acted on
+OLD_ACCOUNT_OFFLINE = {
+    "app/device/getDataByCode": "synthetic/get_data_by_code",
+    "device/sendDevicePassthroughInstruction": "synthetic/passthrough_success",
+    STATUS: "synthetic/device_status_offline",
+    CONTROL: {"error_code": "0", "error_msg": "Success", "object_result": None},
+}
+
+
+@pytest.mark.parametrize("api_type", ["aqua_temp_old"])
+@cloud_with(OLD_ACCOUNT_OFFLINE)
+async def test_offline_status_of_an_old_account_only_shows_in_the_status_sensor(
+    hass, entry
+):
+    states = available_states(hass, entry)
+
+    # Every entity the account gets, as when the device is online
+    assert set(states) == expected_unique_ids(
+        skipped=BIT_CODES, reads_a_maximum_frequency=False
+    )
+    assert states[unique_id("climate", "Mode")] == "heat"
+    assert states[unique_id("binary_sensor", "device_status")] == "off"
+
+
+@pytest.mark.parametrize("api_type", ["aqua_temp_old"])
+@cloud_with(OLD_ACCOUNT_OFFLINE)
+async def test_old_account_controls_a_device_reported_offline(hass, entry, wire):
+    wire.clear()
+
+    await hass.services.async_call(
+        "climate",
+        "set_temperature",
+        {"entity_id": climate_entity_id(hass), "temperature": 26.5},
+        blocking=True,
+    )
+
+    [control] = [body for endpoint, body in wire if endpoint == CONTROL]
+    assert control == {
+        "param": [
+            {"device_code": DEVICE_CODE, "protocol_code": "R02", "value": 26.5},
+            {"device_code": DEVICE_CODE, "protocol_code": "Set_Temp", "value": 26.5},
+        ]
+    }

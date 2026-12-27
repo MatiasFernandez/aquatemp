@@ -446,8 +446,8 @@ class AquaTempAPI:
     ):
         """Send a control, retrying only what another attempt can fix.
 
-        Refused with DeviceOfflineError, without a request, while the last
-        poll found the device offline: the cloud would only give up on it
+        Refused with DeviceOfflineError, without a request, while
+        is_device_offline says so: the cloud would only give up on the device
         after about 50 s.
 
         A connection error or a 5xx is retried, up to API_MAX_ATTEMPTS
@@ -1104,9 +1104,15 @@ class AquaTempAPI:
     def is_device_offline(self, device_code: str) -> bool:
         """Whether the last poll found the device offline.
 
-        False when the cloud reported neither online nor offline. Lags: the
-        cloud takes 4 to 5 minutes to notice the device dropped.
+        False when the cloud reported neither online nor offline, and always
+        for an API type whose profile turns offline_status off: nobody has
+        checked that its cloud reports it right, and acting on a wrong one
+        would block a working device. Lags: the cloud takes 4 to 5 minutes to
+        notice the device dropped.
         """
+        if not self._api_profile.get(APIParam.OfflineStatus):
+            return False
+
         device_data = self.get_device_data(device_code) or {}
         is_offline = device_data.get("device_status") == DEVICE_STATUS_OFFLINE
 

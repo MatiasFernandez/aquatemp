@@ -26,7 +26,10 @@ docs: |-
   **From the integration.** Polled after Get Data By Code. When
   `objectResult.isFault` is set, the integration follows with Get Fault
   Data. The cloud takes 4 to 5 minutes to report `OFFLINE` after the device
-  drops.
+  drops. While it reports `OFFLINE`, the integration refuses controls and
+  makes the entities showing the device's values unavailable, except for old
+  Aqua Temp accounts: nobody has checked `status` on their host, so there it
+  only drives the Status sensor.
 
   **Probed (2026-10).**
 

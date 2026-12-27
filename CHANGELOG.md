@@ -16,6 +16,7 @@ predate this fork and keep their original format.
 - Home Assistant 2026.11 no longer logs deprecation warnings about the climate entity's temperatures. Without this change, they would stop working in Home Assistant 2027.11
 - Read the bundled device profiles without the `aiofiles` package, which the integration used without declaring it and so relied on Home Assistant happening to include it
 - The setup and Configure forms say "Failed to connect to the cloud, please try again" when the cloud doesn't answer in time, can't be reached or answers with an error, instead of "Unknown error occurred" and a traceback in the log. The entry is left as it was
+- On old Aqua Temp accounts, a heat pump the cloud reports offline keeps its entities available and can be controlled, as before 3.4.0. Nobody has checked whether that cloud reports the offline state correctly, and a wrong one would block a working heat pump. The Status sensor still shows what the cloud reports. If the heat pump really is offline, its entities show the last values the cloud got as if they were current, and a control is sent anyway instead of being refused right away
 
 ## [3.6.0] - 2026-11-16
 
