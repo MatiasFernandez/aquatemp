@@ -39,13 +39,15 @@ This fork uses the same integration domain (`aqua_temp`) as upstream and its oth
 | Title    | Name of the config entry. Defaults to "Aqua Temp".                                        |
 | Username | The email address you log in to the app with, exactly as registered (no trailing spaces). |
 | Password | The app password.                                                                         |
-| API type | Which backend the account is on, by the app you use (below).                              |
+| API type | Which app the account was created in (below).                                             |
 
 | API type            | Use it for                                                                                                                                                                         |
 | ------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Aqua Temp           | The current Aqua Temp app.                                                                                                                                                         |
-| HiTemp              | The HiTemp app. Today it reaches the same backend as Aqua Temp.                                                                                                                    |
+| HiTemp              | Accounts created in the HiTemp app.                                                                                                                                                |
 | Aqua Temp (<=1.5.8) | Accounts on the legacy backend used by Aqua Temp app versions up to 1.5.8. The server still responds, but this option hasn't been tested recently; only try it if the others fail. |
+
+The cloud keeps a separate account for each app, so the same email can have an Aqua Temp account and a HiTemp account, each with its own password and heat pumps. Pick the API type of the app where you log in with that email and password; with the wrong one, login fails with "Invalid credentials".
 
 You can add several config entries, one per account, and each account can have several heat pumps. To change the credentials or API type later, open the integration's **Configure** dialog.
 
