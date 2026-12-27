@@ -15,6 +15,7 @@
   "data_codes": "codes",
   "bit_codes": "bitCodes",
   "semantic_codes": true,
+  "offline_status": true,
   "protocol_code": "protocolCode",
   "is_fault": "isFault",
   "status": "status",
