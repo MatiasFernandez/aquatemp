@@ -50,7 +50,16 @@ docs: |-
   script hashes the password.
 
   **From the integration.** The body is `userName` and the MD5 hex digest of
-  the password. The token comes back at `objectResult["x-token"]`.
+  the password; the HiTemp API type adds `"appId": "13"`. The token comes back
+  at `objectResult["x-token"]`.
+
+  **Probed (2026).** The cloud keeps one account per email for each app, and
+  `appId` picks which one the login looks up: none or `"14"` finds the Aqua
+  Temp app's account, `"13"` the HiTemp app's. The same email can have both,
+  with different passwords. To log in here with a HiTemp app account, add
+  `"appId": "13"` to the body. The HiTemp app also sends `areaCode` (the
+  phone's language), `type` and `loginSource`; none of them changed which
+  account was found.
 
   **Probed (2026).** Errors come back as HTTP 200 with the code in
   `error_msg_code`:

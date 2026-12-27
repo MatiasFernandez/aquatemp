@@ -11,7 +11,14 @@ from custom_components.aqua_temp.cloud.api_types import APIType
 from custom_components.aqua_temp.cloud.client import AquaTempAPI, Credentials
 from custom_components.aqua_temp.cloud.exceptions import LoginError
 
-from .mock_cloud import DATA, DATA_IDLE, DEVICE_CODE, cloud_with, load_fixture
+from .mock_cloud import (
+    BASE_RESPONSES,
+    DATA,
+    DATA_IDLE,
+    DEVICE_CODE,
+    cloud_with,
+    load_fixture,
+)
 
 # Literal on purpose: the expected values must not come from the config under test
 LOGIN = "app/user/login"
@@ -19,6 +26,13 @@ LOGIN_URL = URL(f"https://cloud.linked-go.com:449/crmservice/api/{LOGIN}")
 
 # MD5 of test-password
 PASSWORD_HASH = "dfb450efddbb5387197c84460623675b"
+
+# HiTemp has no fixtures of its own: it shares Aqua Temp's host and field
+# names, so it is served Aqua Temp's responses
+HI_TEMP_RESPONSES = {
+    endpoint: load_fixture(APIType.AquaTemp, name)
+    for endpoint, name in BASE_RESPONSES.items()
+}
 
 
 @pytest.fixture
@@ -42,6 +56,7 @@ def tokens_sent(cloud) -> set[str | None]:
 
 
 async def test_login_sends_username_and_password_hash(client, wire):
+    """No appId, which logs in to the Aqua Temp app's account."""
     await client.initialize(throw_error=True)
 
     assert wire[0] == (
@@ -49,6 +64,19 @@ async def test_login_sends_username_and_password_hash(client, wire):
         {"userName": "test@example.com", "password": PASSWORD_HASH},
     )
     assert client.login_details == {"x-token": "test-token"}
+
+
+@pytest.mark.parametrize("api_type", [str(APIType.HiTemp)])
+@cloud_with(HI_TEMP_RESPONSES)
+async def test_hi_temp_login_asks_for_the_hitemp_app_account(client, wire):
+    """The cloud keeps a separate account per app for the same email; appId 13
+    is the HiTemp app's. Without it, the cloud looks up the Aqua Temp account."""
+    await client.initialize(throw_error=True)
+
+    assert wire[0] == (
+        LOGIN,
+        {"userName": "test@example.com", "password": PASSWORD_HASH, "appId": "13"},
+    )
 
 
 def test_credentials_repr_hides_the_password():
