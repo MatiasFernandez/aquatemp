@@ -21,6 +21,7 @@ class APIParam(StrEnum):
     DataCodes = "data_codes"
     BitCodes = "bit_codes"
     SemanticCodes = "semantic_codes"
+    OfflineStatus = "offline_status"
     ProtocolCode = "protocol_code"
     IsFault = "is_fault"
     Status = "status"

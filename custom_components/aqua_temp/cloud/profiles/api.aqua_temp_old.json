@@ -14,6 +14,7 @@
   "data_endpoint": "app/device/getDataByCode",
   "data_codes": "protocal_codes",
   "semantic_codes": false,
+  "offline_status": false,
   "protocol_code": "protocol_code",
   "is_fault": "is_fault",
   "status": "status",

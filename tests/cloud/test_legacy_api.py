@@ -1,5 +1,6 @@
 """The legacy Aqua Temp API type: its own host and .json suffix, snake_case
-field names, and a keep-alive instruction before each read."""
+field names, a keep-alive instruction before each read, and an offline status
+that isn't acted on."""
 
 import json
 import logging
@@ -21,6 +22,7 @@ SHARED_TOBE = "app/device/getMyTobeAppectDeviceShareDataList"
 SHARED_APPECT = "app/device/getMyAppectDeviceShareDataList"
 DATA = "app/device/getDataByCode"
 STATUS = "app/device/getDeviceStatus"
+CONTROL = "app/device/control"
 KEEP_ALIVE = "device/sendDevicePassthroughInstruction"
 LOGIN_URL = URL(f"https://cloud.linked-go.com/cloudservice/api/{LOGIN}.json")
 
@@ -129,3 +131,26 @@ async def test_reported_values_become_device_state(api):
         "current": api.get_device_current_temperature(DEVICE_CODE),
         "target": api.get_device_target_temperature(DEVICE_CODE),
     } == {"power": True, "hvac_mode": "heat", "current": 13.0, "target": 28.0}
+
+
+@cloud_with(
+    RESPONSES
+    | {
+        STATUS: "synthetic/device_status_offline",
+        CONTROL: {"error_code": "0", "error_msg": "Success", "object_result": None},
+    }
+)
+async def test_write_is_sent_although_the_cloud_reports_offline(api, wire):
+    await api.update()
+    wire.clear()
+
+    await api.set_temperature(DEVICE_CODE, 26.5)
+
+    assert [endpoint for endpoint, _ in wire] == [CONTROL]
+
+
+@cloud_with(RESPONSES | {STATUS: "synthetic/device_status_offline"})
+async def test_offline_status_is_still_reported(api):
+    await api.update()
+
+    assert api.get_device_data(DEVICE_CODE)["device_status"] == "OFFLINE"

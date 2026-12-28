@@ -1,5 +1,6 @@
 """API profiles: where each API type reads device data, what it calls the codes,
-and whether it reads through the semantic codes."""
+whether it reads through the semantic codes, and whether its offline status is
+acted on."""
 
 import pytest
 
@@ -16,6 +17,12 @@ DATA_REQUESTS = {
 SEMANTIC_CODES = {
     APIType.AquaTemp: True,
     APIType.HiTemp: False,
+    APIType.AquaTempOld: False,
+}
+
+OFFLINE_STATUS = {
+    APIType.AquaTemp: True,
+    APIType.HiTemp: True,
     APIType.AquaTempOld: False,
 }
 
@@ -46,3 +53,12 @@ async def test_reads_through_semantic_codes(profile_type, expected):
     profile = await ApiProfile.load(profile_type)
 
     assert profile.get(APIParam.SemanticCodes) is expected
+
+
+@pytest.mark.parametrize(
+    ("profile_type", "expected"), OFFLINE_STATUS.items(), ids=list(OFFLINE_STATUS)
+)
+async def test_acts_on_the_offline_status(profile_type, expected):
+    profile = await ApiProfile.load(profile_type)
+
+    assert profile.get(APIParam.OfflineStatus) is expected
