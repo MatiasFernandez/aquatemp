@@ -27,6 +27,12 @@ Fixtures live in [tests/cloud/fixtures/](cloud/fixtures/), one folder per API ty
 
 The committed files pinning what every product's profile resolves to, and when to regenerate them, are described in the [profiles README](../custom_components/aqua_temp/cloud/profiles/README.md#resolved-profile-references).
 
+## Legacy behavior reference
+
+[test_legacy_behavior.py](integration/test_legacy_behavior.py) compares what a legacy (`aqua_temp_old`) config entry does with a committed reference, [legacy_behavior.json](integration/legacy_behavior.json), so that work on the other API types and on profiles can't change it by accident. The test's docstring says what is compared.
+
+[AGENTS.md](AGENTS.md) says when the reference may be regenerated, and the [profiles README](../custom_components/aqua_temp/cloud/profiles/README.md#legacy-behavior-reference) has the command.
+
 ## Mutation testing
 
 [mutmut](https://mutmut.readthedocs.io/) checks that the tests catch changes to the code: it applies small edits (mutants) to the modules in `source_paths` under `[tool.mutmut]` in [pyproject.toml](../pyproject.toml), and runs the tests covering each one. Run it on demand, not in CI, when adding or reviewing tests.
