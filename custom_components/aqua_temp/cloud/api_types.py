@@ -6,6 +6,7 @@ from .endpoints import Endpoints
 
 class APIParam(StrEnum):
     URL = "url"
+    AppId = "app_id"
     Username = "user_name"
     UserId = "user_id"
     Suffix = "suffix"

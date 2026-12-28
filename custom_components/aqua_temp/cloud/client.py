@@ -777,6 +777,14 @@ class AquaTempAPI:
 
         data = {param_username: credentials.username, "password": password_hashed}
 
+        # The cloud keeps one account per email for each app; appId picks
+        # which app's account to log in to, and without it the cloud looks up
+        # the Aqua Temp one
+        app_id = self._api_profile.get(APIParam.AppId)
+
+        if app_id is not None:
+            data["appId"] = app_id
+
         login_response = await self._post_request(Endpoints.Login, data)
         object_result = login_response.get(param_object_result) or {}
 

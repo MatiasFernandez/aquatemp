@@ -1,5 +1,6 @@
 {
   "url": "https://cloud.linked-go.com:449/crmservice/api",
+  "app_id": "13",
   "user_name": "userName",
   "user_id": "userId",
   "suffix": "",

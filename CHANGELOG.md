@@ -13,6 +13,7 @@ predate this fork and keep their original format.
 
 ### Fixed
 
+- Accounts created in the HiTemp app can log in with the HiTemp API type. Login failed with "Invalid credentials" because the integration looked up the Aqua Temp app's account for that email, which the cloud keeps separately
 - Home Assistant 2026.11 no longer logs deprecation warnings about the climate entity's temperatures. Without this change, they would stop working in Home Assistant 2027.11
 - Read the bundled device profiles without the `aiofiles` package, which the integration used without declaring it and so relied on Home Assistant happening to include it
 - The setup and Configure forms say "Failed to connect to the cloud, please try again" when the cloud doesn't answer in time, can't be reached or answers with an error, instead of "Unknown error occurred" and a traceback in the log. The entry is left as it was

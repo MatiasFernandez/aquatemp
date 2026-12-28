@@ -52,7 +52,7 @@ A password longer than 16 characters hashed whole fails with `1400034`; see Logi
 
 ## API variants
 
-The integration knows three API types, each described by a profile in [custom_components/aqua_temp/cloud/profiles/](../../custom_components/aqua_temp/cloud/profiles/). The collection targets the current one, which [api.aqua_temp.json](../../custom_components/aqua_temp/cloud/profiles/api.aqua_temp.json) and [api.hi_temp.json](../../custom_components/aqua_temp/cloud/profiles/api.hi_temp.json) share: same host, same field names. HiTemp accounts work with it unchanged.
+The integration knows three API types, each described by a profile in [custom_components/aqua_temp/cloud/profiles/](../../custom_components/aqua_temp/cloud/profiles/). The collection targets the current one, which [api.aqua_temp.json](../../custom_components/aqua_temp/cloud/profiles/api.aqua_temp.json) and [api.hi_temp.json](../../custom_components/aqua_temp/cloud/profiles/api.hi_temp.json) share: same host, same field names. HiTemp app accounts need `"appId": "13"` in the login body; see Login's notes.
 
 The legacy [api.aqua_temp_old.json](../../custom_components/aqua_temp/cloud/profiles/api.aqua_temp_old.json) isn't covered. It uses another host (`cloud.linked-go.com/cloudservice/api`), appends `.json` to every path and spells every field in snake_case (`device_code`, `protocal_codes`, `object_result`), so it would need its own set of requests. Login on the current host doesn't recognise its `user_name` field.
 
