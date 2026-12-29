@@ -1,0 +1,2303 @@
+{
+  "lists": {
+    "<list 1>": [
+      "1245226668902080512",
+      "1132174963097280512",
+      "1656269521923575808",
+      "1663080854333558784",
+      "1596427678569979904",
+      "1674238226096406528",
+      "1650063968998252544",
+      "1668781858447085568",
+      "1186904563333062656",
+      "1158905952238313472",
+      "1442284873216843776",
+      "1732565142225256450",
+      "1548963836789501952",
+      "1669159229372477440",
+      "1650758828508766208",
+      "1845987289788989441",
+      "1245644363707658240",
+      "1411880504755519488",
+      "1580015159123103744",
+      "1723968101434449921",
+      "1747074936915042306",
+      "1747077846280486914",
+      "1752888899863797762",
+      "1777261505886740482",
+      "1811606097627443201",
+      "1821729460190392321",
+      "1833329364592959490",
+      "1855893688663838722",
+      "1905164506956177410",
+      "2034832864020103169",
+      "2039970527406370818"
+    ],
+    "<list 2>": [
+      "Mode",
+      "Power",
+      "Mode",
+      "Manual-mute",
+      "Set_Temp",
+      "2074",
+      "2075",
+      "2076",
+      "2077",
+      "1158",
+      "1159",
+      "2064",
+      "ver",
+      "software_code",
+      "/01",
+      "/02",
+      "D01",
+      "D02",
+      "D03",
+      "D04",
+      "D05",
+      "D06",
+      "D07",
+      "E01",
+      "E02",
+      "E03",
+      "E04",
+      "E05",
+      "G01",
+      "G02",
+      "G03",
+      "G04",
+      "H01",
+      "H03",
+      "H07",
+      "H30",
+      "H31",
+      "H32",
+      "H98",
+      "H99",
+      "N01",
+      "N02",
+      "N03",
+      "N04",
+      "N05",
+      "N06",
+      "N07",
+      "N08",
+      "N09",
+      "N10",
+      "N11",
+      "R01",
+      "R03",
+      "R04",
+      "R05",
+      "R06",
+      "R07",
+      "R08",
+      "R09",
+      "R10",
+      "R12",
+      "R14",
+      "R15",
+      "R17",
+      "R18",
+      "R19",
+      "R20",
+      "O01",
+      "O02",
+      "O03",
+      "O04",
+      "O05",
+      "O06",
+      "O07",
+      "O08",
+      "O09",
+      "O10",
+      "O11",
+      "O12",
+      "O13",
+      "O14",
+      "O15",
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S05",
+      "S06",
+      "T01",
+      "T02",
+      "T03",
+      "T04",
+      "T05",
+      "T06",
+      "T10",
+      "T11",
+      "T12"
+    ],
+    "<list 3>": [
+      "Mode",
+      "Power",
+      "Mode",
+      "Manual-mute",
+      "Set_Temp",
+      "2074",
+      "2075",
+      "2076",
+      "2077",
+      "1158",
+      "1159",
+      "2064",
+      "ver",
+      "software_code",
+      "D01",
+      "D01-bar",
+      "D02",
+      "D03",
+      "D04",
+      "D06",
+      "D07",
+      "D08",
+      "D08-bar",
+      "D09",
+      "D10",
+      "D10-bar",
+      "E01",
+      "E02",
+      "E03",
+      "E04",
+      "E05",
+      "E06",
+      "E07",
+      "E09",
+      "E10",
+      "E11",
+      "E12",
+      "F01",
+      "F02",
+      "F02-bar",
+      "F03",
+      "F03-bar",
+      "F04",
+      "F04-bar",
+      "F05",
+      "F05-bar",
+      "F06",
+      "F06-bar",
+      "F07",
+      "F07-bar",
+      "F10",
+      "F11",
+      "F11-r",
+      "F12",
+      "F12-r",
+      "F13",
+      "F13-r",
+      "F14",
+      "F15",
+      "F16",
+      "F16-r",
+      "F17",
+      "F18",
+      "F19",
+      "F19-r",
+      "F20",
+      "H01",
+      "H02",
+      "H03",
+      "H06",
+      "H07",
+      "H08",
+      "H09",
+      "H10",
+      "H11",
+      "H12",
+      "H13",
+      "H14",
+      "H15",
+      "H16",
+      "H17",
+      "H18",
+      "H19",
+      "H20",
+      "H21",
+      "H22",
+      "H23",
+      "H24",
+      "H25",
+      "H26",
+      "H27",
+      "H28",
+      "H29",
+      "H30",
+      "H31",
+      "H32",
+      "H33",
+      "H34",
+      "H35",
+      "H36",
+      "H37",
+      "H38",
+      "H39",
+      "H40",
+      "H41",
+      "H42",
+      "H43",
+      "O01",
+      "O02",
+      "O03",
+      "O04",
+      "O05",
+      "O06",
+      "O07",
+      "O08",
+      "O09",
+      "P01",
+      "P02",
+      "P03",
+      "P04",
+      "P05",
+      "P06",
+      "P07",
+      "P08",
+      "P09",
+      "R01",
+      "R02",
+      "R03",
+      "R04",
+      "R05",
+      "R08",
+      "R09",
+      "R10",
+      "R11",
+      "R12",
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S05",
+      "S06",
+      "T01",
+      "T02",
+      "T03",
+      "T04",
+      "T05",
+      "T06",
+      "T07",
+      "T08",
+      "T09",
+      "T10",
+      "T11",
+      "T12",
+      "T13",
+      "T14",
+      "T15",
+      "T16",
+      "T17",
+      "T18",
+      "T19",
+      "T20",
+      "T21",
+      "T22",
+      "T23",
+      "T24",
+      "T25",
+      "T26",
+      "T27",
+      "T28"
+    ],
+    "<list 4>": [
+      "Mode",
+      "Power",
+      "Mode",
+      "Manual-mute",
+      "Set_Temp",
+      "2074",
+      "2075",
+      "2076",
+      "2077",
+      "1158",
+      "1159",
+      "2064",
+      "ver",
+      "software_code",
+      "D01",
+      "D01-bar",
+      "D02",
+      "D03",
+      "D04",
+      "D06",
+      "D07",
+      "D08",
+      "D08-bar",
+      "D09",
+      "D10",
+      "D10-bar",
+      "E01",
+      "E02",
+      "E03",
+      "E04",
+      "E05",
+      "E06",
+      "E07",
+      "E09",
+      "E10",
+      "E11",
+      "E12",
+      "F01",
+      "F02",
+      "F02-bar",
+      "F03",
+      "F03-bar",
+      "F04",
+      "F04-bar",
+      "F05",
+      "F05-bar",
+      "F06",
+      "F06-bar",
+      "F07",
+      "F07-bar",
+      "F10",
+      "F11",
+      "F11-r",
+      "F12",
+      "F12-r",
+      "F13",
+      "F13-r",
+      "F14",
+      "F15",
+      "F16",
+      "F16-r",
+      "F17",
+      "F18",
+      "F19",
+      "F19-r",
+      "F20",
+      "H01",
+      "H02",
+      "H03",
+      "H06",
+      "H07",
+      "H08",
+      "H09",
+      "H10",
+      "H11",
+      "H12",
+      "H13",
+      "H14",
+      "H15",
+      "H16",
+      "H17",
+      "H18",
+      "H19",
+      "H20",
+      "H21",
+      "H22",
+      "H23",
+      "H24",
+      "H25",
+      "H26",
+      "H27",
+      "H28",
+      "H29",
+      "H30",
+      "H31",
+      "H32",
+      "H33",
+      "H34",
+      "H35",
+      "H36",
+      "H37",
+      "H38",
+      "H39",
+      "H40",
+      "H41",
+      "H42",
+      "H43",
+      "O01",
+      "O02",
+      "O03",
+      "O04",
+      "O05",
+      "O06",
+      "O07",
+      "O08",
+      "O09",
+      "P01",
+      "P02",
+      "P03",
+      "P04",
+      "P05",
+      "P06",
+      "P07",
+      "P08",
+      "P09",
+      "R01",
+      "R02",
+      "R03",
+      "R04",
+      "R05",
+      "R08",
+      "R09",
+      "R10",
+      "R11",
+      "R12",
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S05",
+      "S06",
+      "T10",
+      "T11",
+      "T12",
+      "T13",
+      "T14",
+      "T15",
+      "T16",
+      "T17",
+      "T18",
+      "T19",
+      "T20",
+      "T21",
+      "T22",
+      "T23",
+      "T24",
+      "T25",
+      "T26",
+      "T27",
+      "T28",
+      "T1",
+      "T2",
+      "T3",
+      "T4",
+      "T5",
+      "T6",
+      "T7",
+      "T8",
+      "T9"
+    ]
+  },
+  "products": {
+    "setup": [
+      {
+        "products": ["1245226668902080512"],
+        "setup": {
+          "entry": "loaded",
+          "requests": [
+            {"app/user/login": {"user_name": "test@example.com", "password": "dfb450efddbb5387197c84460623675b"}},
+            {"app/user/getUserInfo": null},
+            {"app/device/deviceList": {"product_ids": "<list 1>", "page_index": 1, "page_size": 999}},
+            {"app/device/getMyTobeAppectDeviceShareDataList": {"product_ids": "<list 1>", "to_user": "test-user"}},
+            {"app/device/getMyAppectDeviceShareDataList": {"product_ids": "<list 1>", "to_user": "test-user", "page_index": 1, "page_size": 999}},
+            {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+            {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 2>"}},
+            {"app/device/getDeviceStatus": {"device_code": "000000000001"}},
+            {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+            {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 2>"}},
+            {"app/device/getDeviceStatus": {"device_code": "000000000001"}}
+          ]
+        }
+      },
+      {
+        "products": [
+          "1132174963097280512",
+          "1656269521923575808",
+          "1663080854333558784",
+          "1596427678569979904",
+          "1674238226096406528",
+          "1650063968998252544",
+          "1668781858447085568",
+          "1186904563333062656",
+          "1158905952238313472",
+          "1732565142225256450",
+          "1548963836789501952",
+          "1669159229372477440",
+          "1650758828508766208",
+          "1845987289788989441",
+          "1245644363707658240",
+          "1411880504755519488",
+          "1580015159123103744",
+          "1723968101434449921",
+          "1747074936915042306",
+          "1747077846280486914",
+          "1752888899863797762",
+          "1777261505886740482",
+          "1811606097627443201",
+          "1821729460190392321",
+          "1833329364592959490",
+          "1855893688663838722",
+          "1905164506956177410",
+          "2034832864020103169",
+          "2039970527406370818"
+        ],
+        "setup": {
+          "entry": "loaded",
+          "requests": [
+            {"app/user/login": {"user_name": "test@example.com", "password": "dfb450efddbb5387197c84460623675b"}},
+            {"app/user/getUserInfo": null},
+            {"app/device/deviceList": {"product_ids": "<list 1>", "page_index": 1, "page_size": 999}},
+            {"app/device/getMyTobeAppectDeviceShareDataList": {"product_ids": "<list 1>", "to_user": "test-user"}},
+            {"app/device/getMyAppectDeviceShareDataList": {"product_ids": "<list 1>", "to_user": "test-user", "page_index": 1, "page_size": 999}},
+            {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+            {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 3>"}},
+            {"app/device/getDeviceStatus": {"device_code": "000000000001"}},
+            {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+            {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 3>"}},
+            {"app/device/getDeviceStatus": {"device_code": "000000000001"}}
+          ]
+        }
+      },
+      {
+        "products": ["1442284873216843776"],
+        "setup": {
+          "entry": "loaded",
+          "requests": [
+            {"app/user/login": {"user_name": "test@example.com", "password": "dfb450efddbb5387197c84460623675b"}},
+            {"app/user/getUserInfo": null},
+            {"app/device/deviceList": {"product_ids": "<list 1>", "page_index": 1, "page_size": 999}},
+            {"app/device/getMyTobeAppectDeviceShareDataList": {"product_ids": "<list 1>", "to_user": "test-user"}},
+            {"app/device/getMyAppectDeviceShareDataList": {"product_ids": "<list 1>", "to_user": "test-user", "page_index": 1, "page_size": 999}},
+            {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+            {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 4>"}},
+            {"app/device/getDeviceStatus": {"device_code": "000000000001"}},
+            {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+            {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 4>"}},
+            {"app/device/getDeviceStatus": {"device_code": "000000000001"}}
+          ]
+        }
+      },
+      {
+        "products": ["1000000000000000000"],
+        "setup": {
+          "entry": "loaded",
+          "requests": [
+            {"app/user/login": {"user_name": "test@example.com", "password": "dfb450efddbb5387197c84460623675b"}},
+            {"app/user/getUserInfo": null},
+            {"app/device/deviceList": {"product_ids": "<list 1>", "page_index": 1, "page_size": 999}},
+            {"app/device/getMyTobeAppectDeviceShareDataList": {"product_ids": "<list 1>", "to_user": "test-user"}},
+            {"app/device/getMyAppectDeviceShareDataList": {"product_ids": "<list 1>", "to_user": "test-user", "page_index": 1, "page_size": 999}},
+            {"app/device/deviceList": {"page_index": 1, "page_size": 999}},
+            {"app/device/getMyTobeAppectDeviceShareDataList": {"to_user": "test-user"}},
+            {"app/device/getMyAppectDeviceShareDataList": {"to_user": "test-user", "page_index": 1, "page_size": 999}},
+            {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+            {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 3>"}},
+            {"app/device/getDeviceStatus": {"device_code": "000000000001"}},
+            {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+            {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 3>"}},
+            {"app/device/getDeviceStatus": {"device_code": "000000000001"}}
+          ]
+        }
+      }
+    ],
+    "polls": [
+      {
+        "products": ["1245226668902080512"],
+        "polls": [
+          {
+            "requests": [
+              {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+              {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 2>"}},
+              {"app/device/getDeviceStatus": {"device_code": "000000000001"}}
+            ]
+          },
+          {
+            "requests": [
+              {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+              {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 2>"}},
+              {"app/device/getDeviceStatus": {"device_code": "000000000001"}}
+            ]
+          }
+        ]
+      },
+      {
+        "products": [
+          "1132174963097280512",
+          "1656269521923575808",
+          "1663080854333558784",
+          "1596427678569979904",
+          "1674238226096406528",
+          "1650063968998252544",
+          "1668781858447085568",
+          "1186904563333062656",
+          "1158905952238313472",
+          "1732565142225256450",
+          "1548963836789501952",
+          "1669159229372477440",
+          "1650758828508766208",
+          "1845987289788989441",
+          "1245644363707658240",
+          "1411880504755519488",
+          "1580015159123103744",
+          "1723968101434449921",
+          "1747074936915042306",
+          "1747077846280486914",
+          "1752888899863797762",
+          "1777261505886740482",
+          "1811606097627443201",
+          "1821729460190392321",
+          "1833329364592959490",
+          "1855893688663838722",
+          "1905164506956177410",
+          "2034832864020103169",
+          "2039970527406370818",
+          "1000000000000000000"
+        ],
+        "polls": [
+          {
+            "requests": [
+              {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+              {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 3>"}},
+              {"app/device/getDeviceStatus": {"device_code": "000000000001"}}
+            ]
+          },
+          {
+            "requests": [
+              {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+              {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 3>"}},
+              {"app/device/getDeviceStatus": {"device_code": "000000000001"}}
+            ]
+          }
+        ]
+      },
+      {
+        "products": ["1442284873216843776"],
+        "polls": [
+          {
+            "requests": [
+              {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+              {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 4>"}},
+              {"app/device/getDeviceStatus": {"device_code": "000000000001"}}
+            ]
+          },
+          {
+            "requests": [
+              {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+              {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 4>"}},
+              {"app/device/getDeviceStatus": {"device_code": "000000000001"}}
+            ]
+          }
+        ]
+      }
+    ],
+    "entities": [
+      {
+        "products": ["1245226668902080512"],
+        "entities": {
+          "aqua_temp_binary_sensor_api_status_000000000001": "binary_sensor.heat_pump_api_status: on",
+          "aqua_temp_binary_sensor_device_status_000000000001": "binary_sensor.heat_pump_status: on",
+          "aqua_temp_binary_sensor_is_fault_000000000001": "binary_sensor.heat_pump_fault: off",
+          "aqua_temp_binary_sensor_power_000000000001": "binary_sensor.heat_pump_power: off",
+          "aqua_temp_button_refresh_data_000000000001": "button.heat_pump_refresh_data: unknown",
+          "aqua_temp_climate_mode_000000000001": "climate.heat_pump: heat",
+          "aqua_temp_select_temperature_unit_000000000001": "select.heat_pump_temperature_unit: °C",
+          "aqua_temp_sensor_01_000000000001": "sensor.heat_pump_usage_of_out_05_01: 39.0",
+          "aqua_temp_sensor_02_000000000001": "sensor.heat_pump_usage_of_out_06_02: 83.6",
+          "aqua_temp_sensor_d01_000000000001": "sensor.heat_pump_defrosting_startup_temp_d01: 87.1 °C",
+          "aqua_temp_sensor_d02_000000000001": "sensor.heat_pump_defrosting_shutdown_temp_d02: 6.1 °C",
+          "aqua_temp_sensor_d03_000000000001": "sensor.heat_pump_duration_of_defrosting_d03: 57.1 min",
+          "aqua_temp_sensor_d04_000000000001": "sensor.heat_pump_longest_duration_of_defrosting_d04: 58.4 min",
+          "aqua_temp_sensor_d05_000000000001": "sensor.heat_pump_shortest_duration_of_defrosting_d05: 92.6 min",
+          "aqua_temp_sensor_d06_000000000001": "sensor.heat_pump_defrosting_way_d06: 90.8",
+          "aqua_temp_sensor_d07_000000000001": "sensor.heat_pump_intelligent_defrosting_judgement_d07: 25.8 °C",
+          "aqua_temp_sensor_e01_000000000001": "sensor.heat_pump_eev_adjustment_mode_e01: 60.8",
+          "aqua_temp_sensor_e02_000000000001": "sensor.heat_pump_target_degree_of_supreheat_e02: 4.2 °C",
+          "aqua_temp_sensor_e03_000000000001": "sensor.heat_pump_original_position_of_eev_e03: 78.0",
+          "aqua_temp_sensor_e04_000000000001": "sensor.heat_pump_minimal_opening_position_of_eev_e04: 47.1",
+          "aqua_temp_sensor_e05_000000000001": "sensor.heat_pump_position_of_eev_for_defrosting_e05: 57.7",
+          "aqua_temp_sensor_g01_000000000001": "sensor.heat_pump_disinfection_target_temp_g01: 15.0 °C",
+          "aqua_temp_sensor_g02_000000000001": "sensor.heat_pump_duration_of_disinfection_g02: 10.0 min",
+          "aqua_temp_sensor_g03_000000000001": "sensor.heat_pump_startup_point_of_disinfection_g03: 17.0 h",
+          "aqua_temp_sensor_g04_000000000001": "sensor.heat_pump_circle_of_disinfection_g04: 51.3 d",
+          "aqua_temp_sensor_h01_000000000001": "sensor.heat_pump_remenber_the_status_of_device_when_power_down_h01: 33.9",
+          "aqua_temp_sensor_h03_000000000001": "sensor.heat_pump_heating_source_h03: 11.9",
+          "aqua_temp_sensor_h07_000000000001": "sensor.heat_pump_temperature_unit_h07: 56.6",
+          "aqua_temp_sensor_h30_000000000001": "sensor.heat_pump_device_address_h30: 4.6",
+          "aqua_temp_sensor_h31_000000000001": "sensor.heat_pump_intelligent_control_mode_h31: 44.8",
+          "aqua_temp_sensor_h32_000000000001": "sensor.heat_pump_circle_of_submitting_data_to_cloud_h32: 76.2 min",
+          "aqua_temp_sensor_h98_000000000001": "sensor.heat_pump_adjustable_range_of_target_temperature_h98: 24.6",
+          "aqua_temp_sensor_h99_000000000001": "sensor.heat_pump_compensate_to_the_shown_temp_h99: 27.2",
+          "aqua_temp_sensor_n01_000000000001": "sensor.heat_pump_the_sensor_to_control_solar_water_pump_n01: 7.3",
+          "aqua_temp_sensor_n02_000000000001": "sensor.heat_pump_longest_running_time_of_solar_water_pump_n02: 1.9 min",
+          "aqua_temp_sensor_n03_000000000001": "sensor.heat_pump_temp_hysteresis_of_solar_water_pump_n03: 39.7 °C",
+          "aqua_temp_sensor_n04_000000000001": "sensor.heat_pump_activate_the_nighttime_temp_decreases_mode_n04: 68.6",
+          "aqua_temp_sensor_n05_000000000001": "sensor.heat_pump_startup_point_of_the_nighttime_temp_decreases_mode_n05: 52.0",
+          "aqua_temp_sensor_n06_000000000001": "sensor.heat_pump_shutdown_point_of_the_nighttime_temp_decreases_mode_n06: 33.0 h",
+          "aqua_temp_sensor_n07_000000000001": "sensor.heat_pump_startup_temp_of_decreasing_solar_water_temp_n07: 59.6 °C",
+          "aqua_temp_sensor_n08_000000000001": "sensor.heat_pump_temp_hysteresis_of_stopping_decreasing_solar_water_temp_n08: 57.3 °C",
+          "aqua_temp_sensor_n09_000000000001": "sensor.heat_pump_solar_water_releasing_temp_n09: 27.5 °C",
+          "aqua_temp_sensor_n10_000000000001": "sensor.heat_pump_shutdown_temp_of_solar_water_pump_n10: 43.0 °C",
+          "aqua_temp_sensor_n11_000000000001": "sensor.heat_pump_working_mode_of_solar_water_pump_n11: 35.2",
+          "aqua_temp_sensor_o01_000000000001": "sensor.heat_pump_compressor_o01: 28.6",
+          "aqua_temp_sensor_o02_000000000001": "sensor.heat_pump_electrical_heater_o02: 39.6",
+          "aqua_temp_sensor_o03_000000000001": "sensor.heat_pump_4_way_valve_o03: 77.8",
+          "aqua_temp_sensor_o04_000000000001": "sensor.heat_pump_fan_high_speed_o04: 73.7",
+          "aqua_temp_sensor_o05_000000000001": "sensor.heat_pump_fan_low_speed_o05: 57.5",
+          "aqua_temp_sensor_o06_000000000001": "sensor.heat_pump_reserve_solar_pump_solar_valve_pump_o06: 8.5",
+          "aqua_temp_sensor_o07_000000000001": "sensor.heat_pump_eev_current_position_o07: 28.3",
+          "aqua_temp_sensor_o08_000000000001": "sensor.heat_pump_accumulative_running_time_of_compressor_o08: 68.2 h",
+          "aqua_temp_sensor_o09_000000000001": "sensor.heat_pump_accumulative_running_time_of_booster_o09: 22.8 h",
+          "aqua_temp_sensor_o10_000000000001": "sensor.heat_pump_3v_de_o10: 66.5",
+          "aqua_temp_sensor_o11_000000000001": "sensor.heat_pump_mv_de_o11: 47.1",
+          "aqua_temp_sensor_o12_000000000001": "sensor.heat_pump_shutdown_o12: 66.1",
+          "aqua_temp_sensor_o13_000000000001": "sensor.heat_pump_dtu_wifishi_fou_shang_xian_o13: 3.5",
+          "aqua_temp_sensor_o14_000000000001": "sensor.heat_pump_chu_shuang_defrost_o14: 92.0",
+          "aqua_temp_sensor_o15_000000000001": "sensor.heat_pump_xi_tong_shi_fou_jin_ru_gao_wen_re_shui_jie_duan_o15: 97.4",
+          "aqua_temp_sensor_r01_000000000001": "sensor.heat_pump_target_temp_r01: 27.0 °C",
+          "aqua_temp_sensor_r03_000000000001": "sensor.heat_pump_hysteresis_of_heat_pump_startup_bottom_sensor_r03: 68.1 °C",
+          "aqua_temp_sensor_r04_000000000001": "sensor.heat_pump_enable_r05_as_setpoint_of_booster_r04: 0.2",
+          "aqua_temp_sensor_r05_000000000001": "sensor.heat_pump_setpoint_of_booster_r05: 97.2 °C",
+          "aqua_temp_sensor_r06_000000000001": "sensor.heat_pump_booster_startup_delay_r06: 87.0 min",
+          "aqua_temp_sensor_r07_000000000001": "sensor.heat_pump_booster_replaces_heat_pump_r07: 13.6",
+          "aqua_temp_sensor_r08_000000000001": "sensor.heat_pump_setpoint_of_ambient_temp_to_activate_booster_to_replace_heat_pump_r08: 39.3 °C",
+          "aqua_temp_sensor_r09_000000000001": "sensor.heat_pump_setpoint_of_ambient_temp_to_activate_booster_without_delay_r09: 79.1 °C",
+          "aqua_temp_sensor_r10_000000000001": "sensor.heat_pump_setpoint_of_ambient_temp_to_activate_booster_with_delay_r10: 13.0 °C",
+          "aqua_temp_sensor_r12_000000000001": "sensor.heat_pump_ambient_temp_of_shutting_down_compressor_compulsively_r12: 58.2 °C",
+          "aqua_temp_sensor_r14_000000000001": "sensor.heat_pump_the_target_temp_of_second_heating_source_r14: 33.9 °C",
+          "aqua_temp_sensor_r15_000000000001": "sensor.heat_pump_maximal_ambient_temp_of_working_compressor_r15: 37.3 °C",
+          "aqua_temp_sensor_r17_000000000001": "sensor.heat_pump_enable_top_sensor_to_control_compressor_r17: 55.3",
+          "aqua_temp_sensor_r18_000000000001": "sensor.heat_pump_hysteresis_of_heat_pump_startup_top_sensor_r18: 74.4 °C",
+          "aqua_temp_sensor_r19_000000000001": "sensor.heat_pump_setpoint_1_of_ambient_temp_to_stop_compressor_r19: 78.2 °C",
+          "aqua_temp_sensor_r20_000000000001": "sensor.heat_pump_setpoint_2_of_ambient_temp_to_stop_compressor_r20: 33.7 °C",
+          "aqua_temp_sensor_s01_000000000001": "sensor.heat_pump_remote_on_off_switch_s01: 1.8",
+          "aqua_temp_sensor_s02_000000000001": "sensor.heat_pump_over_heat_protection_switch_s02: 36.8",
+          "aqua_temp_sensor_s03_000000000001": "sensor.heat_pump_low_pressure_switch_s03: 88.6",
+          "aqua_temp_sensor_s04_000000000001": "sensor.heat_pump_high_pressure_switch_s04: 87.7",
+          "aqua_temp_sensor_s05_000000000001": "sensor.heat_pump_accelerate_the_running_time_of_heater_s05: 90.7",
+          "aqua_temp_sensor_s06_000000000001": "sensor.heat_pump_second_heating_source_s06: 96.9",
+          "aqua_temp_sensor_t01_000000000001": "sensor.heat_pump_ambient_temperature_t01: 56.7 °C",
+          "aqua_temp_sensor_t02_000000000001": "sensor.heat_pump_bottom_temperature_t02: 10.0 °C",
+          "aqua_temp_sensor_t03_000000000001": "sensor.heat_pump_top_temperature_t03: 40.0 °C",
+          "aqua_temp_sensor_t04_000000000001": "sensor.heat_pump_coil_temperature_t04: 36.0 °C",
+          "aqua_temp_sensor_t05_000000000001": "sensor.heat_pump_suction_temperature_t05: 26.2 °C",
+          "aqua_temp_sensor_t06_000000000001": "sensor.heat_pump_solar_temperature_t06: 33.2 °C",
+          "aqua_temp_sensor_t10_000000000001": "sensor.heat_pump_temperature_value_shown_on_app_display_t10: 80.8 °C",
+          "aqua_temp_sensor_t11_000000000001": "sensor.heat_pump_jin_ru_can_shu_chao_fan_wei_bao_hu_ci_shu_t11: 20.6",
+          "aqua_temp_sensor_t12_000000000001": "sensor.heat_pump_ji_yi_xin_pian_eepromcun_chu_ci_shu_t12: 18.0"
+        }
+      },
+      {
+        "products": [
+          "1132174963097280512",
+          "1656269521923575808",
+          "1663080854333558784",
+          "1596427678569979904",
+          "1674238226096406528",
+          "1650063968998252544",
+          "1668781858447085568",
+          "1186904563333062656",
+          "1158905952238313472",
+          "1732565142225256450",
+          "1548963836789501952",
+          "1669159229372477440",
+          "1650758828508766208",
+          "1845987289788989441",
+          "1245644363707658240",
+          "1411880504755519488",
+          "1580015159123103744",
+          "1723968101434449921",
+          "1747074936915042306",
+          "1747077846280486914",
+          "1752888899863797762",
+          "1777261505886740482",
+          "1811606097627443201",
+          "1821729460190392321",
+          "1833329364592959490",
+          "1855893688663838722",
+          "1905164506956177410",
+          "2034832864020103169",
+          "2039970527406370818",
+          "1000000000000000000"
+        ],
+        "entities": {
+          "aqua_temp_binary_sensor_api_status_000000000001": "binary_sensor.heat_pump_api_status: on",
+          "aqua_temp_binary_sensor_device_status_000000000001": "binary_sensor.heat_pump_status: on",
+          "aqua_temp_binary_sensor_is_fault_000000000001": "binary_sensor.heat_pump_fault: off",
+          "aqua_temp_binary_sensor_power_000000000001": "binary_sensor.heat_pump_power: on",
+          "aqua_temp_button_refresh_data_000000000001": "button.heat_pump_refresh_data: unknown",
+          "aqua_temp_climate_mode_000000000001": "climate.heat_pump: heat",
+          "aqua_temp_select_temperature_unit_000000000001": "select.heat_pump_temperature_unit: °C",
+          "aqua_temp_sensor_compressor_speed_000000000001": "sensor.heat_pump_compressor_speed: 50.0 %",
+          "aqua_temp_sensor_d01_000000000001": "sensor.heat_pump_stat_defrosting_temp_d01: 87.1 °C",
+          "aqua_temp_sensor_d01_bar_000000000001": "sensor.heat_pump_start_setp_d01_bar: 14.0 bar",
+          "aqua_temp_sensor_d02_000000000001": "sensor.heat_pump_end_defrosting_temp_d02: 6.1 °C",
+          "aqua_temp_sensor_d03_000000000001": "sensor.heat_pump_defrosting_cycle_d03: 57.1 min",
+          "aqua_temp_sensor_d04_000000000001": "sensor.heat_pump_max_duration_d04: 58.4 min",
+          "aqua_temp_sensor_d06_000000000001": "sensor.heat_pump_defrost_type_d06: 90.8",
+          "aqua_temp_sensor_d07_000000000001": "sensor.heat_pump_out_temp_when_defrost_d07: 25.8 °C",
+          "aqua_temp_sensor_d08_000000000001": "sensor.heat_pump_defrost_coil_temp_deviation_d08: 11.5 °C",
+          "aqua_temp_sensor_d08_bar_000000000001": "sensor.heat_pump_compensation_offset_d08_bar: 82.1 bar",
+          "aqua_temp_sensor_d09_000000000001": "sensor.heat_pump_defrost_out_temp_deviation_d09: 58.9 °C",
+          "aqua_temp_sensor_d10_000000000001": "sensor.heat_pump_defrost_ending_coil_temp_d10: 54.4 °C",
+          "aqua_temp_sensor_d10_bar_000000000001": "sensor.heat_pump_defrost_ending_pressure_d10_bar: 91.3 bar",
+          "aqua_temp_sensor_e01_000000000001": "sensor.heat_pump_eev_mode_e01: 60.8",
+          "aqua_temp_sensor_e02_000000000001": "sensor.heat_pump_super_heat_e02: 4.2 °C",
+          "aqua_temp_sensor_e03_000000000001": "sensor.heat_pump_init_place_e03: 78.0",
+          "aqua_temp_sensor_e04_000000000001": "sensor.heat_pump_min_place_e04: 47.1",
+          "aqua_temp_sensor_e05_000000000001": "sensor.heat_pump_defrost_place_e05: 57.7",
+          "aqua_temp_sensor_e06_000000000001": "sensor.heat_pump_cooling_place_e06: 19.5",
+          "aqua_temp_sensor_e07_000000000001": "sensor.heat_pump_eev_exhaust_set_temp_e07: 84.5 °C",
+          "aqua_temp_sensor_e09_000000000001": "sensor.heat_pump_eev_step_proportion_value_e09: 86.6",
+          "aqua_temp_sensor_e10_000000000001": "sensor.heat_pump_eev_step_integral_value_e10: 26.3",
+          "aqua_temp_sensor_e11_000000000001": "sensor.heat_pump_eev_step_differential_value_e11: 56.9",
+          "aqua_temp_sensor_e12_000000000001": "sensor.heat_pump_super_heatcompen_differ_e12: 86.7 °C",
+          "aqua_temp_sensor_f01_000000000001": "sensor.heat_pump_speed_f01: 34.5",
+          "aqua_temp_sensor_f02_000000000001": "sensor.heat_pump_max_cool_f02: 60.3 °C",
+          "aqua_temp_sensor_f02_bar_000000000001": "sensor.heat_pump_cooling_high_speed_pressure_f02_bar: 9.3 bar",
+          "aqua_temp_sensor_f03_000000000001": "sensor.heat_pump_min_cool_f03: 31.7 °C",
+          "aqua_temp_sensor_f03_bar_000000000001": "sensor.heat_pump_cooling_low_speed_pressure_f03_bar: 29.3 bar",
+          "aqua_temp_sensor_f04_000000000001": "sensor.heat_pump_stop_cool_f04: 11.8 °C",
+          "aqua_temp_sensor_f04_bar_000000000001": "sensor.heat_pump_cooling_motor_off_pressure_f04_bar: 67.7 bar",
+          "aqua_temp_sensor_f05_000000000001": "sensor.heat_pump_max_heat_f05: 78.4 °C",
+          "aqua_temp_sensor_f05_bar_000000000001": "sensor.heat_pump_heating_high_speed_pressure_f05_bar: 17.3 bar",
+          "aqua_temp_sensor_f06_000000000001": "sensor.heat_pump_min_heat_f06: 19.4 °C",
+          "aqua_temp_sensor_f06_bar_000000000001": "sensor.heat_pump_heating_low_speed_pressure_f06_bar: 33.3 bar",
+          "aqua_temp_sensor_f07_000000000001": "sensor.heat_pump_stop_heat_f07: 73.2 °C",
+          "aqua_temp_sensor_f07_bar_000000000001": "sensor.heat_pump_heating_motor_off_pressure_f07_bar: 92.5 bar",
+          "aqua_temp_sensor_f10_000000000001": "sensor.heat_pump_ctrl_probe_f10: 73.4",
+          "aqua_temp_sensor_f11_000000000001": "sensor.heat_pump_heating_max_duty_ratio_f11: 48.0 %",
+          "aqua_temp_sensor_f11_r_000000000001": "sensor.heat_pump_fan_motor_heat_max_speed_f11_r: 3.2 r",
+          "aqua_temp_sensor_f12_000000000001": "sensor.heat_pump_cooling_fan_duty_ratio_f12: 98.6 %",
+          "aqua_temp_sensor_f12_r_000000000001": "sensor.heat_pump_cooling_fan_motor_speed_f12_r: 27.3 r",
+          "aqua_temp_sensor_f13_000000000001": "sensor.heat_pump_heating_min_fan_duty_ratio_f13: 82.0 %",
+          "aqua_temp_sensor_f13_r_000000000001": "sensor.heat_pump_fan_motor_min_speed_in_heating_f13_r: 23.8 r",
+          "aqua_temp_sensor_f14_000000000001": "sensor.heat_pump_timer_mute_start_f14: 87.1 h",
+          "aqua_temp_sensor_f15_000000000001": "sensor.heat_pump_timer_mute_end_f15: 85.7 h",
+          "aqua_temp_sensor_f16_000000000001": "sensor.heat_pump_duty_ratio_of_mute_mode_f16: 64.3 %",
+          "aqua_temp_sensor_f16_r_000000000001": "sensor.heat_pump_mute_mode_speed_f16_r: 21.3 r",
+          "aqua_temp_sensor_f17_000000000001": "sensor.heat_pump_timer_mute_on_off_f17: 2.1",
+          "aqua_temp_sensor_f18_000000000001": "sensor.heat_pump_manual_fan_motor_speed_f18: 37.2",
+          "aqua_temp_sensor_f19_000000000001": "sensor.heat_pump_ac_fan_rated_duty_ratio_f19: 36.2 %",
+          "aqua_temp_sensor_f19_r_000000000001": "sensor.heat_pump_dc_ec_fan_rated_speed_f19_r: 7.2 r",
+          "aqua_temp_sensor_f20_000000000001": "sensor.heat_pump_pwm_detect_antifreeze_temp_f20: 14.9",
+          "aqua_temp_sensor_h01_000000000001": "sensor.heat_pump_power_down_memory_h01: 33.9",
+          "aqua_temp_sensor_h02_000000000001": "sensor.heat_pump_mode_type_h02: 21.7",
+          "aqua_temp_sensor_h03_000000000001": "sensor.heat_pump_temperature_unit_h03: 11.9 °C",
+          "aqua_temp_sensor_h06_000000000001": "sensor.heat_pump_heating_min_frequency_h06: 68.8",
+          "aqua_temp_sensor_h07_000000000001": "sensor.heat_pump_cooling_min_frequency_h07: 56.6",
+          "aqua_temp_sensor_h08_000000000001": "sensor.heat_pump_heating_max_frequency_h08: 80.0",
+          "aqua_temp_sensor_h09_000000000001": "sensor.heat_pump_cooling_max_frequency_h09: 60.0",
+          "aqua_temp_sensor_h10_000000000001": "sensor.heat_pump_delay_off_time_h10: 60.4",
+          "aqua_temp_sensor_h11_000000000001": "sensor.heat_pump_auto_mode_restarting_time_h11: 69.0",
+          "aqua_temp_sensor_h12_000000000001": "sensor.heat_pump_compressor_type_h12: 1.0",
+          "aqua_temp_sensor_h13_000000000001": "sensor.heat_pump_comp_defrost_frequency_h13: 10.2",
+          "aqua_temp_sensor_h14_000000000001": "sensor.heat_pump_frequency_cycle_of_0_2degc_h14: 80.5",
+          "aqua_temp_sensor_h15_000000000001": "sensor.heat_pump_comp_overcurren_protect_h15: 97.9",
+          "aqua_temp_sensor_h16_000000000001": "sensor.heat_pump_refrigerant_type_h16: 28.9",
+          "aqua_temp_sensor_h17_000000000001": "sensor.heat_pump_cool_start_compen_low_temp_h17: 48.7",
+          "aqua_temp_sensor_h18_000000000001": "sensor.heat_pump_cool_stop_compen_low_temp_h18: 59.8",
+          "aqua_temp_sensor_h19_000000000001": "sensor.heat_pump_cool_max_frequency_low_temp_h19: 90.4",
+          "aqua_temp_sensor_h20_000000000001": "sensor.heat_pump_cool_start_compen_high_temp_h20: 99.1",
+          "aqua_temp_sensor_h21_000000000001": "sensor.heat_pump_cool_stop_compen_high_temp_h21: 61.7",
+          "aqua_temp_sensor_h22_000000000001": "sensor.heat_pump_cool_stop_frequency_high_temp_h22: 7.5",
+          "aqua_temp_sensor_h23_000000000001": "sensor.heat_pump_heat_start_compen_low_temp_h23: 62.1",
+          "aqua_temp_sensor_h24_000000000001": "sensor.heat_pump_heat_stop_compen_low_temp_h24: 47.8",
+          "aqua_temp_sensor_h25_000000000001": "sensor.heat_pump_heat_max_frequency_low_temp_h25: 62.4",
+          "aqua_temp_sensor_h26_000000000001": "sensor.heat_pump_heat_start_compen_high_temp_h26: 58.6",
+          "aqua_temp_sensor_h27_000000000001": "sensor.heat_pump_heat_stop_compen_high_temp_h27: 95.6",
+          "aqua_temp_sensor_h28_000000000001": "sensor.heat_pump_heat_max_frequency_high_temp_h28: 16.5",
+          "aqua_temp_sensor_h29_000000000001": "sensor.heat_pump_max_pressure_sensor_value_h29: 89.1",
+          "aqua_temp_sensor_h30_000000000001": "sensor.heat_pump_min_pressure_sensor_value_h30: 4.6",
+          "aqua_temp_sensor_h31_000000000001": "sensor.heat_pump_ambient_temp_before_commpen_h31: 44.8",
+          "aqua_temp_sensor_h32_000000000001": "sensor.heat_pump_ambient_temp_after_commpen_h32: 76.2",
+          "aqua_temp_sensor_h33_000000000001": "sensor.heat_pump_max_frequency_silent_comp_h33: 60.4",
+          "aqua_temp_sensor_h34_000000000001": "sensor.heat_pump_comp_stop_h34: 59.9",
+          "aqua_temp_sensor_h35_000000000001": "sensor.heat_pump_temp_difference_of_start_freq_h35: 24.1",
+          "aqua_temp_sensor_h36_000000000001": "sensor.heat_pump_start_frequency_h36: 49.1",
+          "aqua_temp_sensor_h37_000000000001": "sensor.heat_pump_unit_address_h37: 87.7",
+          "aqua_temp_sensor_h38_000000000001": "sensor.heat_pump_pressure_measurement_h38: 87.6",
+          "aqua_temp_sensor_h39_000000000001": "sensor.heat_pump_resonance_1_h39: 52.2",
+          "aqua_temp_sensor_h40_000000000001": "sensor.heat_pump_resonance_2_h40: 40.9",
+          "aqua_temp_sensor_h41_000000000001": "sensor.heat_pump_resonance_3_h41: 41.5",
+          "aqua_temp_sensor_h42_000000000001": "sensor.heat_pump_fast_test_mode_h42: 46.1",
+          "aqua_temp_sensor_h43_000000000001": "sensor.heat_pump_dual_coil_h43: 32.3",
+          "aqua_temp_sensor_o01_000000000001": "sensor.heat_pump_compressor_o01: 28.6",
+          "aqua_temp_sensor_o02_000000000001": "sensor.heat_pump_high_fan_o02: 39.6",
+          "aqua_temp_sensor_o03_000000000001": "sensor.heat_pump_low_fan_o03: 77.8",
+          "aqua_temp_sensor_o04_000000000001": "sensor.heat_pump_circulate_pump_o04: 73.7",
+          "aqua_temp_sensor_o05_000000000001": "sensor.heat_pump_4_way_valve_o05: 57.5",
+          "aqua_temp_sensor_o06_000000000001": "sensor.heat_pump_exp_valve_o06: 8.5",
+          "aqua_temp_sensor_o07_000000000001": "sensor.heat_pump_comp_output_frequency_o07: 40.0 Hz",
+          "aqua_temp_sensor_o08_000000000001": "sensor.heat_pump_compressor_current_o08: 68.2 A",
+          "aqua_temp_sensor_o09_000000000001": "sensor.heat_pump_ipm_temp_o09: 22.8 °C",
+          "aqua_temp_sensor_p01_000000000001": "sensor.heat_pump_mode_p01: 91.5",
+          "aqua_temp_sensor_p02_000000000001": "sensor.heat_pump_interval_p02: 47.3 min",
+          "aqua_temp_sensor_p03_000000000001": "sensor.heat_pump_duration_p03: 87.1 min",
+          "aqua_temp_sensor_p04_000000000001": "sensor.heat_pump_advance_p04: 38.0 min",
+          "aqua_temp_sensor_p05_000000000001": "sensor.heat_pump_water_pump_filtration_p05: 29.8",
+          "aqua_temp_sensor_p06_000000000001": "sensor.heat_pump_water_pump_filtration_start_time1_p06: 53.6 h",
+          "aqua_temp_sensor_p07_000000000001": "sensor.heat_pump_water_pump_filtration_end_time1_p07: 61.4 h",
+          "aqua_temp_sensor_p08_000000000001": "sensor.heat_pump_water_pump_filtration_start_time2_p08: 94.3 h",
+          "aqua_temp_sensor_p09_000000000001": "sensor.heat_pump_water_pump_filtration_end_time_2_p09: 72.1 h",
+          "aqua_temp_sensor_r01_000000000001": "sensor.heat_pump_cooling_set_r01: 27.0 °C",
+          "aqua_temp_sensor_r02_000000000001": "sensor.heat_pump_heating_set_r02: 28.0 °C",
+          "aqua_temp_sensor_r03_000000000001": "sensor.heat_pump_auto_set_r03: 26.0 °C",
+          "aqua_temp_sensor_r04_000000000001": "sensor.heat_pump_temp_difference_r04: 0.2 °C",
+          "aqua_temp_sensor_r05_000000000001": "sensor.heat_pump_power_off_temp_difference_r05: 97.2 °C",
+          "aqua_temp_sensor_r08_000000000001": "sensor.heat_pump_min_cool_r08: 8.0 °C",
+          "aqua_temp_sensor_r09_000000000001": "sensor.heat_pump_max_cool_r09: 33.0 °C",
+          "aqua_temp_sensor_r10_000000000001": "sensor.heat_pump_min_heat_r10: 15.0 °C",
+          "aqua_temp_sensor_r11_000000000001": "sensor.heat_pump_max_heat_r11: 35.0 °C",
+          "aqua_temp_sensor_r12_000000000001": "sensor.heat_pump_power_on_difference_r12: 58.2 °C",
+          "aqua_temp_sensor_s01_000000000001": "sensor.heat_pump_hp_switch_s01: 1.8",
+          "aqua_temp_sensor_s02_000000000001": "sensor.heat_pump_lp_switch_s02: 36.8",
+          "aqua_temp_sensor_s03_000000000001": "sensor.heat_pump_flow_switch_s03: 88.6",
+          "aqua_temp_sensor_s04_000000000001": "sensor.heat_pump_remote_switch_s04: 87.7",
+          "aqua_temp_sensor_s05_000000000001": "sensor.heat_pump_mode_switch_s05: 90.7",
+          "aqua_temp_sensor_s06_000000000001": "sensor.heat_pump_master_slave_switch_s06: 96.9",
+          "aqua_temp_sensor_t01_000000000001": "sensor.heat_pump_suction_temp_t01: 56.7 °C",
+          "aqua_temp_sensor_t02_000000000001": "sensor.heat_pump_inlet_water_temp_t02: 78.1 °C",
+          "aqua_temp_sensor_t03_000000000001": "sensor.heat_pump_outlet_water_temp_t03: 43.5 °C",
+          "aqua_temp_sensor_t04_000000000001": "sensor.heat_pump_coil_1_temp_t04: 36.0 °C",
+          "aqua_temp_sensor_t05_000000000001": "sensor.heat_pump_ambient_temp_t05: 26.2 °C",
+          "aqua_temp_sensor_t06_000000000001": "sensor.heat_pump_exhaust_temp_t06: 33.2 °C",
+          "aqua_temp_sensor_t07_000000000001": "sensor.heat_pump_compressor_current_detect_t07: 88.2 A",
+          "aqua_temp_sensor_t08_000000000001": "sensor.heat_pump_ac_fan_output_t08: 24.3 %",
+          "aqua_temp_sensor_t09_000000000001": "sensor.heat_pump_flow_rate_input_t09: 14.1 Hz",
+          "aqua_temp_sensor_t10_000000000001": "sensor.heat_pump_pressure_sensor_t10: 80.8 bar",
+          "aqua_temp_sensor_t11_000000000001": "sensor.heat_pump_super_heat_t11: 20.6 °C",
+          "aqua_temp_sensor_t12_000000000001": "sensor.heat_pump_target_speed_of_fan_motor_t12: 18.0 r",
+          "aqua_temp_sensor_t13_000000000001": "sensor.heat_pump_over_heat_after_commpen_t13: 85.8 °C",
+          "aqua_temp_sensor_t14_000000000001": "sensor.heat_pump_inverter_plate_ac_voltage_t14: 53.7 V",
+          "aqua_temp_sensor_t15_000000000001": "sensor.heat_pump_antifreeze_temp_t15: 97.5 °C",
+          "aqua_temp_sensor_t16_000000000001": "sensor.heat_pump_ec_fan_motor_speed_t16: 66.1 r",
+          "aqua_temp_sensor_t17_000000000001": "sensor.heat_pump_speed_of_fan_motor1_t17: 22.7 r",
+          "aqua_temp_sensor_t18_000000000001": "sensor.heat_pump_speed_of_fan_motor2_t18: 43.4 r",
+          "aqua_temp_sensor_t19_000000000001": "sensor.heat_pump_buses_voltage_t19: 44.4 V",
+          "aqua_temp_sensor_t20_000000000001": "sensor.heat_pump_limited_frequency_protect_state_t20: 63.5",
+          "aqua_temp_sensor_t21_000000000001": "sensor.heat_pump_frequency_reduction_protect_state_t21: 74.9",
+          "aqua_temp_sensor_t22_000000000001": "sensor.heat_pump_coil_2_temp_t22: 90.3 °C",
+          "aqua_temp_sensor_t23_000000000001": "sensor.heat_pump_driver_board_running_state_1_t23: 95.3",
+          "aqua_temp_sensor_t24_000000000001": "sensor.heat_pump_driver_board_running_state_2_t24: 20.2",
+          "aqua_temp_sensor_t25_000000000001": "sensor.heat_pump_driver_board_running_state_3_t25: 66.8",
+          "aqua_temp_sensor_t26_000000000001": "sensor.heat_pump_driver_board_running_state_4_t26: 14.2",
+          "aqua_temp_sensor_t27_000000000001": "sensor.heat_pump_driver_board_running_state_5_t27: 78.4",
+          "aqua_temp_sensor_t28_000000000001": "sensor.heat_pump_target_frequency_t28: 28.9",
+          "aqua_temp_sensor_water_delta_t_000000000001": "sensor.heat_pump_water_dt: -34.6 °C"
+        }
+      },
+      {
+        "products": ["1442284873216843776"],
+        "entities": {
+          "aqua_temp_binary_sensor_api_status_000000000001": "binary_sensor.heat_pump_api_status: on",
+          "aqua_temp_binary_sensor_device_status_000000000001": "binary_sensor.heat_pump_status: on",
+          "aqua_temp_binary_sensor_is_fault_000000000001": "binary_sensor.heat_pump_fault: off",
+          "aqua_temp_binary_sensor_power_000000000001": "binary_sensor.heat_pump_power: on",
+          "aqua_temp_button_refresh_data_000000000001": "button.heat_pump_refresh_data: unknown",
+          "aqua_temp_climate_mode_000000000001": "climate.heat_pump: heat",
+          "aqua_temp_select_temperature_unit_000000000001": "select.heat_pump_temperature_unit: °C",
+          "aqua_temp_sensor_compressor_speed_000000000001": "sensor.heat_pump_compressor_speed: 50.0 %",
+          "aqua_temp_sensor_d01_000000000001": "sensor.heat_pump_stat_defrosting_temp_d01: 87.1 °C",
+          "aqua_temp_sensor_d01_bar_000000000001": "sensor.heat_pump_start_setp_d01_bar: 14.0 bar",
+          "aqua_temp_sensor_d02_000000000001": "sensor.heat_pump_end_defrosting_temp_d02: 6.1 °C",
+          "aqua_temp_sensor_d03_000000000001": "sensor.heat_pump_defrosting_cycle_d03: 57.1 min",
+          "aqua_temp_sensor_d04_000000000001": "sensor.heat_pump_max_duration_d04: 58.4 min",
+          "aqua_temp_sensor_d06_000000000001": "sensor.heat_pump_defrost_type_d06: 90.8",
+          "aqua_temp_sensor_d07_000000000001": "sensor.heat_pump_out_temp_when_defrost_d07: 25.8 °C",
+          "aqua_temp_sensor_d08_000000000001": "sensor.heat_pump_defrost_coil_temp_deviation_d08: 11.5 °C",
+          "aqua_temp_sensor_d08_bar_000000000001": "sensor.heat_pump_compensation_offset_d08_bar: 82.1 bar",
+          "aqua_temp_sensor_d09_000000000001": "sensor.heat_pump_defrost_out_temp_deviation_d09: 58.9 °C",
+          "aqua_temp_sensor_d10_000000000001": "sensor.heat_pump_defrost_ending_coil_temp_d10: 54.4 °C",
+          "aqua_temp_sensor_d10_bar_000000000001": "sensor.heat_pump_defrost_ending_pressure_d10_bar: 91.3 bar",
+          "aqua_temp_sensor_e01_000000000001": "sensor.heat_pump_eev_mode_e01: 60.8",
+          "aqua_temp_sensor_e02_000000000001": "sensor.heat_pump_super_heat_e02: 4.2 °C",
+          "aqua_temp_sensor_e03_000000000001": "sensor.heat_pump_init_place_e03: 78.0",
+          "aqua_temp_sensor_e04_000000000001": "sensor.heat_pump_min_place_e04: 47.1",
+          "aqua_temp_sensor_e05_000000000001": "sensor.heat_pump_defrost_place_e05: 57.7",
+          "aqua_temp_sensor_e06_000000000001": "sensor.heat_pump_cooling_place_e06: 19.5",
+          "aqua_temp_sensor_e07_000000000001": "sensor.heat_pump_eev_exhaust_set_temp_e07: 84.5 °C",
+          "aqua_temp_sensor_e09_000000000001": "sensor.heat_pump_eev_step_proportion_value_e09: 86.6",
+          "aqua_temp_sensor_e10_000000000001": "sensor.heat_pump_eev_step_integral_value_e10: 26.3",
+          "aqua_temp_sensor_e11_000000000001": "sensor.heat_pump_eev_step_differential_value_e11: 56.9",
+          "aqua_temp_sensor_e12_000000000001": "sensor.heat_pump_super_heatcompen_differ_e12: 86.7 °C",
+          "aqua_temp_sensor_f01_000000000001": "sensor.heat_pump_speed_f01: 34.5",
+          "aqua_temp_sensor_f02_000000000001": "sensor.heat_pump_max_cool_f02: 60.3 °C",
+          "aqua_temp_sensor_f02_bar_000000000001": "sensor.heat_pump_cooling_high_speed_pressure_f02_bar: 9.3 bar",
+          "aqua_temp_sensor_f03_000000000001": "sensor.heat_pump_min_cool_f03: 31.7 °C",
+          "aqua_temp_sensor_f03_bar_000000000001": "sensor.heat_pump_cooling_low_speed_pressure_f03_bar: 29.3 bar",
+          "aqua_temp_sensor_f04_000000000001": "sensor.heat_pump_stop_cool_f04: 11.8 °C",
+          "aqua_temp_sensor_f04_bar_000000000001": "sensor.heat_pump_cooling_motor_off_pressure_f04_bar: 67.7 bar",
+          "aqua_temp_sensor_f05_000000000001": "sensor.heat_pump_max_heat_f05: 78.4 °C",
+          "aqua_temp_sensor_f05_bar_000000000001": "sensor.heat_pump_heating_high_speed_pressure_f05_bar: 17.3 bar",
+          "aqua_temp_sensor_f06_000000000001": "sensor.heat_pump_min_heat_f06: 19.4 °C",
+          "aqua_temp_sensor_f06_bar_000000000001": "sensor.heat_pump_heating_low_speed_pressure_f06_bar: 33.3 bar",
+          "aqua_temp_sensor_f07_000000000001": "sensor.heat_pump_stop_heat_f07: 73.2 °C",
+          "aqua_temp_sensor_f07_bar_000000000001": "sensor.heat_pump_heating_motor_off_pressure_f07_bar: 92.5 bar",
+          "aqua_temp_sensor_f10_000000000001": "sensor.heat_pump_ctrl_probe_f10: 73.4",
+          "aqua_temp_sensor_f11_000000000001": "sensor.heat_pump_heating_max_duty_ratio_f11: 48.0 %",
+          "aqua_temp_sensor_f11_r_000000000001": "sensor.heat_pump_fan_motor_heat_max_speed_f11_r: 3.2 r",
+          "aqua_temp_sensor_f12_000000000001": "sensor.heat_pump_cooling_fan_duty_ratio_f12: 98.6 %",
+          "aqua_temp_sensor_f12_r_000000000001": "sensor.heat_pump_cooling_fan_motor_speed_f12_r: 27.3 r",
+          "aqua_temp_sensor_f13_000000000001": "sensor.heat_pump_heating_min_fan_duty_ratio_f13: 82.0 %",
+          "aqua_temp_sensor_f13_r_000000000001": "sensor.heat_pump_fan_motor_min_speed_in_heating_f13_r: 23.8 r",
+          "aqua_temp_sensor_f14_000000000001": "sensor.heat_pump_timer_mute_start_f14: 87.1 h",
+          "aqua_temp_sensor_f15_000000000001": "sensor.heat_pump_timer_mute_end_f15: 85.7 h",
+          "aqua_temp_sensor_f16_000000000001": "sensor.heat_pump_duty_ratio_of_mute_mode_f16: 64.3 %",
+          "aqua_temp_sensor_f16_r_000000000001": "sensor.heat_pump_mute_mode_speed_f16_r: 21.3 r",
+          "aqua_temp_sensor_f17_000000000001": "sensor.heat_pump_timer_mute_on_off_f17: 2.1",
+          "aqua_temp_sensor_f18_000000000001": "sensor.heat_pump_manual_fan_motor_speed_f18: 37.2",
+          "aqua_temp_sensor_f19_000000000001": "sensor.heat_pump_ac_fan_rated_duty_ratio_f19: 36.2 %",
+          "aqua_temp_sensor_f19_r_000000000001": "sensor.heat_pump_dc_ec_fan_rated_speed_f19_r: 7.2 r",
+          "aqua_temp_sensor_f20_000000000001": "sensor.heat_pump_pwm_detect_antifreeze_temp_f20: 14.9",
+          "aqua_temp_sensor_h01_000000000001": "sensor.heat_pump_power_down_memory_h01: 33.9",
+          "aqua_temp_sensor_h02_000000000001": "sensor.heat_pump_mode_type_h02: 21.7",
+          "aqua_temp_sensor_h03_000000000001": "sensor.heat_pump_temperature_unit_h03: 11.9 °C",
+          "aqua_temp_sensor_h06_000000000001": "sensor.heat_pump_heating_min_frequency_h06: 68.8",
+          "aqua_temp_sensor_h07_000000000001": "sensor.heat_pump_cooling_min_frequency_h07: 56.6",
+          "aqua_temp_sensor_h08_000000000001": "sensor.heat_pump_heating_max_frequency_h08: 80.0",
+          "aqua_temp_sensor_h09_000000000001": "sensor.heat_pump_cooling_max_frequency_h09: 60.0",
+          "aqua_temp_sensor_h10_000000000001": "sensor.heat_pump_delay_off_time_h10: 60.4",
+          "aqua_temp_sensor_h11_000000000001": "sensor.heat_pump_auto_mode_restarting_time_h11: 69.0",
+          "aqua_temp_sensor_h12_000000000001": "sensor.heat_pump_compressor_type_h12: 1.0",
+          "aqua_temp_sensor_h13_000000000001": "sensor.heat_pump_comp_defrost_frequency_h13: 10.2",
+          "aqua_temp_sensor_h14_000000000001": "sensor.heat_pump_frequency_cycle_of_0_2degc_h14: 80.5",
+          "aqua_temp_sensor_h15_000000000001": "sensor.heat_pump_comp_overcurren_protect_h15: 97.9",
+          "aqua_temp_sensor_h16_000000000001": "sensor.heat_pump_refrigerant_type_h16: 28.9",
+          "aqua_temp_sensor_h17_000000000001": "sensor.heat_pump_cool_start_compen_low_temp_h17: 48.7",
+          "aqua_temp_sensor_h18_000000000001": "sensor.heat_pump_cool_stop_compen_low_temp_h18: 59.8",
+          "aqua_temp_sensor_h19_000000000001": "sensor.heat_pump_cool_max_frequency_low_temp_h19: 90.4",
+          "aqua_temp_sensor_h20_000000000001": "sensor.heat_pump_cool_start_compen_high_temp_h20: 99.1",
+          "aqua_temp_sensor_h21_000000000001": "sensor.heat_pump_cool_stop_compen_high_temp_h21: 61.7",
+          "aqua_temp_sensor_h22_000000000001": "sensor.heat_pump_cool_stop_frequency_high_temp_h22: 7.5",
+          "aqua_temp_sensor_h23_000000000001": "sensor.heat_pump_heat_start_compen_low_temp_h23: 62.1",
+          "aqua_temp_sensor_h24_000000000001": "sensor.heat_pump_heat_stop_compen_low_temp_h24: 47.8",
+          "aqua_temp_sensor_h25_000000000001": "sensor.heat_pump_heat_max_frequency_low_temp_h25: 62.4",
+          "aqua_temp_sensor_h26_000000000001": "sensor.heat_pump_heat_start_compen_high_temp_h26: 58.6",
+          "aqua_temp_sensor_h27_000000000001": "sensor.heat_pump_heat_stop_compen_high_temp_h27: 95.6",
+          "aqua_temp_sensor_h28_000000000001": "sensor.heat_pump_heat_max_frequency_high_temp_h28: 16.5",
+          "aqua_temp_sensor_h29_000000000001": "sensor.heat_pump_max_pressure_sensor_value_h29: 89.1",
+          "aqua_temp_sensor_h30_000000000001": "sensor.heat_pump_min_pressure_sensor_value_h30: 4.6",
+          "aqua_temp_sensor_h31_000000000001": "sensor.heat_pump_ambient_temp_before_commpen_h31: 44.8",
+          "aqua_temp_sensor_h32_000000000001": "sensor.heat_pump_ambient_temp_after_commpen_h32: 76.2",
+          "aqua_temp_sensor_h33_000000000001": "sensor.heat_pump_max_frequency_silent_comp_h33: 60.4",
+          "aqua_temp_sensor_h34_000000000001": "sensor.heat_pump_comp_stop_h34: 59.9",
+          "aqua_temp_sensor_h35_000000000001": "sensor.heat_pump_temp_difference_of_start_freq_h35: 24.1",
+          "aqua_temp_sensor_h36_000000000001": "sensor.heat_pump_start_frequency_h36: 49.1",
+          "aqua_temp_sensor_h37_000000000001": "sensor.heat_pump_unit_address_h37: 87.7",
+          "aqua_temp_sensor_h38_000000000001": "sensor.heat_pump_pressure_measurement_h38: 87.6",
+          "aqua_temp_sensor_h39_000000000001": "sensor.heat_pump_resonance_1_h39: 52.2",
+          "aqua_temp_sensor_h40_000000000001": "sensor.heat_pump_resonance_2_h40: 40.9",
+          "aqua_temp_sensor_h41_000000000001": "sensor.heat_pump_resonance_3_h41: 41.5",
+          "aqua_temp_sensor_h42_000000000001": "sensor.heat_pump_fast_test_mode_h42: 46.1",
+          "aqua_temp_sensor_h43_000000000001": "sensor.heat_pump_dual_coil_h43: 32.3",
+          "aqua_temp_sensor_o01_000000000001": "sensor.heat_pump_compressor_o01: 28.6",
+          "aqua_temp_sensor_o02_000000000001": "sensor.heat_pump_high_fan_o02: 39.6",
+          "aqua_temp_sensor_o03_000000000001": "sensor.heat_pump_low_fan_o03: 77.8",
+          "aqua_temp_sensor_o04_000000000001": "sensor.heat_pump_circulate_pump_o04: 73.7",
+          "aqua_temp_sensor_o05_000000000001": "sensor.heat_pump_4_way_valve_o05: 57.5",
+          "aqua_temp_sensor_o06_000000000001": "sensor.heat_pump_exp_valve_o06: 8.5",
+          "aqua_temp_sensor_o07_000000000001": "sensor.heat_pump_comp_output_frequency_o07: 40.0 Hz",
+          "aqua_temp_sensor_o08_000000000001": "sensor.heat_pump_compressor_current_o08: 68.2 A",
+          "aqua_temp_sensor_o09_000000000001": "sensor.heat_pump_ipm_temp_o09: 22.8 °C",
+          "aqua_temp_sensor_p01_000000000001": "sensor.heat_pump_mode_p01: 91.5",
+          "aqua_temp_sensor_p02_000000000001": "sensor.heat_pump_interval_p02: 47.3 min",
+          "aqua_temp_sensor_p03_000000000001": "sensor.heat_pump_duration_p03: 87.1 min",
+          "aqua_temp_sensor_p04_000000000001": "sensor.heat_pump_advance_p04: 38.0 min",
+          "aqua_temp_sensor_p05_000000000001": "sensor.heat_pump_water_pump_filtration_p05: 29.8",
+          "aqua_temp_sensor_p06_000000000001": "sensor.heat_pump_water_pump_filtration_start_time1_p06: 53.6 h",
+          "aqua_temp_sensor_p07_000000000001": "sensor.heat_pump_water_pump_filtration_end_time1_p07: 61.4 h",
+          "aqua_temp_sensor_p08_000000000001": "sensor.heat_pump_water_pump_filtration_start_time2_p08: 94.3 h",
+          "aqua_temp_sensor_p09_000000000001": "sensor.heat_pump_water_pump_filtration_end_time_2_p09: 72.1 h",
+          "aqua_temp_sensor_r01_000000000001": "sensor.heat_pump_cooling_set_r01: 27.0 °C",
+          "aqua_temp_sensor_r02_000000000001": "sensor.heat_pump_heating_set_r02: 28.0 °C",
+          "aqua_temp_sensor_r03_000000000001": "sensor.heat_pump_auto_set_r03: 26.0 °C",
+          "aqua_temp_sensor_r04_000000000001": "sensor.heat_pump_temp_difference_r04: 0.2 °C",
+          "aqua_temp_sensor_r05_000000000001": "sensor.heat_pump_power_off_temp_difference_r05: 97.2 °C",
+          "aqua_temp_sensor_r08_000000000001": "sensor.heat_pump_min_cool_r08: 8.0 °C",
+          "aqua_temp_sensor_r09_000000000001": "sensor.heat_pump_max_cool_r09: 33.0 °C",
+          "aqua_temp_sensor_r10_000000000001": "sensor.heat_pump_min_heat_r10: 15.0 °C",
+          "aqua_temp_sensor_r11_000000000001": "sensor.heat_pump_max_heat_r11: 35.0 °C",
+          "aqua_temp_sensor_r12_000000000001": "sensor.heat_pump_power_on_difference_r12: 58.2 °C",
+          "aqua_temp_sensor_s01_000000000001": "sensor.heat_pump_hp_switch_s01: 1.8",
+          "aqua_temp_sensor_s02_000000000001": "sensor.heat_pump_lp_switch_s02: 36.8",
+          "aqua_temp_sensor_s03_000000000001": "sensor.heat_pump_flow_switch_s03: 88.6",
+          "aqua_temp_sensor_s04_000000000001": "sensor.heat_pump_remote_switch_s04: 87.7",
+          "aqua_temp_sensor_s05_000000000001": "sensor.heat_pump_mode_switch_s05: 90.7",
+          "aqua_temp_sensor_s06_000000000001": "sensor.heat_pump_master_slave_switch_s06: 96.9",
+          "aqua_temp_sensor_t10_000000000001": "sensor.heat_pump_pressure_sensor_t10: 80.8 bar",
+          "aqua_temp_sensor_t11_000000000001": "sensor.heat_pump_super_heat_t11: 20.6 °C",
+          "aqua_temp_sensor_t12_000000000001": "sensor.heat_pump_target_speed_of_fan_motor_t12: 18.0 r",
+          "aqua_temp_sensor_t13_000000000001": "sensor.heat_pump_over_heat_after_commpen_t13: 85.8 °C",
+          "aqua_temp_sensor_t14_000000000001": "sensor.heat_pump_inverter_plate_ac_voltage_t14: 53.7 V",
+          "aqua_temp_sensor_t15_000000000001": "sensor.heat_pump_antifreeze_temp_t15: 97.5 °C",
+          "aqua_temp_sensor_t16_000000000001": "sensor.heat_pump_ec_fan_motor_speed_t16: 66.1 r",
+          "aqua_temp_sensor_t17_000000000001": "sensor.heat_pump_speed_of_fan_motor1_t17: 22.7 r",
+          "aqua_temp_sensor_t18_000000000001": "sensor.heat_pump_speed_of_fan_motor2_t18: 43.4 r",
+          "aqua_temp_sensor_t19_000000000001": "sensor.heat_pump_buses_voltage_t19: 44.4 V",
+          "aqua_temp_sensor_t1_000000000001": "sensor.heat_pump_suction_temp_t1: 46.1 °C",
+          "aqua_temp_sensor_t20_000000000001": "sensor.heat_pump_limited_frequency_protect_state_t20: 63.5",
+          "aqua_temp_sensor_t21_000000000001": "sensor.heat_pump_frequency_reduction_protect_state_t21: 74.9",
+          "aqua_temp_sensor_t22_000000000001": "sensor.heat_pump_coil_2_temp_t22: 90.3 °C",
+          "aqua_temp_sensor_t23_000000000001": "sensor.heat_pump_driver_board_running_state_1_t23: 95.3",
+          "aqua_temp_sensor_t24_000000000001": "sensor.heat_pump_driver_board_running_state_2_t24: 20.2",
+          "aqua_temp_sensor_t25_000000000001": "sensor.heat_pump_driver_board_running_state_3_t25: 66.8",
+          "aqua_temp_sensor_t26_000000000001": "sensor.heat_pump_driver_board_running_state_4_t26: 14.2",
+          "aqua_temp_sensor_t27_000000000001": "sensor.heat_pump_driver_board_running_state_5_t27: 78.4",
+          "aqua_temp_sensor_t28_000000000001": "sensor.heat_pump_target_frequency_t28: 28.9",
+          "aqua_temp_sensor_t2_000000000001": "sensor.heat_pump_inlet_water_temp_t2: 21.5 °C",
+          "aqua_temp_sensor_t3_000000000001": "sensor.heat_pump_outlet_water_temp_t3: 24.9 °C",
+          "aqua_temp_sensor_t4_000000000001": "sensor.heat_pump_coil_1_temp_t4: 1.8 °C",
+          "aqua_temp_sensor_t5_000000000001": "sensor.heat_pump_ambient_temp_t5: 82.8 °C",
+          "aqua_temp_sensor_t6_000000000001": "sensor.heat_pump_exhaust_temp_t6: 75.0 °C",
+          "aqua_temp_sensor_t7_000000000001": "sensor.heat_pump_compressor_current_detect_t7: 56.0 A",
+          "aqua_temp_sensor_t8_000000000001": "sensor.heat_pump_ac_fan_output_t8: 80.9 %",
+          "aqua_temp_sensor_t9_000000000001": "sensor.heat_pump_flow_rate_input_t9: 4.7 Hz"
+        }
+      }
+    ],
+    "climate": [
+      {
+        "products": ["1245226668902080512"],
+        "climate": {
+          "on in heat": {
+            "requests": [
+              {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+              {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 2>"}},
+              {"app/device/getDeviceStatus": {"device_code": "000000000001"}}
+            ],
+            "state": "heat",
+            "hvac_modes": ["off", "heat"],
+            "hvac_action": null,
+            "fan_modes": ["off", "low", "high"],
+            "fan_mode": "low",
+            "current_temperature": 80.8,
+            "temperature": 27.0,
+            "min_temp": 10.0,
+            "max_temp": 40.0
+          },
+          "off": {
+            "requests": [
+              {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+              {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 2>"}},
+              {"app/device/getDeviceStatus": {"device_code": "000000000001"}}
+            ],
+            "changes": {"aqua_temp_climate_mode_000000000001": "climate.heat_pump: off"},
+            "state": "off",
+            "hvac_modes": ["off", "heat"],
+            "hvac_action": null,
+            "fan_modes": ["off", "low", "high"],
+            "fan_mode": "low",
+            "current_temperature": 80.8,
+            "temperature": 27.0,
+            "min_temp": 10.0,
+            "max_temp": 40.0
+          }
+        }
+      },
+      {
+        "products": [
+          "1132174963097280512",
+          "1656269521923575808",
+          "1663080854333558784",
+          "1596427678569979904",
+          "1674238226096406528",
+          "1650063968998252544",
+          "1668781858447085568",
+          "1186904563333062656",
+          "1158905952238313472",
+          "1732565142225256450",
+          "1548963836789501952",
+          "1669159229372477440",
+          "1650758828508766208",
+          "1845987289788989441",
+          "1245644363707658240",
+          "1411880504755519488",
+          "1580015159123103744",
+          "1723968101434449921",
+          "1747074936915042306",
+          "1747077846280486914",
+          "1752888899863797762",
+          "1777261505886740482",
+          "1811606097627443201",
+          "1821729460190392321",
+          "1833329364592959490",
+          "1855893688663838722",
+          "1905164506956177410",
+          "2034832864020103169",
+          "2039970527406370818"
+        ],
+        "climate": {
+          "on in cool": {
+            "requests": [
+              {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+              {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 3>"}},
+              {"app/device/getDeviceStatus": {"device_code": "000000000001"}}
+            ],
+            "changes": {"aqua_temp_climate_mode_000000000001": "climate.heat_pump: cool", "aqua_temp_sensor_compressor_speed_000000000001": "sensor.heat_pump_compressor_speed: 66.7 %"},
+            "state": "cool",
+            "hvac_modes": ["off", "cool", "heat", "auto"],
+            "hvac_action": null,
+            "fan_modes": ["auto", "low"],
+            "fan_mode": "auto",
+            "current_temperature": 78.1,
+            "temperature": 27.0,
+            "min_temp": 8.0,
+            "max_temp": 33.0
+          },
+          "on in heat": {
+            "requests": [
+              {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+              {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 3>"}},
+              {"app/device/getDeviceStatus": {"device_code": "000000000001"}}
+            ],
+            "state": "heat",
+            "hvac_modes": ["off", "cool", "heat", "auto"],
+            "hvac_action": null,
+            "fan_modes": ["auto", "low"],
+            "fan_mode": "auto",
+            "current_temperature": 78.1,
+            "temperature": 28.0,
+            "min_temp": 15.0,
+            "max_temp": 35.0
+          },
+          "on in auto": {
+            "requests": [
+              {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+              {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 3>"}},
+              {"app/device/getDeviceStatus": {"device_code": "000000000001"}}
+            ],
+            "changes": {"aqua_temp_climate_mode_000000000001": "climate.heat_pump: auto", "aqua_temp_sensor_compressor_speed_000000000001": "sensor.heat_pump_compressor_speed: 66.7 %"},
+            "state": "auto",
+            "hvac_modes": ["off", "cool", "heat", "auto"],
+            "hvac_action": null,
+            "fan_modes": ["auto", "low"],
+            "fan_mode": "auto",
+            "current_temperature": 78.1,
+            "temperature": 26.0,
+            "min_temp": 8.0,
+            "max_temp": 35.0
+          },
+          "off": {
+            "requests": [
+              {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+              {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 3>"}},
+              {"app/device/getDeviceStatus": {"device_code": "000000000001"}}
+            ],
+            "changes": {"aqua_temp_binary_sensor_power_000000000001": "binary_sensor.heat_pump_power: off", "aqua_temp_climate_mode_000000000001": "climate.heat_pump: off"},
+            "state": "off",
+            "hvac_modes": ["off", "cool", "heat", "auto"],
+            "hvac_action": "off",
+            "fan_modes": ["auto", "low"],
+            "fan_mode": "auto",
+            "current_temperature": 78.1,
+            "temperature": 28.0,
+            "min_temp": 15.0,
+            "max_temp": 35.0
+          }
+        }
+      },
+      {
+        "products": ["1442284873216843776"],
+        "climate": {
+          "on in cool": {
+            "requests": [
+              {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+              {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 4>"}},
+              {"app/device/getDeviceStatus": {"device_code": "000000000001"}}
+            ],
+            "changes": {"aqua_temp_climate_mode_000000000001": "climate.heat_pump: cool", "aqua_temp_sensor_compressor_speed_000000000001": "sensor.heat_pump_compressor_speed: 66.7 %"},
+            "state": "cool",
+            "hvac_modes": ["off", "cool", "heat", "auto"],
+            "hvac_action": null,
+            "fan_modes": ["auto", "low"],
+            "fan_mode": "auto",
+            "current_temperature": 21.5,
+            "temperature": 27.0,
+            "min_temp": 8.0,
+            "max_temp": 33.0
+          },
+          "on in heat": {
+            "requests": [
+              {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+              {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 4>"}},
+              {"app/device/getDeviceStatus": {"device_code": "000000000001"}}
+            ],
+            "state": "heat",
+            "hvac_modes": ["off", "cool", "heat", "auto"],
+            "hvac_action": null,
+            "fan_modes": ["auto", "low"],
+            "fan_mode": "auto",
+            "current_temperature": 21.5,
+            "temperature": 28.0,
+            "min_temp": 15.0,
+            "max_temp": 35.0
+          },
+          "on in auto": {
+            "requests": [
+              {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+              {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 4>"}},
+              {"app/device/getDeviceStatus": {"device_code": "000000000001"}}
+            ],
+            "changes": {"aqua_temp_climate_mode_000000000001": "climate.heat_pump: auto", "aqua_temp_sensor_compressor_speed_000000000001": "sensor.heat_pump_compressor_speed: unknown %"},
+            "state": "auto",
+            "hvac_modes": ["off", "cool", "heat", "auto"],
+            "hvac_action": null,
+            "fan_modes": ["auto", "low"],
+            "fan_mode": "auto",
+            "current_temperature": 21.5,
+            "temperature": 26.0,
+            "min_temp": 8.0,
+            "max_temp": 35.0
+          },
+          "off": {
+            "requests": [
+              {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+              {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 4>"}},
+              {"app/device/getDeviceStatus": {"device_code": "000000000001"}}
+            ],
+            "changes": {"aqua_temp_binary_sensor_power_000000000001": "binary_sensor.heat_pump_power: off", "aqua_temp_climate_mode_000000000001": "climate.heat_pump: off"},
+            "state": "off",
+            "hvac_modes": ["off", "cool", "heat", "auto"],
+            "hvac_action": "off",
+            "fan_modes": ["auto", "low"],
+            "fan_mode": "auto",
+            "current_temperature": 21.5,
+            "temperature": 28.0,
+            "min_temp": 15.0,
+            "max_temp": 35.0
+          }
+        }
+      },
+      {
+        "products": ["1000000000000000000"],
+        "climate": {
+          "on in cool": {
+            "requests": [
+              {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+              {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 3>"}},
+              {"app/device/getDeviceStatus": {"device_code": "000000000001"}}
+            ],
+            "changes": {"aqua_temp_climate_mode_000000000001": "climate.heat_pump: cool", "aqua_temp_sensor_compressor_speed_000000000001": "sensor.heat_pump_compressor_speed: 66.7 %"},
+            "state": "cool",
+            "hvac_modes": ["off", "cool", "heat", "auto"],
+            "hvac_action": null,
+            "fan_modes": ["auto", "low"],
+            "fan_mode": "auto",
+            "current_temperature": 78.1,
+            "temperature": 27.0,
+            "min_temp": 8.0,
+            "max_temp": 33.0
+          },
+          "on in heat": {
+            "requests": [
+              {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+              {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 3>"}},
+              {"app/device/getDeviceStatus": {"device_code": "000000000001"}}
+            ],
+            "state": "heat",
+            "hvac_modes": ["off", "cool", "heat", "auto"],
+            "hvac_action": null,
+            "fan_modes": ["auto", "low"],
+            "fan_mode": "auto",
+            "current_temperature": 78.1,
+            "temperature": 28.0,
+            "min_temp": 15.0,
+            "max_temp": 35.0
+          },
+          "on in auto": {
+            "requests": [
+              {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+              {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 3>"}},
+              {"app/device/getDeviceStatus": {"device_code": "000000000001"}}
+            ],
+            "changes": {"aqua_temp_climate_mode_000000000001": "climate.heat_pump: auto", "aqua_temp_sensor_compressor_speed_000000000001": "sensor.heat_pump_compressor_speed: 66.7 %"},
+            "state": "auto",
+            "hvac_modes": ["off", "cool", "heat", "auto"],
+            "hvac_action": null,
+            "fan_modes": ["auto", "low"],
+            "fan_mode": "auto",
+            "current_temperature": 78.1,
+            "temperature": 26.0,
+            "min_temp": 8.0,
+            "max_temp": 35.0
+          },
+          "off": {
+            "requests": [
+              {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+              {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 3>"}},
+              {"app/device/getDeviceStatus": {"device_code": "000000000001"}}
+            ],
+            "changes": {"aqua_temp_binary_sensor_power_000000000001": "binary_sensor.heat_pump_power: off", "aqua_temp_climate_mode_000000000001": "climate.heat_pump: off"},
+            "state": "off",
+            "hvac_modes": ["off", "cool", "heat", "auto"],
+            "hvac_action": null,
+            "fan_modes": ["auto", "low"],
+            "fan_mode": "auto",
+            "current_temperature": 78.1,
+            "temperature": 28.0,
+            "min_temp": 15.0,
+            "max_temp": 35.0
+          }
+        }
+      }
+    ],
+    "controls": [
+      {
+        "products": ["1245226668902080512"],
+        "controls": {
+          "off: to off": {
+            "requests": [
+              {"app/device/control": {"param": [{"device_code": "000000000001", "protocol_code": "mo6", "value": "0"}]}},
+              {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+              {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 2>"}},
+              {"app/device/getDeviceStatus": {"device_code": "000000000001"}}
+            ],
+            "changes": {"aqua_temp_climate_mode_000000000001": "climate.heat_pump: off"}
+          },
+          "off: to heat": {
+            "requests": [
+              {"app/device/control": {"param": [{"device_code": "000000000001", "protocol_code": "mo6", "value": "1"}]}},
+              {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+              {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 2>"}},
+              {"app/device/getDeviceStatus": {"device_code": "000000000001"}},
+              {"app/device/control": {"param": [{"device_code": "000000000001", "protocol_code": "R01", "value": 27.0}, {"device_code": "000000000001", "protocol_code": "mode_real", "value": "0"}]}},
+              {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+              {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 2>"}},
+              {"app/device/getDeviceStatus": {"device_code": "000000000001"}}
+            ],
+            "changes": {"aqua_temp_climate_mode_000000000001": "climate.heat_pump: off"}
+          },
+          "turned on in heat": {
+            "requests": [
+              {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+              {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 2>"}},
+              {"app/device/getDeviceStatus": {"device_code": "000000000001"}}
+            ]
+          },
+          "on in heat: set temperature": {
+            "requests": [
+              {"app/device/control": {"param": [{"device_code": "000000000001", "protocol_code": "R01", "value": 26.5}, {"device_code": "000000000001", "protocol_code": "R01", "value": 26.5}]}},
+              {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+              {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 2>"}},
+              {"app/device/getDeviceStatus": {"device_code": "000000000001"}}
+            ]
+          },
+          "back in heat": {
+            "requests": [
+              {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+              {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 2>"}},
+              {"app/device/getDeviceStatus": {"device_code": "000000000001"}}
+            ]
+          },
+          "on in heat: to off": {
+            "requests": [
+              {"app/device/control": {"param": [{"device_code": "000000000001", "protocol_code": "mo6", "value": "0"}]}},
+              {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+              {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 2>"}},
+              {"app/device/getDeviceStatus": {"device_code": "000000000001"}}
+            ]
+          },
+          "on in heat: to heat": {
+            "requests": [
+              {"app/device/control": {"param": [{"device_code": "000000000001", "protocol_code": "R01", "value": 27.0}, {"device_code": "000000000001", "protocol_code": "mode_real", "value": "0"}]}},
+              {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+              {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 2>"}},
+              {"app/device/getDeviceStatus": {"device_code": "000000000001"}}
+            ]
+          },
+          "on in heat: fan off": {
+            "requests": [
+              {"app/device/control": {"param": [{"device_code": "000000000001", "protocol_code": "M17", "value": "0"}]}},
+              {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+              {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 2>"}},
+              {"app/device/getDeviceStatus": {"device_code": "000000000001"}}
+            ]
+          },
+          "on in heat: fan low": {
+            "requests": [
+              {"app/device/control": {"param": [{"device_code": "000000000001", "protocol_code": "M17", "value": "1"}]}},
+              {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+              {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 2>"}},
+              {"app/device/getDeviceStatus": {"device_code": "000000000001"}}
+            ]
+          },
+          "on in heat: fan high": {
+            "requests": [
+              {"app/device/control": {"param": [{"device_code": "000000000001", "protocol_code": "M17", "value": "2"}]}},
+              {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+              {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 2>"}},
+              {"app/device/getDeviceStatus": {"device_code": "000000000001"}}
+            ]
+          }
+        }
+      },
+      {
+        "products": [
+          "1132174963097280512",
+          "1656269521923575808",
+          "1663080854333558784",
+          "1596427678569979904",
+          "1674238226096406528",
+          "1650063968998252544",
+          "1668781858447085568",
+          "1186904563333062656",
+          "1158905952238313472",
+          "1732565142225256450",
+          "1548963836789501952",
+          "1669159229372477440",
+          "1650758828508766208",
+          "1845987289788989441",
+          "1245644363707658240",
+          "1411880504755519488",
+          "1580015159123103744",
+          "1723968101434449921",
+          "1747074936915042306",
+          "1747077846280486914",
+          "1752888899863797762",
+          "1777261505886740482",
+          "1811606097627443201",
+          "1821729460190392321",
+          "1833329364592959490",
+          "1855893688663838722",
+          "1905164506956177410",
+          "2034832864020103169",
+          "2039970527406370818",
+          "1000000000000000000"
+        ],
+        "controls": {
+          "off: to off": {
+            "requests": [
+              {"app/device/control": {"param": [{"device_code": "000000000001", "protocol_code": "power", "value": "0"}]}},
+              {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+              {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 3>"}},
+              {"app/device/getDeviceStatus": {"device_code": "000000000001"}}
+            ],
+            "changes": {"aqua_temp_binary_sensor_power_000000000001": "binary_sensor.heat_pump_power: off", "aqua_temp_climate_mode_000000000001": "climate.heat_pump: off"}
+          },
+          "off: to cool": {
+            "requests": [
+              {"app/device/control": {"param": [{"device_code": "000000000001", "protocol_code": "power", "value": "1"}]}},
+              {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+              {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 3>"}},
+              {"app/device/getDeviceStatus": {"device_code": "000000000001"}},
+              {"app/device/control": {"param": [{"device_code": "000000000001", "protocol_code": "Set_Temp", "value": 28.0}, {"device_code": "000000000001", "protocol_code": "Mode", "value": "0"}]}},
+              {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+              {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 3>"}},
+              {"app/device/getDeviceStatus": {"device_code": "000000000001"}}
+            ],
+            "changes": {"aqua_temp_binary_sensor_power_000000000001": "binary_sensor.heat_pump_power: off", "aqua_temp_climate_mode_000000000001": "climate.heat_pump: off"}
+          },
+          "off: to heat": {
+            "requests": [
+              {"app/device/control": {"param": [{"device_code": "000000000001", "protocol_code": "power", "value": "1"}]}},
+              {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+              {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 3>"}},
+              {"app/device/getDeviceStatus": {"device_code": "000000000001"}},
+              {"app/device/control": {"param": [{"device_code": "000000000001", "protocol_code": "Set_Temp", "value": 28.0}, {"device_code": "000000000001", "protocol_code": "Mode", "value": "1"}]}},
+              {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+              {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 3>"}},
+              {"app/device/getDeviceStatus": {"device_code": "000000000001"}}
+            ],
+            "changes": {"aqua_temp_binary_sensor_power_000000000001": "binary_sensor.heat_pump_power: off", "aqua_temp_climate_mode_000000000001": "climate.heat_pump: off"}
+          },
+          "off: to auto": {
+            "requests": [
+              {"app/device/control": {"param": [{"device_code": "000000000001", "protocol_code": "power", "value": "1"}]}},
+              {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+              {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 3>"}},
+              {"app/device/getDeviceStatus": {"device_code": "000000000001"}},
+              {"app/device/control": {"param": [{"device_code": "000000000001", "protocol_code": "Set_Temp", "value": 28.0}, {"device_code": "000000000001", "protocol_code": "Mode", "value": "2"}]}},
+              {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+              {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 3>"}},
+              {"app/device/getDeviceStatus": {"device_code": "000000000001"}}
+            ],
+            "changes": {"aqua_temp_binary_sensor_power_000000000001": "binary_sensor.heat_pump_power: off", "aqua_temp_climate_mode_000000000001": "climate.heat_pump: off"}
+          },
+          "turned on in cool": {
+            "requests": [
+              {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+              {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 3>"}},
+              {"app/device/getDeviceStatus": {"device_code": "000000000001"}}
+            ],
+            "changes": {"aqua_temp_climate_mode_000000000001": "climate.heat_pump: cool", "aqua_temp_sensor_compressor_speed_000000000001": "sensor.heat_pump_compressor_speed: 66.7 %"}
+          },
+          "on in cool: set temperature": {
+            "requests": [
+              {"app/device/control": {"param": [{"device_code": "000000000001", "protocol_code": "R01", "value": 26.5}, {"device_code": "000000000001", "protocol_code": "Set_Temp", "value": 26.5}]}},
+              {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+              {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 3>"}},
+              {"app/device/getDeviceStatus": {"device_code": "000000000001"}}
+            ],
+            "changes": {"aqua_temp_climate_mode_000000000001": "climate.heat_pump: cool", "aqua_temp_sensor_compressor_speed_000000000001": "sensor.heat_pump_compressor_speed: 66.7 %"}
+          },
+          "turned on in heat": {
+            "requests": [
+              {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+              {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 3>"}},
+              {"app/device/getDeviceStatus": {"device_code": "000000000001"}}
+            ]
+          },
+          "on in heat: set temperature": {
+            "requests": [
+              {"app/device/control": {"param": [{"device_code": "000000000001", "protocol_code": "R02", "value": 26.5}, {"device_code": "000000000001", "protocol_code": "Set_Temp", "value": 26.5}]}},
+              {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+              {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 3>"}},
+              {"app/device/getDeviceStatus": {"device_code": "000000000001"}}
+            ]
+          },
+          "turned on in auto": {
+            "requests": [
+              {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+              {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 3>"}},
+              {"app/device/getDeviceStatus": {"device_code": "000000000001"}}
+            ],
+            "changes": {"aqua_temp_climate_mode_000000000001": "climate.heat_pump: auto", "aqua_temp_sensor_compressor_speed_000000000001": "sensor.heat_pump_compressor_speed: 66.7 %"}
+          },
+          "on in auto: set temperature": {
+            "requests": [
+              {"app/device/control": {"param": [{"device_code": "000000000001", "protocol_code": "R03", "value": 26.5}, {"device_code": "000000000001", "protocol_code": "Set_Temp", "value": 26.5}]}},
+              {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+              {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 3>"}},
+              {"app/device/getDeviceStatus": {"device_code": "000000000001"}}
+            ],
+            "changes": {"aqua_temp_climate_mode_000000000001": "climate.heat_pump: auto", "aqua_temp_sensor_compressor_speed_000000000001": "sensor.heat_pump_compressor_speed: 66.7 %"}
+          },
+          "back in heat": {
+            "requests": [
+              {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+              {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 3>"}},
+              {"app/device/getDeviceStatus": {"device_code": "000000000001"}}
+            ]
+          },
+          "on in heat: to off": {
+            "requests": [
+              {"app/device/control": {"param": [{"device_code": "000000000001", "protocol_code": "power", "value": "0"}]}},
+              {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+              {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 3>"}},
+              {"app/device/getDeviceStatus": {"device_code": "000000000001"}}
+            ]
+          },
+          "on in heat: to cool": {
+            "requests": [
+              {"app/device/control": {"param": [{"device_code": "000000000001", "protocol_code": "Set_Temp", "value": 28.0}, {"device_code": "000000000001", "protocol_code": "Mode", "value": "0"}]}},
+              {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+              {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 3>"}},
+              {"app/device/getDeviceStatus": {"device_code": "000000000001"}}
+            ]
+          },
+          "on in heat: to heat": {
+            "requests": [
+              {"app/device/control": {"param": [{"device_code": "000000000001", "protocol_code": "Set_Temp", "value": 28.0}, {"device_code": "000000000001", "protocol_code": "Mode", "value": "1"}]}},
+              {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+              {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 3>"}},
+              {"app/device/getDeviceStatus": {"device_code": "000000000001"}}
+            ]
+          },
+          "on in heat: to auto": {
+            "requests": [
+              {"app/device/control": {"param": [{"device_code": "000000000001", "protocol_code": "Set_Temp", "value": 28.0}, {"device_code": "000000000001", "protocol_code": "Mode", "value": "2"}]}},
+              {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+              {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 3>"}},
+              {"app/device/getDeviceStatus": {"device_code": "000000000001"}}
+            ]
+          },
+          "on in heat: fan auto": {
+            "requests": [
+              {"app/device/control": {"param": [{"device_code": "000000000001", "protocol_code": "Manual-mute", "value": "0"}]}},
+              {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+              {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 3>"}},
+              {"app/device/getDeviceStatus": {"device_code": "000000000001"}}
+            ]
+          },
+          "on in heat: fan low": {
+            "requests": [
+              {"app/device/control": {"param": [{"device_code": "000000000001", "protocol_code": "Manual-mute", "value": "1"}]}},
+              {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+              {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 3>"}},
+              {"app/device/getDeviceStatus": {"device_code": "000000000001"}}
+            ]
+          }
+        }
+      },
+      {
+        "products": ["1442284873216843776"],
+        "controls": {
+          "off: to off": {
+            "requests": [
+              {"app/device/control": {"param": [{"device_code": "000000000001", "protocol_code": "power", "value": "0"}]}},
+              {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+              {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 4>"}},
+              {"app/device/getDeviceStatus": {"device_code": "000000000001"}}
+            ],
+            "changes": {"aqua_temp_binary_sensor_power_000000000001": "binary_sensor.heat_pump_power: off", "aqua_temp_climate_mode_000000000001": "climate.heat_pump: off"}
+          },
+          "off: to cool": {
+            "requests": [
+              {"app/device/control": {"param": [{"device_code": "000000000001", "protocol_code": "power", "value": "1"}]}},
+              {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+              {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 4>"}},
+              {"app/device/getDeviceStatus": {"device_code": "000000000001"}},
+              {"app/device/control": {"param": [{"device_code": "000000000001", "protocol_code": "Set_Temp", "value": 28.0}, {"device_code": "000000000001", "protocol_code": "Mode", "value": "0"}]}},
+              {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+              {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 4>"}},
+              {"app/device/getDeviceStatus": {"device_code": "000000000001"}}
+            ],
+            "changes": {"aqua_temp_binary_sensor_power_000000000001": "binary_sensor.heat_pump_power: off", "aqua_temp_climate_mode_000000000001": "climate.heat_pump: off"}
+          },
+          "off: to heat": {
+            "requests": [
+              {"app/device/control": {"param": [{"device_code": "000000000001", "protocol_code": "power", "value": "1"}]}},
+              {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+              {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 4>"}},
+              {"app/device/getDeviceStatus": {"device_code": "000000000001"}},
+              {"app/device/control": {"param": [{"device_code": "000000000001", "protocol_code": "Set_Temp", "value": 28.0}, {"device_code": "000000000001", "protocol_code": "Mode", "value": "1"}]}},
+              {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+              {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 4>"}},
+              {"app/device/getDeviceStatus": {"device_code": "000000000001"}}
+            ],
+            "changes": {"aqua_temp_binary_sensor_power_000000000001": "binary_sensor.heat_pump_power: off", "aqua_temp_climate_mode_000000000001": "climate.heat_pump: off"}
+          },
+          "off: to auto": {
+            "requests": [
+              {"app/device/control": {"param": [{"device_code": "000000000001", "protocol_code": "power", "value": "1"}]}},
+              {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+              {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 4>"}},
+              {"app/device/getDeviceStatus": {"device_code": "000000000001"}},
+              {"app/device/control": {"param": [{"device_code": "000000000001", "protocol_code": "Set_Temp", "value": 28.0}, {"device_code": "000000000001", "protocol_code": "Mode", "value": "2"}]}},
+              {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+              {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 4>"}},
+              {"app/device/getDeviceStatus": {"device_code": "000000000001"}}
+            ],
+            "changes": {"aqua_temp_binary_sensor_power_000000000001": "binary_sensor.heat_pump_power: off", "aqua_temp_climate_mode_000000000001": "climate.heat_pump: off"}
+          },
+          "turned on in cool": {
+            "requests": [
+              {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+              {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 4>"}},
+              {"app/device/getDeviceStatus": {"device_code": "000000000001"}}
+            ],
+            "changes": {"aqua_temp_climate_mode_000000000001": "climate.heat_pump: cool", "aqua_temp_sensor_compressor_speed_000000000001": "sensor.heat_pump_compressor_speed: 66.7 %"}
+          },
+          "on in cool: set temperature": {
+            "requests": [
+              {"app/device/control": {"param": [{"device_code": "000000000001", "protocol_code": "R01", "value": 26.5}, {"device_code": "000000000001", "protocol_code": "Set_Temp", "value": 26.5}]}},
+              {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+              {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 4>"}},
+              {"app/device/getDeviceStatus": {"device_code": "000000000001"}}
+            ],
+            "changes": {"aqua_temp_climate_mode_000000000001": "climate.heat_pump: cool", "aqua_temp_sensor_compressor_speed_000000000001": "sensor.heat_pump_compressor_speed: 66.7 %"}
+          },
+          "turned on in heat": {
+            "requests": [
+              {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+              {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 4>"}},
+              {"app/device/getDeviceStatus": {"device_code": "000000000001"}}
+            ]
+          },
+          "on in heat: set temperature": {
+            "requests": [
+              {"app/device/control": {"param": [{"device_code": "000000000001", "protocol_code": "R02", "value": 26.5}, {"device_code": "000000000001", "protocol_code": "Set_Temp", "value": 26.5}]}},
+              {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+              {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 4>"}},
+              {"app/device/getDeviceStatus": {"device_code": "000000000001"}}
+            ]
+          },
+          "turned on in auto": {
+            "requests": [
+              {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+              {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 4>"}},
+              {"app/device/getDeviceStatus": {"device_code": "000000000001"}}
+            ],
+            "changes": {"aqua_temp_climate_mode_000000000001": "climate.heat_pump: auto", "aqua_temp_sensor_compressor_speed_000000000001": "sensor.heat_pump_compressor_speed: unknown %"}
+          },
+          "on in auto: set temperature": {
+            "requests": [
+              {"app/device/control": {"param": [{"device_code": "000000000001", "protocol_code": "R03", "value": 26.5}, {"device_code": "000000000001", "protocol_code": "Set_Temp", "value": 26.5}]}},
+              {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+              {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 4>"}},
+              {"app/device/getDeviceStatus": {"device_code": "000000000001"}}
+            ],
+            "changes": {"aqua_temp_climate_mode_000000000001": "climate.heat_pump: auto", "aqua_temp_sensor_compressor_speed_000000000001": "sensor.heat_pump_compressor_speed: unknown %"}
+          },
+          "back in heat": {
+            "requests": [
+              {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+              {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 4>"}},
+              {"app/device/getDeviceStatus": {"device_code": "000000000001"}}
+            ]
+          },
+          "on in heat: to off": {
+            "requests": [
+              {"app/device/control": {"param": [{"device_code": "000000000001", "protocol_code": "power", "value": "0"}]}},
+              {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+              {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 4>"}},
+              {"app/device/getDeviceStatus": {"device_code": "000000000001"}}
+            ]
+          },
+          "on in heat: to cool": {
+            "requests": [
+              {"app/device/control": {"param": [{"device_code": "000000000001", "protocol_code": "Set_Temp", "value": 28.0}, {"device_code": "000000000001", "protocol_code": "Mode", "value": "0"}]}},
+              {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+              {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 4>"}},
+              {"app/device/getDeviceStatus": {"device_code": "000000000001"}}
+            ]
+          },
+          "on in heat: to heat": {
+            "requests": [
+              {"app/device/control": {"param": [{"device_code": "000000000001", "protocol_code": "Set_Temp", "value": 28.0}, {"device_code": "000000000001", "protocol_code": "Mode", "value": "1"}]}},
+              {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+              {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 4>"}},
+              {"app/device/getDeviceStatus": {"device_code": "000000000001"}}
+            ]
+          },
+          "on in heat: to auto": {
+            "requests": [
+              {"app/device/control": {"param": [{"device_code": "000000000001", "protocol_code": "Set_Temp", "value": 28.0}, {"device_code": "000000000001", "protocol_code": "Mode", "value": "2"}]}},
+              {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+              {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 4>"}},
+              {"app/device/getDeviceStatus": {"device_code": "000000000001"}}
+            ]
+          },
+          "on in heat: fan auto": {
+            "requests": [
+              {"app/device/control": {"param": [{"device_code": "000000000001", "protocol_code": "Manual-mute", "value": "0"}]}},
+              {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+              {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 4>"}},
+              {"app/device/getDeviceStatus": {"device_code": "000000000001"}}
+            ]
+          },
+          "on in heat: fan low": {
+            "requests": [
+              {"app/device/control": {"param": [{"device_code": "000000000001", "protocol_code": "Manual-mute", "value": "1"}]}},
+              {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+              {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 4>"}},
+              {"app/device/getDeviceStatus": {"device_code": "000000000001"}}
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "scenarios": {
+    "fault": {
+      "poll": {
+        "requests": [
+          {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+          {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 3>"}},
+          {"app/device/getDeviceStatus": {"device_code": "000000000001"}},
+          {"app/device/getFaultDataByDeviceCode": {"device_code": "000000000001"}}
+        ],
+        "changes": {"aqua_temp_binary_sensor_is_fault_000000000001": "binary_sensor.heat_pump_fault: off Water flow failure"}
+      }
+    },
+    "no_fault_as_a_string": {
+      "poll": {
+        "requests": [
+          {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+          {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 3>"}},
+          {"app/device/getDeviceStatus": {"device_code": "000000000001"}},
+          {"app/device/getFaultDataByDeviceCode": {"device_code": "000000000001"}}
+        ]
+      }
+    },
+    "refused_control": {
+      "control": {
+        "error": "OperationFailedException",
+        "requests": [
+          {"app/device/control": {"param": [{"device_code": "000000000001", "protocol_code": "R02", "value": 26.5}, {"device_code": "000000000001", "protocol_code": "Set_Temp", "value": 26.5}]}},
+          {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+          {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 3>"}},
+          {"app/device/getDeviceStatus": {"device_code": "000000000001"}}
+        ]
+      }
+    },
+    "control_timing_out": {
+      "control": {
+        "error": "device_not_responding",
+        "requests": [
+          {"app/device/control": {"param": [{"device_code": "000000000001", "protocol_code": "R02", "value": 26.5}, {"device_code": "000000000001", "protocol_code": "Set_Temp", "value": 26.5}]}},
+          {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+          {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 3>"}},
+          {"app/device/getDeviceStatus": {"device_code": "000000000001"}}
+        ]
+      }
+    },
+    "control_with_a_connection_error": {
+      "control": {
+        "error": "ClientConnectionError",
+        "requests": [
+          {"app/device/control": {"param": [{"device_code": "000000000001", "protocol_code": "R02", "value": 26.5}, {"device_code": "000000000001", "protocol_code": "Set_Temp", "value": 26.5}]}},
+          {"app/device/control": {"param": [{"device_code": "000000000001", "protocol_code": "R02", "value": 26.5}, {"device_code": "000000000001", "protocol_code": "Set_Temp", "value": 26.5}]}},
+          {"app/device/control": {"param": [{"device_code": "000000000001", "protocol_code": "R02", "value": 26.5}, {"device_code": "000000000001", "protocol_code": "Set_Temp", "value": 26.5}]}},
+          {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+          {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 3>"}},
+          {"app/device/getDeviceStatus": {"device_code": "000000000001"}}
+        ]
+      }
+    },
+    "token_expired_on_a_control": {
+      "control": {
+        "requests": [
+          {"app/device/control": {"param": [{"device_code": "000000000001", "protocol_code": "R02", "value": 26.5}, {"device_code": "000000000001", "protocol_code": "Set_Temp", "value": 26.5}]}},
+          {"app/user/login": {"user_name": "test@example.com", "password": "dfb450efddbb5387197c84460623675b"}},
+          {"app/user/getUserInfo": null},
+          {"app/device/deviceList": {"product_ids": "<list 1>", "page_index": 1, "page_size": 999}},
+          {"app/device/getMyTobeAppectDeviceShareDataList": {"product_ids": "<list 1>", "to_user": "test-user"}},
+          {"app/device/getMyAppectDeviceShareDataList": {"product_ids": "<list 1>", "to_user": "test-user", "page_index": 1, "page_size": 999}},
+          {"app/device/control": {"param": [{"device_code": "000000000001", "protocol_code": "R02", "value": 26.5}, {"device_code": "000000000001", "protocol_code": "Set_Temp", "value": 26.5}]}},
+          {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+          {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 3>"}},
+          {"app/device/getDeviceStatus": {"device_code": "000000000001"}}
+        ]
+      }
+    },
+    "token_expired_on_a_poll": {
+      "poll": {
+        "requests": [
+          {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+          {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 3>"}},
+          {"app/user/login": {"user_name": "test@example.com", "password": "dfb450efddbb5387197c84460623675b"}},
+          {"app/user/getUserInfo": null},
+          {"app/device/deviceList": {"product_ids": "<list 1>", "page_index": 1, "page_size": 999}},
+          {"app/device/getMyTobeAppectDeviceShareDataList": {"product_ids": "<list 1>", "to_user": "test-user"}},
+          {"app/device/getMyAppectDeviceShareDataList": {"product_ids": "<list 1>", "to_user": "test-user", "page_index": 1, "page_size": 999}},
+          {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+          {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 3>"}},
+          {"app/device/getDeviceStatus": {"device_code": "000000000001"}}
+        ]
+      }
+    },
+    "server_error_on_a_poll": {
+      "failed_poll": {
+        "requests": [
+          {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+          {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 3>"}},
+          {"app/user/login": {"user_name": "test@example.com", "password": "dfb450efddbb5387197c84460623675b"}},
+          {"app/user/getUserInfo": null},
+          {"app/device/deviceList": {"product_ids": "<list 1>", "page_index": 1, "page_size": 999}},
+          {"app/device/getMyTobeAppectDeviceShareDataList": {"product_ids": "<list 1>", "to_user": "test-user"}},
+          {"app/device/getMyAppectDeviceShareDataList": {"product_ids": "<list 1>", "to_user": "test-user", "page_index": 1, "page_size": 999}},
+          {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+          {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 3>"}},
+          {"app/user/login": {"user_name": "test@example.com", "password": "dfb450efddbb5387197c84460623675b"}},
+          {"app/user/getUserInfo": null},
+          {"app/device/deviceList": {"product_ids": "<list 1>", "page_index": 1, "page_size": 999}},
+          {"app/device/getMyTobeAppectDeviceShareDataList": {"product_ids": "<list 1>", "to_user": "test-user"}},
+          {"app/device/getMyAppectDeviceShareDataList": {"product_ids": "<list 1>", "to_user": "test-user", "page_index": 1, "page_size": 999}},
+          {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+          {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 3>"}}
+        ],
+        "still_available": ["aqua_temp_button_refresh_data_000000000001"]
+      },
+      "next_poll": {
+        "requests": [
+          {"app/user/login": {"user_name": "test@example.com", "password": "dfb450efddbb5387197c84460623675b"}},
+          {"app/user/getUserInfo": null},
+          {"app/device/deviceList": {"product_ids": "<list 1>", "page_index": 1, "page_size": 999}},
+          {"app/device/getMyTobeAppectDeviceShareDataList": {"product_ids": "<list 1>", "to_user": "test-user"}},
+          {"app/device/getMyAppectDeviceShareDataList": {"product_ids": "<list 1>", "to_user": "test-user", "page_index": 1, "page_size": 999}},
+          {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+          {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 3>"}},
+          {"app/device/getDeviceStatus": {"device_code": "000000000001"}}
+        ]
+      }
+    },
+    "failed_keep_alive": {
+      "poll": {
+        "requests": [
+          {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+          {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 3>"}},
+          {"app/device/getDeviceStatus": {"device_code": "000000000001"}}
+        ]
+      }
+    },
+    "offline": {
+      "poll": {
+        "requests": [
+          {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+          {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 3>"}},
+          {"app/device/getDeviceStatus": {"device_code": "000000000001"}}
+        ],
+        "changes": {"aqua_temp_binary_sensor_device_status_000000000001": "binary_sensor.heat_pump_status: off"}
+      },
+      "control": {
+        "requests": [
+          {"app/device/control": {"param": [{"device_code": "000000000001", "protocol_code": "R02", "value": 26.5}, {"device_code": "000000000001", "protocol_code": "Set_Temp", "value": 26.5}]}},
+          {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+          {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 3>"}},
+          {"app/device/getDeviceStatus": {"device_code": "000000000001"}}
+        ],
+        "changes": {"aqua_temp_binary_sensor_device_status_000000000001": "binary_sensor.heat_pump_status: off"}
+      }
+    },
+    "unknown_codes_with_an_empty_type": {
+      "setup": {
+        "entry": "loaded",
+        "requests": [
+          {"app/user/login": {"user_name": "test@example.com", "password": "dfb450efddbb5387197c84460623675b"}},
+          {"app/user/getUserInfo": null},
+          {"app/device/deviceList": {"product_ids": "<list 1>", "page_index": 1, "page_size": 999}},
+          {"app/device/getMyTobeAppectDeviceShareDataList": {"product_ids": "<list 1>", "to_user": "test-user"}},
+          {"app/device/getMyAppectDeviceShareDataList": {"product_ids": "<list 1>", "to_user": "test-user", "page_index": 1, "page_size": 999}},
+          {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+          {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 3>"}},
+          {"app/device/getDeviceStatus": {"device_code": "000000000001"}},
+          {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+          {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": ["Mode", "Power", "Mode", "Manual-mute", "R02", "R10", "R11", "T02"]}},
+          {"app/device/getDeviceStatus": {"device_code": "000000000001"}}
+        ]
+      },
+      "poll": {
+        "requests": [
+          {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+          {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": ["Mode", "Power", "Mode", "Manual-mute", "R02", "R10", "R11", "T02"]}},
+          {"app/device/getDeviceStatus": {"device_code": "000000000001"}}
+        ]
+      },
+      "entities": {
+        "aqua_temp_binary_sensor_api_status_000000000001": "binary_sensor.heat_pump_api_status: on",
+        "aqua_temp_binary_sensor_device_status_000000000001": "binary_sensor.heat_pump_status: on",
+        "aqua_temp_binary_sensor_is_fault_000000000001": "binary_sensor.heat_pump_fault: off",
+        "aqua_temp_binary_sensor_power_000000000001": "binary_sensor.heat_pump_power: on",
+        "aqua_temp_button_refresh_data_000000000001": "button.heat_pump_refresh_data: unknown",
+        "aqua_temp_climate_mode_000000000001": "climate.heat_pump: heat",
+        "aqua_temp_select_temperature_unit_000000000001": "select.heat_pump_temperature_unit: °C",
+        "aqua_temp_sensor_r02_000000000001": "sensor.heat_pump_heating_set_r02: 28.0 °C",
+        "aqua_temp_sensor_r10_000000000001": "sensor.heat_pump_min_heat_r10: 15.0 °C",
+        "aqua_temp_sensor_r11_000000000001": "sensor.heat_pump_max_heat_r11: 35.0 °C",
+        "aqua_temp_sensor_t02_000000000001": "sensor.heat_pump_inlet_water_temp_t02: 13.0 °C"
+      }
+    },
+    "unknown_codes_without_a_type": {
+      "setup": {
+        "entry": "loaded",
+        "requests": [
+          {"app/user/login": {"user_name": "test@example.com", "password": "dfb450efddbb5387197c84460623675b"}},
+          {"app/user/getUserInfo": null},
+          {"app/device/deviceList": {"product_ids": "<list 1>", "page_index": 1, "page_size": 999}},
+          {"app/device/getMyTobeAppectDeviceShareDataList": {"product_ids": "<list 1>", "to_user": "test-user"}},
+          {"app/device/getMyAppectDeviceShareDataList": {"product_ids": "<list 1>", "to_user": "test-user", "page_index": 1, "page_size": 999}},
+          {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+          {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 3>"}},
+          {"app/device/getDeviceStatus": {"device_code": "000000000001"}},
+          {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+          {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 3>"}},
+          {"app/device/getDeviceStatus": {"device_code": "000000000001"}}
+        ]
+      },
+      "poll": {
+        "requests": [
+          {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+          {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 3>"}},
+          {"app/device/getDeviceStatus": {"device_code": "000000000001"}}
+        ]
+      },
+      "entities": {
+        "aqua_temp_binary_sensor_api_status_000000000001": "binary_sensor.heat_pump_api_status: on",
+        "aqua_temp_binary_sensor_device_status_000000000001": "binary_sensor.heat_pump_status: on",
+        "aqua_temp_binary_sensor_is_fault_000000000001": "binary_sensor.heat_pump_fault: off",
+        "aqua_temp_binary_sensor_power_000000000001": "binary_sensor.heat_pump_power: on",
+        "aqua_temp_button_refresh_data_000000000001": "button.heat_pump_refresh_data: unknown",
+        "aqua_temp_climate_mode_000000000001": "climate.heat_pump: heat",
+        "aqua_temp_select_temperature_unit_000000000001": "select.heat_pump_temperature_unit: °C",
+        "aqua_temp_sensor_d01_000000000001": "sensor.heat_pump_stat_defrosting_temp_d01: unknown °C",
+        "aqua_temp_sensor_d01_bar_000000000001": "sensor.heat_pump_start_setp_d01_bar: unknown bar",
+        "aqua_temp_sensor_d02_000000000001": "sensor.heat_pump_end_defrosting_temp_d02: unknown °C",
+        "aqua_temp_sensor_d03_000000000001": "sensor.heat_pump_defrosting_cycle_d03: unknown min",
+        "aqua_temp_sensor_d04_000000000001": "sensor.heat_pump_max_duration_d04: unknown min",
+        "aqua_temp_sensor_d06_000000000001": "sensor.heat_pump_defrost_type_d06: unknown",
+        "aqua_temp_sensor_d07_000000000001": "sensor.heat_pump_out_temp_when_defrost_d07: unknown °C",
+        "aqua_temp_sensor_d08_000000000001": "sensor.heat_pump_defrost_coil_temp_deviation_d08: unknown °C",
+        "aqua_temp_sensor_d08_bar_000000000001": "sensor.heat_pump_compensation_offset_d08_bar: unknown bar",
+        "aqua_temp_sensor_d09_000000000001": "sensor.heat_pump_defrost_out_temp_deviation_d09: unknown °C",
+        "aqua_temp_sensor_d10_000000000001": "sensor.heat_pump_defrost_ending_coil_temp_d10: unknown °C",
+        "aqua_temp_sensor_d10_bar_000000000001": "sensor.heat_pump_defrost_ending_pressure_d10_bar: unknown bar",
+        "aqua_temp_sensor_e01_000000000001": "sensor.heat_pump_eev_mode_e01: unknown",
+        "aqua_temp_sensor_e02_000000000001": "sensor.heat_pump_super_heat_e02: unknown °C",
+        "aqua_temp_sensor_e03_000000000001": "sensor.heat_pump_init_place_e03: unknown",
+        "aqua_temp_sensor_e04_000000000001": "sensor.heat_pump_min_place_e04: unknown",
+        "aqua_temp_sensor_e05_000000000001": "sensor.heat_pump_defrost_place_e05: unknown",
+        "aqua_temp_sensor_e06_000000000001": "sensor.heat_pump_cooling_place_e06: unknown",
+        "aqua_temp_sensor_e07_000000000001": "sensor.heat_pump_eev_exhaust_set_temp_e07: unknown °C",
+        "aqua_temp_sensor_e09_000000000001": "sensor.heat_pump_eev_step_proportion_value_e09: unknown",
+        "aqua_temp_sensor_e10_000000000001": "sensor.heat_pump_eev_step_integral_value_e10: unknown",
+        "aqua_temp_sensor_e11_000000000001": "sensor.heat_pump_eev_step_differential_value_e11: unknown",
+        "aqua_temp_sensor_e12_000000000001": "sensor.heat_pump_super_heatcompen_differ_e12: unknown °C",
+        "aqua_temp_sensor_f01_000000000001": "sensor.heat_pump_speed_f01: unknown",
+        "aqua_temp_sensor_f02_000000000001": "sensor.heat_pump_max_cool_f02: unknown °C",
+        "aqua_temp_sensor_f02_bar_000000000001": "sensor.heat_pump_cooling_high_speed_pressure_f02_bar: unknown bar",
+        "aqua_temp_sensor_f03_000000000001": "sensor.heat_pump_min_cool_f03: unknown °C",
+        "aqua_temp_sensor_f03_bar_000000000001": "sensor.heat_pump_cooling_low_speed_pressure_f03_bar: unknown bar",
+        "aqua_temp_sensor_f04_000000000001": "sensor.heat_pump_stop_cool_f04: unknown °C",
+        "aqua_temp_sensor_f04_bar_000000000001": "sensor.heat_pump_cooling_motor_off_pressure_f04_bar: unknown bar",
+        "aqua_temp_sensor_f05_000000000001": "sensor.heat_pump_max_heat_f05: unknown °C",
+        "aqua_temp_sensor_f05_bar_000000000001": "sensor.heat_pump_heating_high_speed_pressure_f05_bar: unknown bar",
+        "aqua_temp_sensor_f06_000000000001": "sensor.heat_pump_min_heat_f06: unknown °C",
+        "aqua_temp_sensor_f06_bar_000000000001": "sensor.heat_pump_heating_low_speed_pressure_f06_bar: unknown bar",
+        "aqua_temp_sensor_f07_000000000001": "sensor.heat_pump_stop_heat_f07: unknown °C",
+        "aqua_temp_sensor_f07_bar_000000000001": "sensor.heat_pump_heating_motor_off_pressure_f07_bar: unknown bar",
+        "aqua_temp_sensor_f10_000000000001": "sensor.heat_pump_ctrl_probe_f10: unknown",
+        "aqua_temp_sensor_f11_000000000001": "sensor.heat_pump_heating_max_duty_ratio_f11: unknown %",
+        "aqua_temp_sensor_f11_r_000000000001": "sensor.heat_pump_fan_motor_heat_max_speed_f11_r: unknown r",
+        "aqua_temp_sensor_f12_000000000001": "sensor.heat_pump_cooling_fan_duty_ratio_f12: unknown %",
+        "aqua_temp_sensor_f12_r_000000000001": "sensor.heat_pump_cooling_fan_motor_speed_f12_r: unknown r",
+        "aqua_temp_sensor_f13_000000000001": "sensor.heat_pump_heating_min_fan_duty_ratio_f13: unknown %",
+        "aqua_temp_sensor_f13_r_000000000001": "sensor.heat_pump_fan_motor_min_speed_in_heating_f13_r: unknown r",
+        "aqua_temp_sensor_f14_000000000001": "sensor.heat_pump_timer_mute_start_f14: unknown h",
+        "aqua_temp_sensor_f15_000000000001": "sensor.heat_pump_timer_mute_end_f15: unknown h",
+        "aqua_temp_sensor_f16_000000000001": "sensor.heat_pump_duty_ratio_of_mute_mode_f16: unknown %",
+        "aqua_temp_sensor_f16_r_000000000001": "sensor.heat_pump_mute_mode_speed_f16_r: unknown r",
+        "aqua_temp_sensor_f17_000000000001": "sensor.heat_pump_timer_mute_on_off_f17: unknown",
+        "aqua_temp_sensor_f18_000000000001": "sensor.heat_pump_manual_fan_motor_speed_f18: unknown",
+        "aqua_temp_sensor_f19_000000000001": "sensor.heat_pump_ac_fan_rated_duty_ratio_f19: unknown %",
+        "aqua_temp_sensor_f19_r_000000000001": "sensor.heat_pump_dc_ec_fan_rated_speed_f19_r: unknown r",
+        "aqua_temp_sensor_f20_000000000001": "sensor.heat_pump_pwm_detect_antifreeze_temp_f20: unknown",
+        "aqua_temp_sensor_h01_000000000001": "sensor.heat_pump_power_down_memory_h01: unknown",
+        "aqua_temp_sensor_h02_000000000001": "sensor.heat_pump_mode_type_h02: unknown",
+        "aqua_temp_sensor_h03_000000000001": "sensor.heat_pump_temperature_unit_h03: unknown °C",
+        "aqua_temp_sensor_h06_000000000001": "sensor.heat_pump_heating_min_frequency_h06: unknown",
+        "aqua_temp_sensor_h07_000000000001": "sensor.heat_pump_cooling_min_frequency_h07: unknown",
+        "aqua_temp_sensor_h08_000000000001": "sensor.heat_pump_heating_max_frequency_h08: unknown",
+        "aqua_temp_sensor_h09_000000000001": "sensor.heat_pump_cooling_max_frequency_h09: unknown",
+        "aqua_temp_sensor_h10_000000000001": "sensor.heat_pump_delay_off_time_h10: unknown",
+        "aqua_temp_sensor_h11_000000000001": "sensor.heat_pump_auto_mode_restarting_time_h11: unknown",
+        "aqua_temp_sensor_h12_000000000001": "sensor.heat_pump_compressor_type_h12: unknown",
+        "aqua_temp_sensor_h13_000000000001": "sensor.heat_pump_comp_defrost_frequency_h13: unknown",
+        "aqua_temp_sensor_h14_000000000001": "sensor.heat_pump_frequency_cycle_of_0_2degc_h14: unknown",
+        "aqua_temp_sensor_h15_000000000001": "sensor.heat_pump_comp_overcurren_protect_h15: unknown",
+        "aqua_temp_sensor_h16_000000000001": "sensor.heat_pump_refrigerant_type_h16: unknown",
+        "aqua_temp_sensor_h17_000000000001": "sensor.heat_pump_cool_start_compen_low_temp_h17: unknown",
+        "aqua_temp_sensor_h18_000000000001": "sensor.heat_pump_cool_stop_compen_low_temp_h18: unknown",
+        "aqua_temp_sensor_h19_000000000001": "sensor.heat_pump_cool_max_frequency_low_temp_h19: unknown",
+        "aqua_temp_sensor_h20_000000000001": "sensor.heat_pump_cool_start_compen_high_temp_h20: unknown",
+        "aqua_temp_sensor_h21_000000000001": "sensor.heat_pump_cool_stop_compen_high_temp_h21: unknown",
+        "aqua_temp_sensor_h22_000000000001": "sensor.heat_pump_cool_stop_frequency_high_temp_h22: unknown",
+        "aqua_temp_sensor_h23_000000000001": "sensor.heat_pump_heat_start_compen_low_temp_h23: unknown",
+        "aqua_temp_sensor_h24_000000000001": "sensor.heat_pump_heat_stop_compen_low_temp_h24: unknown",
+        "aqua_temp_sensor_h25_000000000001": "sensor.heat_pump_heat_max_frequency_low_temp_h25: unknown",
+        "aqua_temp_sensor_h26_000000000001": "sensor.heat_pump_heat_start_compen_high_temp_h26: unknown",
+        "aqua_temp_sensor_h27_000000000001": "sensor.heat_pump_heat_stop_compen_high_temp_h27: unknown",
+        "aqua_temp_sensor_h28_000000000001": "sensor.heat_pump_heat_max_frequency_high_temp_h28: unknown",
+        "aqua_temp_sensor_h29_000000000001": "sensor.heat_pump_max_pressure_sensor_value_h29: unknown",
+        "aqua_temp_sensor_h30_000000000001": "sensor.heat_pump_min_pressure_sensor_value_h30: unknown",
+        "aqua_temp_sensor_h31_000000000001": "sensor.heat_pump_ambient_temp_before_commpen_h31: unknown",
+        "aqua_temp_sensor_h32_000000000001": "sensor.heat_pump_ambient_temp_after_commpen_h32: unknown",
+        "aqua_temp_sensor_h33_000000000001": "sensor.heat_pump_max_frequency_silent_comp_h33: unknown",
+        "aqua_temp_sensor_h34_000000000001": "sensor.heat_pump_comp_stop_h34: unknown",
+        "aqua_temp_sensor_h35_000000000001": "sensor.heat_pump_temp_difference_of_start_freq_h35: unknown",
+        "aqua_temp_sensor_h36_000000000001": "sensor.heat_pump_start_frequency_h36: unknown",
+        "aqua_temp_sensor_h37_000000000001": "sensor.heat_pump_unit_address_h37: unknown",
+        "aqua_temp_sensor_h38_000000000001": "sensor.heat_pump_pressure_measurement_h38: unknown",
+        "aqua_temp_sensor_h39_000000000001": "sensor.heat_pump_resonance_1_h39: unknown",
+        "aqua_temp_sensor_h40_000000000001": "sensor.heat_pump_resonance_2_h40: unknown",
+        "aqua_temp_sensor_h41_000000000001": "sensor.heat_pump_resonance_3_h41: unknown",
+        "aqua_temp_sensor_h42_000000000001": "sensor.heat_pump_fast_test_mode_h42: unknown",
+        "aqua_temp_sensor_h43_000000000001": "sensor.heat_pump_dual_coil_h43: unknown",
+        "aqua_temp_sensor_o01_000000000001": "sensor.heat_pump_compressor_o01: unknown",
+        "aqua_temp_sensor_o02_000000000001": "sensor.heat_pump_high_fan_o02: unknown",
+        "aqua_temp_sensor_o03_000000000001": "sensor.heat_pump_low_fan_o03: unknown",
+        "aqua_temp_sensor_o04_000000000001": "sensor.heat_pump_circulate_pump_o04: unknown",
+        "aqua_temp_sensor_o05_000000000001": "sensor.heat_pump_4_way_valve_o05: unknown",
+        "aqua_temp_sensor_o06_000000000001": "sensor.heat_pump_exp_valve_o06: unknown",
+        "aqua_temp_sensor_o07_000000000001": "sensor.heat_pump_comp_output_frequency_o07: unknown Hz",
+        "aqua_temp_sensor_o08_000000000001": "sensor.heat_pump_compressor_current_o08: unknown A",
+        "aqua_temp_sensor_o09_000000000001": "sensor.heat_pump_ipm_temp_o09: unknown °C",
+        "aqua_temp_sensor_p01_000000000001": "sensor.heat_pump_mode_p01: unknown",
+        "aqua_temp_sensor_p02_000000000001": "sensor.heat_pump_interval_p02: unknown min",
+        "aqua_temp_sensor_p03_000000000001": "sensor.heat_pump_duration_p03: unknown min",
+        "aqua_temp_sensor_p04_000000000001": "sensor.heat_pump_advance_p04: unknown min",
+        "aqua_temp_sensor_p05_000000000001": "sensor.heat_pump_water_pump_filtration_p05: unknown",
+        "aqua_temp_sensor_p06_000000000001": "sensor.heat_pump_water_pump_filtration_start_time1_p06: unknown h",
+        "aqua_temp_sensor_p07_000000000001": "sensor.heat_pump_water_pump_filtration_end_time1_p07: unknown h",
+        "aqua_temp_sensor_p08_000000000001": "sensor.heat_pump_water_pump_filtration_start_time2_p08: unknown h",
+        "aqua_temp_sensor_p09_000000000001": "sensor.heat_pump_water_pump_filtration_end_time_2_p09: unknown h",
+        "aqua_temp_sensor_r01_000000000001": "sensor.heat_pump_cooling_set_r01: unknown °C",
+        "aqua_temp_sensor_r02_000000000001": "sensor.heat_pump_heating_set_r02: 28.0 °C",
+        "aqua_temp_sensor_r03_000000000001": "sensor.heat_pump_auto_set_r03: unknown °C",
+        "aqua_temp_sensor_r04_000000000001": "sensor.heat_pump_temp_difference_r04: unknown °C",
+        "aqua_temp_sensor_r05_000000000001": "sensor.heat_pump_power_off_temp_difference_r05: unknown °C",
+        "aqua_temp_sensor_r08_000000000001": "sensor.heat_pump_min_cool_r08: unknown °C",
+        "aqua_temp_sensor_r09_000000000001": "sensor.heat_pump_max_cool_r09: unknown °C",
+        "aqua_temp_sensor_r10_000000000001": "sensor.heat_pump_min_heat_r10: 15.0 °C",
+        "aqua_temp_sensor_r11_000000000001": "sensor.heat_pump_max_heat_r11: 35.0 °C",
+        "aqua_temp_sensor_r12_000000000001": "sensor.heat_pump_power_on_difference_r12: unknown °C",
+        "aqua_temp_sensor_s01_000000000001": "sensor.heat_pump_hp_switch_s01: unknown",
+        "aqua_temp_sensor_s02_000000000001": "sensor.heat_pump_lp_switch_s02: unknown",
+        "aqua_temp_sensor_s03_000000000001": "sensor.heat_pump_flow_switch_s03: unknown",
+        "aqua_temp_sensor_s04_000000000001": "sensor.heat_pump_remote_switch_s04: unknown",
+        "aqua_temp_sensor_s05_000000000001": "sensor.heat_pump_mode_switch_s05: unknown",
+        "aqua_temp_sensor_s06_000000000001": "sensor.heat_pump_master_slave_switch_s06: unknown",
+        "aqua_temp_sensor_t01_000000000001": "sensor.heat_pump_suction_temp_t01: unknown °C",
+        "aqua_temp_sensor_t02_000000000001": "sensor.heat_pump_inlet_water_temp_t02: 13.0 °C",
+        "aqua_temp_sensor_t03_000000000001": "sensor.heat_pump_outlet_water_temp_t03: unknown °C",
+        "aqua_temp_sensor_t04_000000000001": "sensor.heat_pump_coil_1_temp_t04: unknown °C",
+        "aqua_temp_sensor_t05_000000000001": "sensor.heat_pump_ambient_temp_t05: unknown °C",
+        "aqua_temp_sensor_t06_000000000001": "sensor.heat_pump_exhaust_temp_t06: unknown °C",
+        "aqua_temp_sensor_t07_000000000001": "sensor.heat_pump_compressor_current_detect_t07: unknown A",
+        "aqua_temp_sensor_t08_000000000001": "sensor.heat_pump_ac_fan_output_t08: unknown %",
+        "aqua_temp_sensor_t09_000000000001": "sensor.heat_pump_flow_rate_input_t09: unknown Hz",
+        "aqua_temp_sensor_t10_000000000001": "sensor.heat_pump_pressure_sensor_t10: unknown bar",
+        "aqua_temp_sensor_t11_000000000001": "sensor.heat_pump_super_heat_t11: unknown °C",
+        "aqua_temp_sensor_t12_000000000001": "sensor.heat_pump_target_speed_of_fan_motor_t12: unknown r",
+        "aqua_temp_sensor_t13_000000000001": "sensor.heat_pump_over_heat_after_commpen_t13: unknown °C",
+        "aqua_temp_sensor_t14_000000000001": "sensor.heat_pump_inverter_plate_ac_voltage_t14: unknown V",
+        "aqua_temp_sensor_t15_000000000001": "sensor.heat_pump_antifreeze_temp_t15: unknown °C",
+        "aqua_temp_sensor_t16_000000000001": "sensor.heat_pump_ec_fan_motor_speed_t16: unknown r",
+        "aqua_temp_sensor_t17_000000000001": "sensor.heat_pump_speed_of_fan_motor1_t17: unknown r",
+        "aqua_temp_sensor_t18_000000000001": "sensor.heat_pump_speed_of_fan_motor2_t18: unknown r",
+        "aqua_temp_sensor_t19_000000000001": "sensor.heat_pump_buses_voltage_t19: unknown V",
+        "aqua_temp_sensor_t20_000000000001": "sensor.heat_pump_limited_frequency_protect_state_t20: unknown",
+        "aqua_temp_sensor_t21_000000000001": "sensor.heat_pump_frequency_reduction_protect_state_t21: unknown",
+        "aqua_temp_sensor_t22_000000000001": "sensor.heat_pump_coil_2_temp_t22: unknown °C",
+        "aqua_temp_sensor_t23_000000000001": "sensor.heat_pump_driver_board_running_state_1_t23: unknown",
+        "aqua_temp_sensor_t24_000000000001": "sensor.heat_pump_driver_board_running_state_2_t24: unknown",
+        "aqua_temp_sensor_t25_000000000001": "sensor.heat_pump_driver_board_running_state_3_t25: unknown",
+        "aqua_temp_sensor_t26_000000000001": "sensor.heat_pump_driver_board_running_state_4_t26: unknown",
+        "aqua_temp_sensor_t27_000000000001": "sensor.heat_pump_driver_board_running_state_5_t27: unknown",
+        "aqua_temp_sensor_t28_000000000001": "sensor.heat_pump_target_frequency_t28: unknown",
+        "aqua_temp_sensor_water_delta_t_000000000001": "sensor.heat_pump_water_dt: unknown °C"
+      }
+    },
+    "shared_device": {
+      "setup": {
+        "entry": "loaded",
+        "requests": [
+          {"app/user/login": {"user_name": "test@example.com", "password": "dfb450efddbb5387197c84460623675b"}},
+          {"app/user/getUserInfo": null},
+          {"app/device/deviceList": {"product_ids": "<list 1>", "page_index": 1, "page_size": 999}},
+          {"app/device/getMyTobeAppectDeviceShareDataList": {"product_ids": "<list 1>", "to_user": "test-user"}},
+          {"app/device/getMyAppectDeviceShareDataList": {"product_ids": "<list 1>", "to_user": "test-user", "page_index": 1, "page_size": 999}},
+          {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+          {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 3>"}},
+          {"app/device/getDeviceStatus": {"device_code": "000000000001"}},
+          {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+          {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 3>"}},
+          {"app/device/getDeviceStatus": {"device_code": "000000000001"}}
+        ]
+      },
+      "poll": {
+        "requests": [
+          {"device/sendDevicePassthroughInstruction": {"device_code": "000000000001", "query_instruction": "630300040001CD89"}},
+          {"app/device/getDataByCode": {"device_code": "000000000001", "protocal_codes": "<list 3>"}},
+          {"app/device/getDeviceStatus": {"device_code": "000000000001"}}
+        ]
+      },
+      "climate": {
+        "state": "heat",
+        "hvac_modes": ["off", "cool", "heat", "auto"],
+        "hvac_action": null,
+        "fan_modes": ["auto", "low"],
+        "fan_mode": "auto",
+        "current_temperature": 78.1,
+        "temperature": 28.0,
+        "min_temp": 15.0,
+        "max_temp": 35.0
+      }
+    },
+    "no_devices": {
+      "setup": {
+        "entry": "loaded",
+        "requests": [
+          {"app/user/login": {"user_name": "test@example.com", "password": "dfb450efddbb5387197c84460623675b"}},
+          {"app/user/getUserInfo": null},
+          {"app/device/deviceList": {"product_ids": "<list 1>", "page_index": 1, "page_size": 999}},
+          {"app/device/getMyTobeAppectDeviceShareDataList": {"product_ids": "<list 1>", "to_user": "test-user"}},
+          {"app/device/getMyAppectDeviceShareDataList": {"product_ids": "<list 1>", "to_user": "test-user", "page_index": 1, "page_size": 999}},
+          {"app/device/deviceList": {"page_index": 1, "page_size": 999}},
+          {"app/device/getMyTobeAppectDeviceShareDataList": {"to_user": "test-user"}},
+          {"app/device/getMyAppectDeviceShareDataList": {"to_user": "test-user", "page_index": 1, "page_size": 999}}
+        ]
+      },
+      "poll": {"requests": []},
+      "entities": {}
+    },
+    "rejected_login": {"setup": {"entry": "setup_error", "requests": [{"app/user/login": {"user_name": "test@example.com", "password": "dfb450efddbb5387197c84460623675b"}}]}, "entities": {}}
+  }
+}

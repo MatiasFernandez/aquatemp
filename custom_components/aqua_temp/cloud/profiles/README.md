@@ -65,3 +65,11 @@ A diff in either one is a change users will see: different codes polled or contr
 ```bash
 PYTHONPATH=. uv run python utils/show-profile.py --write-references
 ```
+
+## Legacy behavior reference
+
+A change to a profile also reaches legacy (`aqua_temp_old`) accounts, whose behavior is pinned by [a reference of its own](../../../../tests/README.md#legacy-behavior-reference). Regenerate it only as [tests/AGENTS.md](../../../../tests/AGENTS.md) allows:
+
+```bash
+uv run pytest tests/integration/test_legacy_behavior.py --write-legacy-reference
+```
