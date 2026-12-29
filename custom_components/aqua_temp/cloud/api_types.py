@@ -23,6 +23,8 @@ class APIParam(StrEnum):
     BitCodes = "bit_codes"
     SemanticCodes = "semantic_codes"
     OfflineStatus = "offline_status"
+    DeviceProfiles = "device_profiles"
+    TranslatedCatalogNames = "translated_catalog_names"
     ProtocolCode = "protocol_code"
     IsFault = "is_fault"
     Status = "status"

@@ -202,7 +202,9 @@ class AquaTempConfigManager:
         await self._save()
 
     async def _load_device_profiles(self):
-        self._device_profiles = await DeviceProfiles.load()
+        self._device_profiles = await DeviceProfiles.load(
+            self.api_profile.device_profiles_path
+        )
 
         # A config flow initializes again on each submission, maybe with another
         # API type
@@ -281,7 +283,9 @@ class AquaTempConfigManager:
         if profile_key in self._entity_descriptions:
             return
 
-        entities = build_entity_descriptions(device_profile)
+        entities = build_entity_descriptions(
+            device_profile, self.api_profile.translated_catalog_names
+        )
 
         self._update_platforms(entities)
 

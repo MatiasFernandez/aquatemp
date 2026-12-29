@@ -112,6 +112,30 @@ def test_translation_key_names_the_level_defining_the_entry():
     }
 
 
+def test_untranslated_catalog_names_leave_out_only_the_catalog_translation_keys():
+    mapping = json.loads((PROFILES / "mapping.default.json").read_text())
+    catalog = [
+        {"key": "T01", "platform": "sensor", "name": "Suction Temp."},
+        {"key": "S01", "platform": "binary_sensor", "name": "High pressure"},
+    ]
+    profiles = DeviceProfiles({"default": mapping}, {"default": catalog})
+
+    names = {
+        description.key: (description.name, description.translation_key)
+        for description in build_entity_descriptions(
+            profiles.for_product("default"), translated_catalog_names=False
+        )
+        if description.key in ("T01", "S01", "is_fault", "water_delta_t")
+    }
+
+    assert names == {
+        "T01": ("Suction Temp.", None),
+        "S01": ("High pressure", None),
+        "is_fault": ("Fault", "is_fault"),
+        "water_delta_t": ("Water ΔT", "water_delta_t"),
+    }
+
+
 def catalog_descriptions(catalog: list[dict]) -> dict:
     """The descriptions a default catalog of these entries sets up, by key."""
     mapping = json.loads((PROFILES / "mapping.default.json").read_text())

@@ -120,8 +120,9 @@ async def api_profile(api_type) -> ApiProfile:
 
 
 @pytest.fixture
-async def device_profiles() -> DeviceProfiles:
-    return await DeviceProfiles.load()
+async def device_profiles(api_profile) -> DeviceProfiles:
+    """The profiles the API type reads."""
+    return await DeviceProfiles.load(api_profile.device_profiles_path)
 
 
 @pytest.fixture
