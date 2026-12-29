@@ -140,6 +140,8 @@ class AquaTempConfigManager:
 
         self._api_profile = await ApiProfile.load(self._config_data.api_type)
 
+        await self._load_device_profiles()
+
         self._is_initialized = True
 
     async def remove(self, entry_id: str):
@@ -199,7 +201,13 @@ class AquaTempConfigManager:
 
         await self._save()
 
+    async def _load_device_profiles(self):
         self._device_profiles = await DeviceProfiles.load()
+
+        # A config flow initializes again on each submission, maybe with another
+        # API type
+        self._entity_descriptions = {}
+        self.platforms = []
 
         for product_id in [PRODUCT_ID_DEFAULT, *PRODUCT_IDS]:
             self._load_entity_descriptions(product_id)
