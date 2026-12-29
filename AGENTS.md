@@ -22,6 +22,7 @@ Read the Principles in [ARCHITECTURE.md](ARCHITECTURE.md) before changing how a 
 
 - Add any new top-level integration module to [cloud/ruff.toml](custom_components/aqua_temp/cloud/ruff.toml) and to [tests/cloud/ruff.toml](tests/cloud/ruff.toml); they list the integration's modules one by one (see [The cloud library](ARCHITECTURE.md#the-cloud-library)). Use relative imports inside `cloud/`.
 - Check a change to a device profile against the resolved-profile references with `utils/show-profile.py`; both are described in the [profiles README](custom_components/aqua_temp/cloud/profiles/README.md).
+- Leave [cloud/legacy/profiles/](custom_components/aqua_temp/cloud/legacy/profiles/README.md) alone unless the change is meant to reach legacy accounts; its README says when it may be edited.
 - Update `docs/entities/` in the same change that adds, renames or changes an entity, and read its [AGENTS.md](docs/entities/AGENTS.md) before editing it.
 - Update `docs/api/` in the same change when what the client sends or how it reads a response changes: the matching request and its **From the integration** notes. Start from its [README](docs/api/README.md).
 - Never edit a recorded fixture in [tests/cloud/fixtures/](tests/cloud/fixtures/README.md) to make a change pass: a test failing on one means the code or the test is wrong, or the API changed and needs recording again, which only the maintainer can do. For a response shape nobody has recorded, add a synthetic fixture.

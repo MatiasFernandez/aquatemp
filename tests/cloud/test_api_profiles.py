@@ -34,13 +34,13 @@ CLOUD = Path(__file__).parents[2] / "custom_components/aqua_temp/cloud"
 DEVICE_PROFILES = {
     APIType.AquaTemp: CLOUD / "profiles",
     APIType.HiTemp: CLOUD / "profiles",
-    APIType.AquaTempOld: CLOUD / "profiles",
+    APIType.AquaTempOld: CLOUD / "legacy/profiles",
 }
 
 TRANSLATED_CATALOG_NAMES = {
     APIType.AquaTemp: True,
     APIType.HiTemp: True,
-    APIType.AquaTempOld: True,
+    APIType.AquaTempOld: False,
 }
 
 

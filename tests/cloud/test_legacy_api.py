@@ -28,7 +28,8 @@ LOGIN_URL = URL(f"https://cloud.linked-go.com/cloudservice/api/{LOGIN}.json")
 
 DEFAULT_PROFILE = (
     Path(__file__).parents[2]
-    / "custom_components/aqua_temp/cloud/profiles/entity_description.default.json"
+    / "custom_components/aqua_temp/cloud/legacy/profiles"
+    / "entity_description.default.json"
 )
 
 # MD5 of test-password
