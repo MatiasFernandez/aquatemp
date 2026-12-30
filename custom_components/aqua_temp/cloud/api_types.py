@@ -45,7 +45,7 @@ API_TYPE_LEGACY = {
     "99": APIType.AquaTempOld,
 }
 
-API_TYPES = [str(t) for t in list(API_TYPE_LEGACY.values())]
+API_TYPES = [str(api_type) for api_type in APIType]
 
 DEVICE_REQUEST_PARAMETERS = {
     APIParam.ProductIds: PRODUCT_IDS,
