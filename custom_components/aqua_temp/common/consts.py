@@ -41,6 +41,7 @@ DATA_ITEM_CONFIG = "configuration"
 
 API_STATUS = "api_status"
 
+# In both spellings: the legacy backend names its fields in snake_case
 TO_REDACT = [
     "userId",
     "user_id",
@@ -49,11 +50,16 @@ TO_REDACT = [
     "nickName",
     "nick_name",
     "realName",
+    "real_name",
     "email",
     "userEmail",
+    "user_email",
     "custEmail",
+    "cust_email",
     "phoneNumber",
+    "phone_number",
     "customerPhone",
+    "customer_phone",
     CONF_USERNAME,
     *SECRET_KEYS,
 ]

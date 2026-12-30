@@ -7,6 +7,10 @@ predate this fork and keep their original format.
 
 ## [Unreleased]
 
+### Fixed
+
+- The downloaded diagnostics hide the private data of old Aqua Temp accounts (names, emails, phone numbers and device secrets) if the cloud sends it named in that backend's style, such as `real_name` instead of `realName`. The debug log hides the device secret in the same way
+
 ### Security
 
 - Verify the cloud's TLS certificate. Requests went out without checking it, so anyone able to intercept the connection could read the login and the session token. If the vendor lets its certificate expire, the integration can't connect until they renew it
