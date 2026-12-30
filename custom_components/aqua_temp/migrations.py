@@ -13,10 +13,16 @@ import logging
 from homeassistant.config_entries import ConfigEntry
 from homeassistant.core import HomeAssistant
 
-from .cloud.api_types import API_TYPE_LEGACY, APIType
+from .cloud.api_types import APIType
 from .common.consts import CONF_API_TYPE
 
 _LOGGER = logging.getLogger(__name__)
+
+NUMERIC_API_TYPES = {
+    "1": APIType.AquaTemp,
+    "2": APIType.HiTemp,
+    "99": APIType.AquaTempOld,
+}
 
 
 async def async_migrate_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
@@ -49,7 +55,7 @@ def _store_api_type(hass: HomeAssistant, entry: ConfigEntry) -> None:
 
     misplaced = options.pop(CONF_API_TYPE, None)
     api_type = data.get(CONF_API_TYPE, misplaced or str(APIType.AquaTemp))
-    api_type = str(API_TYPE_LEGACY.get(api_type, api_type))
+    api_type = str(NUMERIC_API_TYPES.get(api_type, api_type))
 
     if misplaced and CONF_API_TYPE not in data:
         _LOGGER.warning(

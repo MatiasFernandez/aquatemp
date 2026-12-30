@@ -39,12 +39,6 @@ class APIType(StrEnum):
     AquaTempOld = "aqua_temp_old"
 
 
-API_TYPE_LEGACY = {
-    "1": APIType.AquaTemp,
-    "2": APIType.HiTemp,
-    "99": APIType.AquaTempOld,
-}
-
 API_TYPES = [str(api_type) for api_type in APIType]
 
 DEVICE_REQUEST_PARAMETERS = {

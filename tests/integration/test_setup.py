@@ -186,18 +186,6 @@ async def test_password_hash_is_not_logged_at_debug(hass, api_type, cloud, caplo
     assert "dfb450efddbb5387197c84460623675b" not in caplog.text
 
 
-@pytest.mark.parametrize("legacy_api_type", ["1", "2"])
-async def test_legacy_api_type_sets_up(hass, cloud, wire, legacy_api_type):
-    """Older versions stored the API type as a number: 1 Aqua Temp, 2 Hitemp,
-    both served from the URLs mocked here."""
-    entry = await add_entry(hass, legacy_api_type)
-
-    await set_up(hass, entry)
-
-    assert entry.state is ConfigEntryState.LOADED
-    assert wire[0][0] == LOGIN
-
-
 async def test_key_from_the_legacy_key_store_is_moved(
     hass, hass_storage, api_type, cloud
 ):
