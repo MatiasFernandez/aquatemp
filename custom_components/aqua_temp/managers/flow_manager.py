@@ -25,6 +25,7 @@ from ..common.consts import (
     DEFAULT_NAME,
     DEFAULT_UPDATE_INTERVAL,
     INVALID_TOKEN_SECTION,
+    LEGACY_DISCUSSION_URL,
 )
 from ..models.config_data import DATA_KEYS, ConfigData
 from .aqua_temp_config_manager import AquaTempConfigManager
@@ -159,7 +160,10 @@ class IntegrationFlowManager:
             # schema works at runtime, and 2026.1 doesn't ship probatio.
             data_schema=schema,  # ty: ignore[invalid-argument-type]
             errors=form_errors,
-            description_placeholders={"invalid_token_url": INVALID_TOKEN_SECTION},
+            description_placeholders={
+                "invalid_token_url": INVALID_TOKEN_SECTION,
+                "legacy_discussion_url": LEGACY_DISCUSSION_URL,
+            },
         )
 
     async def remap_entry_data(self, options: dict[str, Any]) -> dict[str, Any]:
