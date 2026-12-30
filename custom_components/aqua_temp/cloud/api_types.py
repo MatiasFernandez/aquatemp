@@ -25,6 +25,7 @@ class APIParam(StrEnum):
     OfflineStatus = "offline_status"
     DeviceProfiles = "device_profiles"
     TranslatedCatalogNames = "translated_catalog_names"
+    Supported = "supported"
     ProtocolCode = "protocol_code"
     IsFault = "is_fault"
     Status = "status"

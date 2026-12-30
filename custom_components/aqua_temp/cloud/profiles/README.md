@@ -43,7 +43,7 @@ Besides `key`, `name`, `platform` and `device_class`, an entry describes its ent
 
 A catalog entity's English name is in [translations/en.json](../../translations/en.json) under `<level>_<key>` (lowercased, without `/`), where `<level>` is the file that defines the entry: an inherited entry uses the lower level's translation, and an entry a delta adds or replaces needs one under the delta's level.
 
-Each API type's `api.<type>.json` names the folder its device profiles are read from in `device_profiles`, relative to `cloud/`. Its `translated_catalog_names` says whether their catalog entities are named by those translations; when `false`, an entity shows its entry's `name`.
+Each API type's `api.<type>.json` names the folder its device profiles are read from in `device_profiles`, relative to `cloud/`. Its `translated_catalog_names` says whether their catalog entities are named by those translations; when `false`, an entity shows its entry's `name`. `supported` says whether the API type gets fixes and features; when `false`, setting up an entry that uses it logs a warning.
 
 Check what a product resolves to with [utils/show-profile.py](#show-a-products-profile). A change to a profile file shows up in the [resolved-profile references](#resolved-profile-references): regenerate them and check that only the products you meant to change moved. For a live device, the diagnostics name the class and the files its profile comes from; run the script on the product id in its device data, on the version that reported it, for the rest. The script doesn't cover legacy accounts, whose files are already complete.
 

@@ -25,6 +25,9 @@ ADD_COMPONENT_SIGNALS = [SIGNAL_AQUA_TEMP_DEVICE_NEW]
 
 STORAGE_DATA_KEY = "key"
 
+# Where users of the unsupported legacy API type are asked to report themselves
+LEGACY_DISCUSSION_URL = "https://github.com/MatiasFernandez/aquatemp/discussions"
+
 INVALID_TOKEN_SECTION = "https://github.com/MatiasFernandez/aquatemp#invalid-token"
 
 DEFAULT_ENTRY_ID = "config"
