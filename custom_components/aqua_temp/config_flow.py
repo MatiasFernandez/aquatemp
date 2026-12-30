@@ -18,7 +18,9 @@ _LOGGER = logging.getLogger(__name__)
 class DomainFlowHandler(config_entries.ConfigFlow):
     """Handle a domain config flow."""
 
+    # Raise together with a new step in migrations.py
     VERSION = 1
+    MINOR_VERSION = 2
 
     def __init__(self):
         super().__init__()

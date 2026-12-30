@@ -7,6 +7,10 @@ predate this fork and keep their original format.
 
 ## [Unreleased]
 
+### Fixed
+
+- An API type chosen in **Configure** on 3.0.37 is used again. That version saved it where setup never read it, so since 3.0.38 these entries have used Aqua Temp whatever was chosen. If you chose HiTemp or Aqua Temp (<=1.5.8) and haven't saved **Configure** since, the entry switches to that type on update, with a warning in the log; to go back, pick Aqua Temp in **Configure**. Entries with no API type stored anywhere stay on Aqua Temp, and the rest keep theirs
+
 ### Security
 
 - Verify the cloud's TLS certificate. Requests went out without checking it, so anyone able to intercept the connection could read the login and the session token. If the vendor lets its certificate expire, the integration can't connect until they renew it

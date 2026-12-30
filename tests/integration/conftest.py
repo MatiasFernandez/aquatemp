@@ -3,6 +3,7 @@
 import pytest
 
 from custom_components.aqua_temp.common.consts import CONF_API_TYPE, DOMAIN
+from custom_components.aqua_temp.config_flow import DomainFlowHandler
 from custom_components.aqua_temp.managers.password_manager import PasswordManager
 from homeassistant.const import CONF_PASSWORD, CONF_USERNAME
 from homeassistant.core import HomeAssistant
@@ -21,20 +22,32 @@ from .deprecation_reports import (  # noqa: F401  autouse fixture and hooks
 
 
 async def add_entry(
-    hass: HomeAssistant, api_type: str, options: dict | None = None
+    hass: HomeAssistant,
+    api_type: str | None,
+    options: dict | None = None,
+    version: int = DomainFlowHandler.VERSION,
+    minor_version: int = DomainFlowHandler.MINOR_VERSION,
 ) -> MockConfigEntry:
     """A config entry, not set up, its password encrypted as the config flow
-    stores it."""
+    stores it. In the current format unless told otherwise; an api_type of None
+    leaves it out of the data."""
     data = {
         CONF_USERNAME: "test@example.com",
         CONF_PASSWORD: "test-password",
-        CONF_API_TYPE: api_type,
     }
+
+    if api_type is not None:
+        data[CONF_API_TYPE] = api_type
 
     await PasswordManager.encrypt(hass, data)
 
     entry = MockConfigEntry(
-        domain=DOMAIN, title="Aqua Temp", data=data, options=options or {}
+        domain=DOMAIN,
+        title="Aqua Temp",
+        data=data,
+        options=options or {},
+        version=version,
+        minor_version=minor_version,
     )
     entry.add_to_hass(hass)
 

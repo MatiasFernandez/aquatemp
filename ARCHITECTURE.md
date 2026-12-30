@@ -31,6 +31,10 @@ Each client has its own aiohttp session and its own copy of the headers, so conf
 
 What the integration polls and controls on a heat pump is data, not code: JSON files in [cloud/profiles/](custom_components/aqua_temp/cloud/profiles/README.md). Each product has a protocol mapping and a parameter catalog, which resolve through the product, its class and a default. A product that differs in a few entries holds only those, so fixes to the shared level still reach it. Supporting a new model is usually a profile and a fixture, not new code.
 
+### Config entry migrations
+
+[migrations.py](custom_components/aqua_temp/migrations.py) brings config entries stored by older versions up to the current format before they are set up, so the rest of the code never handles an old one. Its steps are permanent; the module's docstring says why. A format change adds a step there and raises `MINOR_VERSION` in the [config flow](custom_components/aqua_temp/config_flow.py). The major version stays the same so that users can go back to an older release: Home Assistant doesn't load an entry whose major version is newer than the integration's.
+
 ### Legacy accounts are frozen
 
 The `aqua_temp_old` API type is meant for accounts of old Aqua Temp app versions, but the maintainer has nothing to check it against: neither a copy of the app it is supposed to follow nor an account to test with. Why it does what it does is unknown, so the first principle can't be applied to it.
