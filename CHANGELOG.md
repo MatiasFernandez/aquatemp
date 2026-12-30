@@ -21,6 +21,10 @@ predate this fork and keep their original format.
 - The setup and Configure forms say "Failed to connect to the cloud, please try again" when the cloud doesn't answer in time, can't be reached or answers with an error, instead of "Unknown error occurred" and a traceback in the log. The entry is left as it was
 - On old Aqua Temp accounts, a heat pump the cloud reports offline keeps its entities available and can be controlled, as before 3.4.0. Nobody has checked whether that cloud reports the offline state correctly, and a wrong one would block a working heat pump. The Status sensor still shows what the cloud reports. If the heat pump really is offline, its entities show the last values the cloud got as if they were current, and a control is sent anyway instead of being refused right away
 
+### Security
+
+- Verify the cloud's TLS certificate. Requests went out without checking it, so anyone able to intercept the connection could read the login and the session token. If the vendor lets its certificate expire, the integration can't connect until they renew it
+
 ## [3.6.0] - 2026-11-16
 
 ### Added
