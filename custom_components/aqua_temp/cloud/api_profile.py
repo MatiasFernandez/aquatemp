@@ -1,4 +1,4 @@
-"""Per-API-type field names, from profiles/api.<type>.json."""
+"""Per-API-type field names and settings, from profiles/api.<type>.json."""
 
 import asyncio
 import json
@@ -8,7 +8,8 @@ from typing import Self
 from .api_types import APIParam
 from .endpoints import Endpoints
 
-PROFILES_PATH = Path(__file__).parent / "profiles"
+CLOUD_PATH = Path(__file__).parent
+PROFILES_PATH = CLOUD_PATH / "profiles"
 
 
 class ApiProfile:
@@ -33,6 +34,18 @@ class ApiProfile:
     def data_endpoint(self) -> Endpoints:
         """Where this API type reads device data."""
         return self._data_endpoint
+
+    @property
+    def device_profiles_path(self) -> Path:
+        """The folder this API type's device profiles are read from, which its
+        profile names relative to this library's."""
+        return CLOUD_PATH / self._fields[APIParam.DeviceProfiles]
+
+    @property
+    def translated_catalog_names(self) -> bool:
+        """Whether the entities of its device profiles' catalogs are named by
+        the integration's translations, rather than by the catalog itself."""
+        return self._fields[APIParam.TranslatedCatalogNames]
 
     @classmethod
     async def load(cls, api_type: str) -> Self:

@@ -33,7 +33,7 @@ class Test:
     @staticmethod
     async def _create_api(session: ClientSession) -> AquaTempAPI:
         api_profile = await ApiProfile.load(str(APIType.AquaTemp))
-        device_profiles = await DeviceProfiles.load()
+        device_profiles = await DeviceProfiles.load(api_profile.device_profiles_path)
 
         return AquaTempAPI(
             session,

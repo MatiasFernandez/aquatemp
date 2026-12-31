@@ -48,6 +48,7 @@ DEVICE_LIST = "app/device/deviceList"
 STATUS = "app/device/getDeviceStatus"
 
 PROFILES = Path(__file__).parents[2] / "custom_components/aqua_temp/cloud/profiles"
+LEGACY_PROFILES = PROFILES.parent / "legacy/profiles"
 
 DEVICE_ID = "device-id-1"
 OTHER_DEVICE_ID = "device-id-2"
@@ -140,6 +141,14 @@ def device_catalog() -> list[dict]:
     return [*default, *pool_heat_pump["entries"]]
 
 
+def old_account_catalog() -> list[dict]:
+    """The same device's catalog on an old Aqua Temp account, which reads
+    profiles of its own."""
+    catalog = LEGACY_PROFILES / "entity_description.pool_heat_pump.json"
+
+    return json.loads(catalog.read_text())
+
+
 # The heat pump class's entries, read in the bit codes array
 BIT_CODES = {
     "Sys1CompState",
@@ -156,12 +165,15 @@ BIT_CODES = {
 
 
 def expected_unique_ids(
-    skipped: set[str] = frozenset(), reads_a_maximum_frequency: bool = True
+    skipped: set[str] = frozenset(),
+    reads_a_maximum_frequency: bool = True,
+    catalog: list[dict] | None = None,
 ) -> set[str]:
     """Built-in entities, the device catalog's sensors and binary sensors but
     those for skipped codes, Water ΔT, and Compressor speed when the device
     reads a maximum frequency."""
-    catalog = device_catalog()
+    if catalog is None:
+        catalog = device_catalog()
 
     entities = [
         ("binary_sensor", "api_status"),
@@ -253,7 +265,9 @@ async def test_api_type_without_bit_codes_skips_their_entities(hass, entry):
     # The old Aqua Temp API type reads an endpoint without the bit codes array.
     # The synthetic response has no maximum frequency
     assert entry_unique_ids(hass, entry) == expected_unique_ids(
-        skipped=BIT_CODES, reads_a_maximum_frequency=False
+        skipped=BIT_CODES,
+        reads_a_maximum_frequency=False,
+        catalog=old_account_catalog(),
     )
 
 
@@ -1098,7 +1112,9 @@ async def test_offline_status_of_an_old_account_only_shows_in_the_status_sensor(
 
     # Every entity the account gets, as when the device is online
     assert set(states) == expected_unique_ids(
-        skipped=BIT_CODES, reads_a_maximum_frequency=False
+        skipped=BIT_CODES,
+        reads_a_maximum_frequency=False,
+        catalog=old_account_catalog(),
     )
     assert states[unique_id("climate", "Mode")] == "heat"
     assert states[unique_id("binary_sensor", "device_status")] == "off"

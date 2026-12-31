@@ -29,13 +29,13 @@ Each client has its own aiohttp session and its own copy of the headers, so conf
 
 ### Device profiles
 
-What the integration polls and controls on a heat pump is data, not code: JSON files in [cloud/profiles/](custom_components/aqua_temp/cloud/profiles/README.md). Each product has a protocol mapping and a parameter catalog, which resolve through the product, its class and a default. A product that differs in a few entries holds only those, so fixes to the shared level still reach it. Supporting a new model is usually a profile and a fixture, not new code.
+What the integration polls and controls on a heat pump is data, not code: JSON files in [cloud/profiles/](custom_components/aqua_temp/cloud/profiles/README.md). Each product has a protocol mapping and a parameter catalog, which resolve through the product, its class and a default. A product that differs in a few entries holds only those, so fixes to the shared level still reach it. Supporting a new model is usually a profile and a fixture, not new code. Each API type's own profile names the folder its device profiles come from, so the code never asks which type an entry is.
 
 ### Legacy accounts are frozen
 
 The `aqua_temp_old` API type is meant for accounts of old Aqua Temp app versions, but the maintainer has nothing to check it against: neither a copy of the app it is supposed to follow nor an account to test with. Why it does what it does is unknown, so the first principle can't be applied to it.
 
-It stays for whoever still depends on it, behaving as it does now. [A test](tests/README.md#legacy-behavior-reference) pins that behavior, so the profiles and the client can change for the current apps without altering it. The long-term plan is to remove it, once there is proof that its users can move to the current API without trouble.
+It stays for whoever still depends on it, behaving as it does now. [A test](tests/README.md#legacy-behavior-reference) pins that behavior, so the client can change for the current apps without altering it. Its device profiles are [a frozen copy](custom_components/aqua_temp/cloud/legacy/profiles/README.md), so changes to the shared profiles don't reach it. The long-term plan is to remove it, once there is proof that its users can move to the current API without trouble.
 
 ### Fixtures as evidence
 

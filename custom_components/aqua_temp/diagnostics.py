@@ -168,7 +168,7 @@ def _profile_as_dict(device_profile: DeviceProfile) -> dict[str, Any]:
 
     The resolved mapping and catalog are left out: the integration's version
     and the product id in the device data give them, through
-    utils/show-profile.py."""
+    utils/show-profile.py; a legacy account's files are already resolved."""
     return {
         "class": device_profile.product_class,
         "mapping_chain": list(device_profile.mapping_chain),

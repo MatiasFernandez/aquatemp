@@ -1,5 +1,7 @@
 # Device profiles
 
+These are the profiles of every API type but the legacy one (`aqua_temp_old`), whose accounts read [a frozen copy of their own](../legacy/profiles/README.md) that changes here don't reach.
+
 What the integration polls and controls on a heat pump comes from JSON files in this folder. Each product gets a mapping (`mapping.<level>.json`: the code behind each role, such as mode, power and each mode's target temperature) and a catalog (`entity_description.<level>.json`: the parameters to poll, and the entity each one with a platform becomes). Both resolve through three levels, each one optional except the last:
 
 1. the product, `<product id>`
@@ -41,7 +43,9 @@ Besides `key`, `name`, `platform` and `device_class`, an entry describes its ent
 
 A catalog entity's English name is in [translations/en.json](../../translations/en.json) under `<level>_<key>` (lowercased, without `/`), where `<level>` is the file that defines the entry: an inherited entry uses the lower level's translation, and an entry a delta adds or replaces needs one under the delta's level.
 
-Check what a product resolves to with [utils/show-profile.py](#show-a-products-profile). A change to a profile file shows up in the [resolved-profile references](#resolved-profile-references): regenerate them and check that only the products you meant to change moved. For a live device, the diagnostics name the class and the files its profile comes from; run the script on the product id in its device data, on the version that reported it, for the rest.
+Each API type's `api.<type>.json` names the folder its device profiles are read from in `device_profiles`, relative to `cloud/`. Its `translated_catalog_names` says whether their catalog entities are named by those translations; when `false`, an entity shows its entry's `name`.
+
+Check what a product resolves to with [utils/show-profile.py](#show-a-products-profile). A change to a profile file shows up in the [resolved-profile references](#resolved-profile-references): regenerate them and check that only the products you meant to change moved. For a live device, the diagnostics name the class and the files its profile comes from; run the script on the product id in its device data, on the version that reported it, for the rest. The script doesn't cover legacy accounts, whose files are already complete.
 
 [docs/entities/](../../../../docs/entities/README.md) explains each entity to users, with how sure we are of it. A change that adds an entity, renames one or changes what it shows updates its entry there; the guidelines for those pages are in [docs/entities/AGENTS.md](../../../../docs/entities/AGENTS.md).
 
@@ -64,12 +68,4 @@ A diff in either one is a change users will see: different codes polled or contr
 
 ```bash
 PYTHONPATH=. uv run python utils/show-profile.py --write-references
-```
-
-## Legacy behavior reference
-
-A change to a profile also reaches legacy (`aqua_temp_old`) accounts, whose behavior is pinned by [a reference of its own](../../../../tests/README.md#legacy-behavior-reference). Regenerate it only as [tests/AGENTS.md](../../../../tests/AGENTS.md) allows:
-
-```bash
-uv run pytest tests/integration/test_legacy_behavior.py --write-legacy-reference
 ```

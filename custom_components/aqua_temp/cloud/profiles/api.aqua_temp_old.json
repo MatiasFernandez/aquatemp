@@ -15,6 +15,8 @@
   "data_codes": "protocal_codes",
   "semantic_codes": false,
   "offline_status": false,
+  "device_profiles": "legacy/profiles",
+  "translated_catalog_names": false,
   "protocol_code": "protocol_code",
   "is_fault": "is_fault",
   "status": "status",

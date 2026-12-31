@@ -307,22 +307,28 @@ def get_derived_entity_descriptions(
 
 
 def build_entity_descriptions(
-    device_profile: DeviceProfile,
+    device_profile: DeviceProfile, translated_catalog_names: bool = True
 ) -> list[AquaTempEntityDescription]:
     """Built-in entities, then the catalog's, then those derived from the mapping.
 
     A catalog entity's translation key is <level>_<key>, lowercased and without
     "/", where level is the profile level whose file defines the entry.
+    Without translated_catalog_names it gets none, so Home Assistant shows the
+    name its catalog entry gives.
     """
     parameter_layers = device_profile.parameter_layers
     entities = copy(DEFAULT_ENTITY_DESCRIPTIONS)
 
     for data_item in device_profile.parameters:
         platform = data_item.get("platform")
-        key = data_item.get("key")
+        key = data_item["key"]
         # Prefixed with the profile file defining the entry, so an inherited
         # entry shares the translation of the level it comes from
-        translation_key = f"{parameter_layers[key]}_{key}".replace("/", "").lower()
+        translation_key = (
+            f"{parameter_layers[key]}_{key}".replace("/", "").lower()
+            if translated_catalog_names
+            else None
+        )
 
         if platform == Platform.SENSOR:
             state_class = data_item.get("state_class")

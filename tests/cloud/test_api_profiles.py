@@ -1,6 +1,9 @@
 """API profiles: where each API type reads device data, what it calls the codes,
-whether it reads through the semantic codes, and whether its offline status is
-acted on."""
+whether it reads through the semantic codes, whether its offline status is acted
+on, which device profiles it reads and whether their entities' names are
+translated."""
+
+from pathlib import Path
 
 import pytest
 
@@ -21,6 +24,20 @@ SEMANTIC_CODES = {
 }
 
 OFFLINE_STATUS = {
+    APIType.AquaTemp: True,
+    APIType.HiTemp: True,
+    APIType.AquaTempOld: False,
+}
+
+CLOUD = Path(__file__).parents[2] / "custom_components/aqua_temp/cloud"
+
+DEVICE_PROFILES = {
+    APIType.AquaTemp: CLOUD / "profiles",
+    APIType.HiTemp: CLOUD / "profiles",
+    APIType.AquaTempOld: CLOUD / "legacy/profiles",
+}
+
+TRANSLATED_CATALOG_NAMES = {
     APIType.AquaTemp: True,
     APIType.HiTemp: True,
     APIType.AquaTempOld: False,
@@ -62,3 +79,23 @@ async def test_acts_on_the_offline_status(profile_type, expected):
     profile = await ApiProfile.load(profile_type)
 
     assert profile.get(APIParam.OfflineStatus) is expected
+
+
+@pytest.mark.parametrize(
+    ("profile_type", "expected"), DEVICE_PROFILES.items(), ids=list(DEVICE_PROFILES)
+)
+async def test_names_the_folder_of_its_device_profiles(profile_type, expected):
+    profile = await ApiProfile.load(profile_type)
+
+    assert profile.device_profiles_path == expected
+
+
+@pytest.mark.parametrize(
+    ("profile_type", "expected"),
+    TRANSLATED_CATALOG_NAMES.items(),
+    ids=list(TRANSLATED_CATALOG_NAMES),
+)
+async def test_says_whether_catalog_names_are_translated(profile_type, expected):
+    profile = await ApiProfile.load(profile_type)
+
+    assert profile.translated_catalog_names is expected

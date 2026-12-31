@@ -24,7 +24,7 @@ from .consts import (
 from .exceptions import InvalidProfileError
 from .modes import FanMode, Mode
 
-# The class table, in profiles/
+# The class table, next to the profile files
 CLASSES_FILE = "classes.json"
 
 # Makes a mapping or catalog file a delta, naming the level it applies on
@@ -252,7 +252,7 @@ class DeviceProfiles:
       off_value.
 
     The default level must ship both kinds of file, complete. Classes are
-    listed in profiles/classes.json as {"<class>": ["<product id>", ...]}; the
+    listed in classes.json as {"<class>": ["<product id>", ...]}; the
     "pool_heat_pump" class holds the 30 product ids the official app handles as
     one group, requesting the same 45 codes and 10 bit codes for all of them,
     inferred to be heat pumps from those codes and pool ones from the app
