@@ -9,7 +9,12 @@ from homeassistant.core import HomeAssistant
 from homeassistant.helpers import config_validation as cv
 
 from .cloud.exceptions import LoginError
-from .common.consts import DEFAULT_NAME, DOMAIN, INVALID_TOKEN_SECTION
+from .common.consts import (
+    DEFAULT_NAME,
+    DOMAIN,
+    INVALID_TOKEN_SECTION,
+    LEGACY_DISCUSSION_URL,
+)
 from .managers.aqua_temp_config_manager import AquaTempConfigManager
 from .managers.aqua_temp_coordinator import AquaTempCoordinator
 from .managers.password_manager import PasswordManager
@@ -34,6 +39,16 @@ async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
 
         config_manager = AquaTempConfigManager(hass, entry)
         await config_manager.initialize(entry_config)
+
+        if not config_manager.api_profile.supported:
+            # Before the login, so an account that can't log in sees it too
+            _LOGGER.warning(
+                "The API type of '%s', Aqua Temp (<=1.5.8), is unsupported: it "
+                "gets no fixes or features of its own and may be removed. If "
+                "you use it, please tell us at %s",
+                entry.title,
+                LEGACY_DISCUSSION_URL,
+            )
 
         is_initialized = config_manager.is_initialized
 

@@ -1,7 +1,7 @@
 """API profiles: where each API type reads device data, what it calls the codes,
 whether it reads through the semantic codes, whether its offline status is acted
-on, which device profiles it reads and whether their entities' names are
-translated."""
+on, which device profiles it reads, whether their entities' names are translated,
+and whether it is supported."""
 
 from pathlib import Path
 
@@ -35,6 +35,12 @@ DEVICE_PROFILES = {
     APIType.AquaTemp: CLOUD / "profiles",
     APIType.HiTemp: CLOUD / "profiles",
     APIType.AquaTempOld: CLOUD / "legacy/profiles",
+}
+
+SUPPORTED = {
+    APIType.AquaTemp: True,
+    APIType.HiTemp: True,
+    APIType.AquaTempOld: False,
 }
 
 TRANSLATED_CATALOG_NAMES = {
@@ -99,3 +105,12 @@ async def test_says_whether_catalog_names_are_translated(profile_type, expected)
     profile = await ApiProfile.load(profile_type)
 
     assert profile.translated_catalog_names is expected
+
+
+@pytest.mark.parametrize(
+    ("profile_type", "expected"), SUPPORTED.items(), ids=list(SUPPORTED)
+)
+async def test_says_whether_it_is_supported(profile_type, expected):
+    profile = await ApiProfile.load(profile_type)
+
+    assert profile.supported is expected

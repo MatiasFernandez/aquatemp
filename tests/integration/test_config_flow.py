@@ -1,13 +1,19 @@
 """Config flow on a real Home Assistant: the form, the entry it creates, and the
 credential check's session, which is released."""
 
+import json
 import logging
+from pathlib import Path
 from unittest.mock import MagicMock, patch
 
 from aiohttp import ClientError
 import pytest
 
-from custom_components.aqua_temp.common.consts import CONF_API_TYPE, DOMAIN
+from custom_components.aqua_temp.common.consts import (
+    CONF_API_TYPE,
+    DOMAIN,
+    LEGACY_DISCUSSION_URL,
+)
 from custom_components.aqua_temp.managers.password_manager import PasswordManager
 from homeassistant import config_entries
 from homeassistant.const import CONF_PASSWORD, CONF_USERNAME
@@ -17,6 +23,10 @@ from tests.cloud.mock_cloud import cloud_with
 
 LOGIN = "app/user/login"
 USER_INFO = "app/user/getUserInfo"
+
+TRANSLATIONS = (
+    Path(__file__).parents[2] / "custom_components/aqua_temp/translations/en.json"
+)
 
 FLOW_MANAGER = "custom_components.aqua_temp.managers.flow_manager"
 
@@ -142,6 +152,27 @@ async def test_form_starts_with_the_default_title(hass):
         "password": None,
         "api_type": None,
     }
+
+
+@pytest.mark.parametrize(("flow", "step"), [("config", "user"), ("options", "init")])
+async def test_api_type_help_links_where_to_report_a_legacy_account(
+    hass, config_entry, flow, step
+):
+    flows = {
+        "config": lambda: hass.config_entries.flow.async_init(
+            DOMAIN, context={"source": config_entries.SOURCE_USER}
+        ),
+        "options": lambda: hass.config_entries.options.async_init(
+            config_entry.entry_id
+        ),
+    }
+    result = await flows[flow]()
+
+    translations = json.loads(TRANSLATIONS.read_text(encoding="utf-8"))
+    description = translations[flow]["step"][step]["data_description"]["api_type"]
+    assert f"({LEGACY_DISCUSSION_URL})" in description.format(
+        **result["description_placeholders"]
+    )
 
 
 async def test_valid_credentials_create_an_entry_with_the_password_encrypted(

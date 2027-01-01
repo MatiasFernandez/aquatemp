@@ -38,6 +38,7 @@ body:
     id: api_type
     attributes:
       label: API type
+      description: Aqua Temp (<=1.5.8) is unsupported and gets no fixes of its own. If you use it, please [tell us here](https://github.com/MatiasFernandez/aquatemp/discussions) instead.
       options:
         - Aqua Temp
         - HiTemp

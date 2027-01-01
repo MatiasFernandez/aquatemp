@@ -13,7 +13,7 @@ from custom_components.aqua_temp.cloud.api_types import APIType
 from custom_components.aqua_temp.cloud.client import DeviceMeta
 from custom_components.aqua_temp.cloud.consts import PRODUCT_IDS
 
-from .mock_cloud import DEVICE_CODE, cloud_with
+from .mock_cloud import DEVICE_CODE, cloud_with, load_fixture
 
 # Literal on purpose: the expected values must not come from the config under test
 LOGIN = "app/user/login"
@@ -50,6 +50,23 @@ def api_type() -> str:
 @pytest.fixture
 def cloud_responses() -> dict:
     return RESPONSES
+
+
+def device_list_with_secret() -> dict:
+    payload = load_fixture(APIType.AquaTempOld, "synthetic/device_list")
+    # Made up, named as this backend would name it
+    payload["object_result"][0]["device_secret"] = "made-up-device-secret"
+
+    return payload
+
+
+@cloud_with(RESPONSES | {REGISTERED: device_list_with_secret()})
+async def test_debug_log_hides_the_device_secret(client, caplog):
+    with caplog.at_level(logging.DEBUG):
+        await client.initialize(throw_error=True)
+
+    assert "made-up-device-secret" not in caplog.text
+    assert "'device_secret': '<redacted>'" in caplog.text
 
 
 async def test_login_posts_to_the_legacy_host(client, cloud, wire):

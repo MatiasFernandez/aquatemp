@@ -7,6 +7,14 @@ predate this fork and keep their original format.
 
 ## [Unreleased]
 
+### Deprecated
+
+- The "Aqua Temp (<=1.5.8)" API type is unsupported: it stays as it is, gets no fixes or features of its own, and may be removed later. Setting up an entry that uses it logs a warning. If you use it, please [tell us](https://github.com/MatiasFernandez/aquatemp/discussions)
+
+### Fixed
+
+- The downloaded diagnostics hide the private data of old Aqua Temp accounts (names, emails, phone numbers and device secrets) if the cloud sends it named in that backend's style, such as `real_name` instead of `realName`. The debug log hides the device secret in the same way
+
 ### Security
 
 - Verify the cloud's TLS certificate. Requests went out without checking it, so anyone able to intercept the connection could read the login and the session token. If the vendor lets its certificate expire, the integration can't connect until they renew it

@@ -25,6 +25,9 @@ ADD_COMPONENT_SIGNALS = [SIGNAL_AQUA_TEMP_DEVICE_NEW]
 
 STORAGE_DATA_KEY = "key"
 
+# Where users of the unsupported legacy API type are asked to report themselves
+LEGACY_DISCUSSION_URL = "https://github.com/MatiasFernandez/aquatemp/discussions"
+
 INVALID_TOKEN_SECTION = "https://github.com/MatiasFernandez/aquatemp#invalid-token"
 
 DEFAULT_ENTRY_ID = "config"
@@ -41,6 +44,7 @@ DATA_ITEM_CONFIG = "configuration"
 
 API_STATUS = "api_status"
 
+# In both spellings: the legacy backend names its fields in snake_case
 TO_REDACT = [
     "userId",
     "user_id",
@@ -49,11 +53,16 @@ TO_REDACT = [
     "nickName",
     "nick_name",
     "realName",
+    "real_name",
     "email",
     "userEmail",
+    "user_email",
     "custEmail",
+    "cust_email",
     "phoneNumber",
+    "phone_number",
     "customerPhone",
+    "customer_phone",
     CONF_USERNAME,
     *SECRET_KEYS,
 ]

@@ -47,6 +47,12 @@ class ApiProfile:
         the integration's translations, rather than by the catalog itself."""
         return self._fields[APIParam.TranslatedCatalogNames]
 
+    @property
+    def supported(self) -> bool:
+        """Whether this API type gets fixes and features. One that doesn't is
+        kept as it is and may be removed."""
+        return self._fields[APIParam.Supported]
+
     @classmethod
     async def load(cls, api_type: str) -> Self:
         """Read profiles/api.<api_type>.json; api_type is an APIType value."""
