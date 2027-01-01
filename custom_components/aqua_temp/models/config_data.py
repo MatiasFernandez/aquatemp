@@ -4,7 +4,7 @@ from voluptuous import Schema
 from homeassistant.const import CONF_PASSWORD, CONF_USERNAME
 from homeassistant.helpers import selector
 
-from ..cloud.api_types import API_TYPE_LEGACY, API_TYPES, APIType
+from ..cloud.api_types import API_TYPES
 from ..cloud.consts import API_REQUEST_TIMEOUT
 from ..common.consts import (
     CONF_API_TYPE,
@@ -54,13 +54,7 @@ class ConfigData:
     def update(self, data: dict):
         self._password = data.get(CONF_PASSWORD)
         self._username = data.get(CONF_USERNAME)
-
-        api_type = data.get(CONF_API_TYPE, str(APIType.AquaTemp))
-
-        if api_type in API_TYPE_LEGACY:
-            api_type = str(API_TYPE_LEGACY.get(api_type))
-
-        self._api_type = api_type
+        self._api_type = data.get(CONF_API_TYPE)
 
     def to_dict(self):
         obj = {
